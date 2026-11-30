@@ -8,6 +8,7 @@ import PageLink from "@/components/ui/PageLink";
 import ProgramSummary from "@/components/ui/ProgramSummary";
 import ExternalLink from "@/components/ui/ExternalLink";
 import LumaCalendar from "@/components/sections/LumaCalendar";
+import EventSchedule from "@/components/events/EventSchedule";
 import NewsletterForm from "@/components/NewsletterForm";
 
 const copy = pages.events;
@@ -48,8 +49,8 @@ export default function EventsPage() {
       />
 
       <section id="calendar" aria-labelledby="calendar-title" className="bg-fog">
-        <div className="wrap grid gap-x-8 gap-y-8 py-[clamp(4rem,8vw,7rem)] lg:grid-cols-12">
-          <div className="flex flex-col items-start gap-2 lg:col-span-3 lg:pt-2">
+        <div className="wrap flex flex-col gap-12 py-[clamp(4rem,8vw,7rem)]">
+          <div className="flex flex-col items-start gap-2">
             <h2 id="calendar-title" className="font-display text-[1.75rem] leading-tight tracking-[-0.025em]">
               {copy.calendarTitle}
             </h2>
@@ -57,7 +58,8 @@ export default function EventsPage() {
               {copy.calendarNote}
             </ExternalLink>
           </div>
-          <LumaCalendar className="lg:col-span-9" />
+          <EventSchedule />
+          <LumaCalendar />
         </div>
       </section>
 

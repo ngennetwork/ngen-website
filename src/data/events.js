@@ -25,6 +25,13 @@ import path from "path";
  *                    shown when an investor hovers/taps an event bubble.
  *   photo          - (optional) path under /public, shown as a small round
  *                    thumbnail on the investor-facing event bubble.
+ *   startsAt, endsAt - (optional) ISO instants. The public events list uses
+ *                    them to sort and to move an event into Recent after
+ *                    endsAt, on the visitor's clock. Without them, `date`
+ *                    is read as a calendar day in Eastern Time.
+ *   applicationsCloseAt, closedNote, apply, partner
+ *                  - (optional) used by the public list. `apply` is shown
+ *                    only while now is before applicationsCloseAt.
  *   isPlaceholder  - set to true for entries that are not real events yet
  *                    (this renders a visible "TODO" label on the card so
  *                    nobody mistakes a placeholder for a real event).
