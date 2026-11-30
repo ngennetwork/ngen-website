@@ -48,7 +48,7 @@ export default function EventsPage() {
         }
       />
 
-      <section id="calendar" aria-labelledby="calendar-title" className="bg-fog">
+      <section id="calendar" aria-labelledby="calendar-title" className="events-day">
         <div className="wrap flex flex-col gap-12 py-[clamp(4rem,8vw,7rem)]">
           <div className="flex flex-col items-start gap-2">
             <h2 id="calendar-title" className="font-display text-[1.75rem] leading-tight tracking-[-0.025em]">

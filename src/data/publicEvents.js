@@ -24,6 +24,16 @@ const ENRICH = {
     href: conference.url,
     linkLabel: home.calendar.card.cta,
     format: conference.format,
+    // No photo of the 2027 conference. The file on this record is an earlier panel.
+    photo: "",
+  },
+  "ivy-alumni-2026": {
+    photoAlt: "A speaker on stage in front of NGEN’s slide: building the Ivy+ intercollegiate entrepreneurship ecosystem",
+    photoPosition: "50% 38%",
+  },
+  // site.js labels this file as the first conference in New York, not San Francisco.
+  "west-coast-conference-2026": {
+    photo: "",
   },
 };
 
@@ -33,19 +43,27 @@ const RECORDED = [
     id: "student-founder-summit-sf",
     title: "NGEN Student Founder Summit",
     location: "San Francisco",
+    photo: "/startup-challenge/student-founder-summit-sf.jpg",
+    photoAlt: "Students gathered in a bright loft with green sofas at the NGEN Student Founder Summit in San Francisco",
   },
   {
     id: "spacetech-conference",
     title: "NGEN Spacetech Conference",
     location: "New York",
+    photo: "/startup-challenge/spacetech-workshop.jpg",
+    photoAlt: "Three students with NGEN badges looking at a laptop during a workshop at the NGEN Spacetech Conference in New York",
   },
   {
     id: "founder-trek-insight",
     title: "NGEN Founder Trek at Insight Partners, New York",
+    photo: "/startup-challenge/founder-trek-insight-partners-close.jpg",
+    photoAlt: "Students around a boardroom table at Insight Partners in New York, with the skyline in the windows and a slide reading Invest in the Future of Technology with Insight Partners",
   },
   {
     id: "founder-trek-laconia",
     title: "NGEN Founder Trek visit to Laconia Capital Group",
+    photo: "/startup-challenge/founder-trek-laconia-close.jpg",
+    photoAlt: "Students listening to the team at Laconia Capital Group during an NGEN Founder Trek visit",
   },
 ];
 
@@ -62,7 +80,8 @@ function normalize(event) {
   const dateLabel = extra.dateLabel || event.date || null;
   const endsAt = extra.endsAt || event.endsAt || (dateLabel ? endOfEasternDay(dateLabel) : null);
   const startsAt = extra.startsAt || event.startsAt || endsAt;
-  return { ...event, ...extra, dateLabel, startsAt, endsAt };
+  const photo = Object.prototype.hasOwnProperty.call(extra, "photo") ? extra.photo : event.photo;
+  return { ...event, ...extra, dateLabel, startsAt, endsAt, photo: photo || null };
 }
 
 export function listPublicEvents() {

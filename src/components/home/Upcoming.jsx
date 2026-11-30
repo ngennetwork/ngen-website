@@ -14,7 +14,7 @@ export default function Upcoming() {
   return (
     <Section
       id="calendar-title"
-      tone="fog"
+      tone="day"
       fill
       title={calendar.title}
       intro={calendar.body}

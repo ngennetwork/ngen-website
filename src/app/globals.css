@@ -301,6 +301,18 @@
   }
 }
 
+/* One light band on the navy site: off-white ground, navy type, orange unchanged. */
+.events-day {
+  background: #f4f2ec;
+  color: #050e26;
+  color-scheme: light;
+  --color-ink: #050e26;
+  --color-slate: #3e4c6e;
+  --color-paper: #ffffff;
+  --color-signal: #ff5a14;
+  --color-signal-deep: #ff7a33;
+}
+
 @layer components {
   /* The measure every section aligns to: the nav pill's edges. */
   :root {
