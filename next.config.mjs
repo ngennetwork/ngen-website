@@ -132,6 +132,8 @@ const nextConfig = {
       { source: '/incubatorterms', destination: '/incubator/terms/index.html' },
       // Dash90 redesign of the incubator page (the original stays at /incubator).
       { source: "/dash90", destination: "/dash90/index.html" },
+      // Unlisted campus version (noindex, not linked from the online page).
+      { source: "/dash90/campus", destination: "/dash90/campus/index.html" },
     ];
   },
 };
