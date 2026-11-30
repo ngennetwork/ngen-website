@@ -130,6 +130,8 @@ const nextConfig = {
     return [
       { source: "/incubator", destination: "/incubator/index.html" },
       { source: '/incubatorterms', destination: '/incubator/terms/index.html' },
+      // Dash90 redesign of the incubator page (the original stays at /incubator).
+      { source: "/dash90", destination: "/dash90/index.html" },
     ];
   },
 };
