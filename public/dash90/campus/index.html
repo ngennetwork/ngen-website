@@ -173,6 +173,29 @@ h1,h2,h3{font-stretch:115%;letter-spacing:-.03em;text-wrap:balance;font-weight:8
 .stg .quest span{font:600 15px/1.45 var(--f);color:var(--navy-deep)}
 @media (max-width:900px){.stages{grid-template-columns:1fr}}
 
+/* weekly rhythm */
+.rhythm{margin-top:72px}
+.rhythm .rh-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.rhythm h3.t{font-size:clamp(28px,3vw,40px);line-height:1.05}
+.rhythm .rh-head p{color:var(--text-2);max-width:46ch}
+.rsteps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:rs}
+.rsteps li{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 26px 28px;box-shadow:var(--shadow)}
+.rsteps .num{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--orange-soft);color:var(--orange-2);font:900 17px var(--f)}
+.rsteps .when{display:block;margin-top:18px;font:700 13.5px var(--f);color:var(--orange-2)}
+.rsteps h4{margin:6px 0 0;font:850 22px/1.15 var(--f);font-stretch:112%;letter-spacing:-.02em;color:var(--navy-deep)}
+.rsteps p{margin-top:10px;color:var(--text-2);font-size:15.5px}
+.rsteps ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.rsteps ul li{all:unset;display:flex;gap:10px;font:600 15px/1.4 var(--f);color:rgba(255,255,255,.92)}
+.rsteps ul li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--orange);margin-top:8px}
+.rsteps li.live{background:var(--navy);border-color:var(--navy)}
+.rsteps li.live .num{background:var(--orange);color:#fff}
+.rsteps li.live .when{color:#FF9A5C}
+.rsteps li.live h4{color:#fff}
+.rsteps li.live p{color:rgba(255,255,255,.82)}
+.rh-note{margin-top:18px;font:600 15.5px var(--f);color:var(--text-2)}
+.rh-note b{color:var(--navy-deep)}
+@media (max-width:900px){.rsteps{grid-template-columns:1fr}}
+
 /* week by week */
 .prog{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(40px,6vw,88px);margin-top:88px}
 .dial{position:sticky;top:120px;align-self:start}
@@ -385,7 +408,7 @@ window.DASH90 = {
         <span class="ln"><span>incubator</span></span>
         <span class="ln"><span class="o">on your campus.</span></span>
       </h1>
-      <p class="sub fade d1">Dash90 on Campus brings the Expop College Accelerator to your club. You host four in-person workshops and recruit 20+ student teams. NGEN and Expop bring the curriculum, the interviews and the path to <b>a $150,000 investment from Honors Fund.</b></p>
+      <p class="sub fade d1">Dash90 on Campus brings the Expop College Accelerator to your club. You host four in-person workshops and recruit 20+ student teams. NGEN and Expop bring the curriculum, the weekly missions and the path to <b>a $150,000 investment from Honors Fund.</b></p>
       <div class="cta fade d2">
         <a class="btn btn-primary" href="#" data-apply="campus" target="_blank" rel="noopener">Apply to host<svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <a class="btn btn-line" href="#program">See the 90 days</a>
@@ -445,9 +468,9 @@ window.DASH90 = {
         </div>
       </article>
       <article class="bx s2 rv d1">
-        <h3>Two tasks, every week.</h3>
-        <p>One thing to build. One thing to do with real users.</p>
-        <div class="wkx"><div><b>Build</b><span>Give a basic MVP to your pilot users.</span></div><div><b>GTM</b><span>Reach out to 20 new people.</span></div></div>
+        <h3>A mission every week.</h3>
+        <p>One mission that moves the needle, then a live session to review it together.</p>
+        <div class="wkx"><div><b>Mission</b><span>Ship the MVP to your pilot users.</span></div><div><b>Update</b><span>Share what you shipped and learned.</span></div><div><b>Live</b><span>Solve the biggest challenges together.</span></div></div>
       </article>
       <article class="bx s2 rv d2">
         <h3>Selective by design.</h3>
@@ -488,6 +511,20 @@ window.DASH90 = {
       <div class="stg rv d2"><div class="top"><b>Stage 3</b><span>Weeks 9 to 12</span></div><h3>Scale</h3><p>Keep users coming back, get the numbers in order and pitch for the $150K.</p><div class="quest"><b>Main quest</b><span>2 or 3 users still using the product, a case study and your pitch.</span></div></div>
     </div>
 
+
+    <div class="rhythm">
+      <div class="rh-head rv">
+        <h3 class="t">How every week works.</h3>
+        <p>Each week has one mission built to move the needle for your startup. Then we work through it together.</p>
+      </div>
+      <ol class="rsteps">
+        <li class="rv"><span class="num">1</span><span class="when">All week</span><h4>Take on your mission</h4><p>A focused mission with a build task and a go to market task, designed to move your startup forward that week.</p></li>
+        <li class="rv d1"><span class="num">2</span><span class="when">Before the session</span><h4>Share your update</h4><p>Tell us what you shipped, what you learned and where you're stuck, so the session starts where you actually are.</p></li>
+        <li class="live rv d2"><span class="num">3</span><span class="when">At each session</span><h4>Work through it together</h4><ul><li>Work through the biggest challenges live</li><li>Discuss the main takeaways from the week</li><li>Align on lessons and improvements together</li><li>Leave with the best next steps for the week ahead</li></ul></li>
+      </ol>
+      <p class="rh-note rv"><b>Guidance from the NGEN and Expop team along the way</b>, plus a 15 minute sprint review every two weeks from week 5.</p>
+    </div>
+
     <div class="prog">
       <div class="dial" aria-hidden="true">
         <div class="wk-l">Week by week</div>
@@ -495,21 +532,21 @@ window.DASH90 = {
         <div class="phase" id="dialPhase"><span>Discover</span> · Find your users</div>
         <div class="bars" id="dialBars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
         <div class="ph-labels" id="phLabels"><span>Discover</span><span>Blueprint</span><span>Scale</span></div>
-        <!--@dialnote--><p class="note">Workshops on campus in weeks 1, 5, 9 and 12. From week 5, work runs in two week sprints, each ending with a 15 minute review.</p><!--/@dialnote-->
+        <!--@dialnote--><p class="note">Workshops on campus in weeks 1, 5, 9 and 12. Teams share an update before every session, and from week 5 work runs in two week sprints, each ending with a 15 minute review.</p><!--/@dialnote-->
       </div>
       <div class="weeks" id="weeks">
-        <article class="wkc" data-wk="1" data-st="Discover"><div class="mh"><b>Week 01</b>Discover</div><h3>Find your users</h3><dl><div><dt>Build</dt><dd>List two or three possible user types.</dd></div><div><dt>Go to market</dt><dd>Reach out to 20 people.</dd></div></dl></article>
-        <article class="wkc" data-wk="2" data-st="Discover"><div class="mh"><b>Week 02</b>Discover</div><h3>Rank the problems</h3><dl><div><dt>Build</dt><dd>Rank the top problems you heard, and possible solutions.</dd></div><div><dt>Go to market</dt><dd>Keep the conversations going.</dd></div></dl></article>
-        <article class="wkc" data-wk="3" data-st="Discover"><div class="mh"><b>Week 03</b>Discover</div><h3>Show a first version</h3><dl><div><dt>Build</dt><dd>Make a simple mockup, wireframe or demo video.</dd></div><div><dt>Go to market</dt><dd>Share it with 5 potential users and get their feedback.</dd></div></dl><div class="tags"><span class="tag">Pivot check-in</span></div></article>
-        <article class="wkc" data-wk="4" data-st="Discover"><div class="mh"><b>Week 04</b>Discover</div><h3>Make your promise</h3><dl><div><dt>Build</dt><dd>Pick one user type and write your promise: the problem you solve and how.</dd></div><div><dt>Go to market</dt><dd>Keep the conversations going.</dd></div></dl><div class="tags"><span class="tag q">Stage 1 main quest due</span></div></article>
-        <article class="wkc" data-wk="5" data-st="Blueprint"><div class="mh"><b>Week 05</b>Blueprint</div><h3>Ship the MVP</h3><dl><div><dt>Build</dt><dd>Give a basic MVP to your pilot users.</dd></div><div><dt>Go to market</dt><dd>Sketch how your users buy, and reach out to 20 new people.</dd></div></dl><div class="tags"><span class="tag">Sprint 1 starts</span></div></article>
-        <article class="wkc" data-wk="6" data-st="Blueprint"><div class="mh"><b>Week 06</b>Blueprint</div><h3>Fix what breaks</h3><dl><div><dt>Build</dt><dd>Fix the first problems your pilots run into.</dd></div><div><dt>Go to market</dt><dd>Keep the conversations going.</dd></div></dl><div class="tags"><span class="tag">Sprint 1 review</span></div></article>
-        <article class="wkc" data-wk="7" data-st="Blueprint"><div class="mh"><b>Week 07</b>Blueprint</div><h3>Do they come back?</h3><dl><div><dt>Build</dt><dd>Check whether your pilots come back.</dd></div><div><dt>Go to market</dt><dd>Demo to 3 to 5 new people and ask about price.</dd></div></dl><div class="tags"><span class="tag">Pivot, persevere or pause check-in</span></div></article>
-        <article class="wkc" data-wk="8" data-st="Blueprint"><div class="mh"><b>Week 08</b>Blueprint</div><h3>Write the Blueprint</h3><dl><div><dt>Build</dt><dd>Fix whatever stops pilots from using it.</dd></div><div><dt>Go to market</dt><dd>Write your one-page Blueprint.</dd></div></dl><div class="tags"><span class="tag">Sprint 2 review</span><span class="tag q">Stage 2 main quest due</span></div></article>
-        <article class="wkc" data-wk="9" data-st="Scale"><div class="mh"><b>Week 09</b>Scale</div><h3>Set up your numbers</h3><dl><div><dt>Build</dt><dd>Set up a metrics dashboard.</dd></div><div><dt>Go to market</dt><dd>Reach out to 20 new people.</dd></div></dl></article>
-        <article class="wkc" data-wk="10" data-st="Scale"><div class="mh"><b>Week 10</b>Scale</div><h3>Know your money</h3><dl><div><dt>Build</dt><dd>Track your income and expenses.</dd></div><div><dt>Go to market</dt><dd>Demo to 3 to 5 new people and ask about price.</dd></div></dl><div class="tags"><span class="tag">Sprint 3 review</span></div></article>
-        <article class="wkc" data-wk="11" data-st="Scale"><div class="mh"><b>Week 11</b>Scale</div><h3>Get demo ready</h3><dl><div><dt>Build</dt><dd>Make the product demo ready.</dd></div><div><dt>Go to market</dt><dd>Write a case study with a real user quote.</dd></div></dl></article>
-        <article class="wkc fin" data-wk="12" data-st="Scale"><div class="mh"><b>Week 12</b>Scale</div><h3>Pitch Day</h3><dl><div><dt>Build</dt><dd>Bring your numbers into the pitch.</dd></div><div><dt>Go to market</dt><dd>Pitch for a $150,000 investment from Honors Fund.</dd></div></dl><div class="tags"><span class="tag">Sprint 4 review</span><span class="tag q">Stage 3 main quest due</span></div></article>
+        <article class="wkc" data-wk="1" data-st="Discover"><div class="mh"><b>Week 01 mission</b>Discover</div><h3>Find your users</h3><dl><div><dt>Build</dt><dd>List two or three possible user types.</dd></div><div><dt>Go to market</dt><dd>Reach out to 20 people.</dd></div></dl></article>
+        <article class="wkc" data-wk="2" data-st="Discover"><div class="mh"><b>Week 02 mission</b>Discover</div><h3>Rank the problems</h3><dl><div><dt>Build</dt><dd>Rank the top problems you heard, and possible solutions.</dd></div><div><dt>Go to market</dt><dd>Keep the conversations going.</dd></div></dl></article>
+        <article class="wkc" data-wk="3" data-st="Discover"><div class="mh"><b>Week 03 mission</b>Discover</div><h3>Show a first version</h3><dl><div><dt>Build</dt><dd>Make a simple mockup, wireframe or demo video.</dd></div><div><dt>Go to market</dt><dd>Share it with 5 potential users and get their feedback.</dd></div></dl><div class="tags"><span class="tag">Pivot check-in</span></div></article>
+        <article class="wkc" data-wk="4" data-st="Discover"><div class="mh"><b>Week 04 mission</b>Discover</div><h3>Make your promise</h3><dl><div><dt>Build</dt><dd>Pick one user type and write your promise: the problem you solve and how.</dd></div><div><dt>Go to market</dt><dd>Keep the conversations going.</dd></div></dl><div class="tags"><span class="tag q">Stage 1 main quest due</span></div></article>
+        <article class="wkc" data-wk="5" data-st="Blueprint"><div class="mh"><b>Week 05 mission</b>Blueprint</div><h3>Ship the MVP</h3><dl><div><dt>Build</dt><dd>Give a basic MVP to your pilot users.</dd></div><div><dt>Go to market</dt><dd>Sketch how your users buy, and reach out to 20 new people.</dd></div></dl><div class="tags"><span class="tag">Sprint 1 starts</span></div></article>
+        <article class="wkc" data-wk="6" data-st="Blueprint"><div class="mh"><b>Week 06 mission</b>Blueprint</div><h3>Fix what breaks</h3><dl><div><dt>Build</dt><dd>Fix the first problems your pilots run into.</dd></div><div><dt>Go to market</dt><dd>Keep the conversations going.</dd></div></dl><div class="tags"><span class="tag">Sprint 1 review</span></div></article>
+        <article class="wkc" data-wk="7" data-st="Blueprint"><div class="mh"><b>Week 07 mission</b>Blueprint</div><h3>Do they come back?</h3><dl><div><dt>Build</dt><dd>Check whether your pilots come back.</dd></div><div><dt>Go to market</dt><dd>Demo to 3 to 5 new people and ask about price.</dd></div></dl><div class="tags"><span class="tag">Pivot, persevere or pause check-in</span></div></article>
+        <article class="wkc" data-wk="8" data-st="Blueprint"><div class="mh"><b>Week 08 mission</b>Blueprint</div><h3>Write the Blueprint</h3><dl><div><dt>Build</dt><dd>Fix whatever stops pilots from using it.</dd></div><div><dt>Go to market</dt><dd>Write your one-page Blueprint.</dd></div></dl><div class="tags"><span class="tag">Sprint 2 review</span><span class="tag q">Stage 2 main quest due</span></div></article>
+        <article class="wkc" data-wk="9" data-st="Scale"><div class="mh"><b>Week 09 mission</b>Scale</div><h3>Set up your numbers</h3><dl><div><dt>Build</dt><dd>Set up a metrics dashboard.</dd></div><div><dt>Go to market</dt><dd>Reach out to 20 new people.</dd></div></dl></article>
+        <article class="wkc" data-wk="10" data-st="Scale"><div class="mh"><b>Week 10 mission</b>Scale</div><h3>Know your money</h3><dl><div><dt>Build</dt><dd>Track your income and expenses.</dd></div><div><dt>Go to market</dt><dd>Demo to 3 to 5 new people and ask about price.</dd></div></dl><div class="tags"><span class="tag">Sprint 3 review</span></div></article>
+        <article class="wkc" data-wk="11" data-st="Scale"><div class="mh"><b>Week 11 mission</b>Scale</div><h3>Get demo ready</h3><dl><div><dt>Build</dt><dd>Make the product demo ready.</dd></div><div><dt>Go to market</dt><dd>Write a case study with a real user quote.</dd></div></dl></article>
+        <article class="wkc fin" data-wk="12" data-st="Scale"><div class="mh"><b>Week 12 mission</b>Scale</div><h3>Pitch Day</h3><dl><div><dt>Build</dt><dd>Bring your numbers into the pitch.</dd></div><div><dt>Go to market</dt><dd>Pitch for a $150,000 investment from Honors Fund.</dd></div></dl><div class="tags"><span class="tag">Sprint 4 review</span><span class="tag q">Stage 3 main quest due</span></div></article>
       </div>
     </div>
 
@@ -595,7 +632,7 @@ window.DASH90 = {
     <div class="rv">
       <span class="kicker">Hosting</span>
       <h2 class="h2" id="elig-h">Is your club <span class="acc">a fit?</span></h2>
-      <p class="lead">Your club runs the room. NGEN and Expop bring the curriculum, the interview process, the weekly tasks and the path to Honors Fund. Tick what applies to your club.</p>
+      <p class="lead">Your club runs the room. NGEN and Expop bring the curriculum, the weekly missions and the path to Honors Fund. Tick what applies to your club.</p>
     </div>
     <div class="checker rv">
       <div role="group" aria-label="Hosting checklist">
@@ -618,7 +655,7 @@ window.DASH90 = {
   <div class="wrap faq-grid">
     <div class="rv"><span class="kicker">FAQ</span><h2 class="h2" id="faq-h">Questions, <span class="acc">answered.</span></h2></div>
     <div class="faq rv" id="faqList">
-      <details><summary>What does our club do?<i aria-hidden="true">+</i></summary><div class="a"><p>Your club names campus leads, recruits 20+ student teams through a form we set up for your school, co-interviews applicants and hosts four in-person workshops. NGEN and Expop provide the curriculum, the weekly tasks, the interview process and the path to Honors Fund.</p></div></details>
+      <details><summary>What does our club do?<i aria-hidden="true">+</i></summary><div class="a"><p>Your club names campus leads, recruits 20+ student teams through a form we set up for your school, co-interviews applicants and hosts four in-person workshops. NGEN and Expop provide the curriculum, the weekly missions and the path to Honors Fund.</p></div></details>
       <details><summary>How are host campuses selected?<i aria-hidden="true">+</i></summary><div class="a"><p>Hosting is application based. Clubs apply, we talk with your leads, and about three campuses are selected per cohort. Student teams at selected campuses then apply and interview to join.</p></div></details>
       <details><summary>When are the workshops?<i aria-hidden="true">+</i></summary><div class="a"><p>Four in-person workshops, in weeks 1, 5, 9 and 12, ending with your campus Pitch Day. Your club sets the exact dates.</p></div></details>
       
