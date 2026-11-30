@@ -221,6 +221,17 @@ h1,h2,h3{font-stretch:115%;letter-spacing:-.03em;text-wrap:balance;font-weight:8
 .wkc dl div{padding:12px 14px;border-radius:12px;background:var(--bg-2)}
 .wkc dt{font:800 12.5px var(--f);color:var(--navy);margin-bottom:4px}
 .wkc dd{margin:0;font-size:15px;line-height:1.45;color:var(--text-2)}
+.wkc .ms{margin-top:12px;display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:12px;background:var(--bg-2);font:600 16px/1.45 var(--f);color:var(--navy-deep)}
+.wkc .ms::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--orange);margin-top:8px}
+.wkc.active .ms{background:var(--orange-soft)}
+.commit{margin-top:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px;align-items:center;padding:clamp(26px,3.5vw,40px);border-radius:var(--r);background:#fff;border:1.5px solid var(--orange);box-shadow:var(--shadow)}
+.commit h3{font-size:clamp(26px,2.8vw,36px);line-height:1.05}
+.commit h3 span{color:var(--orange)}
+.commit p{color:var(--text-2)}
+.commit p b{color:var(--navy-deep)}
+.commit .give{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.commit .give span{font:700 13.5px var(--f);padding:7px 12px;border-radius:999px;background:var(--bg-2);color:var(--navy)}
+@media (max-width:900px){.commit{grid-template-columns:1fr}}
 .wkc .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .wkc .tag{font:700 13px var(--f);padding:6px 12px;border-radius:999px;background:var(--navy);color:#fff}
 .wkc .tag.q{background:var(--orange-soft);color:var(--orange-2)}
@@ -408,7 +419,7 @@ window.DASH90 = {
         <span class="ln"><span>in 90 days.</span></span>
         <span class="ln"><span class="o">Pitch it for $150K.</span></span>
       </h1>
-      <p class="sub fade d1">Dash90 is a selective, application based online incubator for college founders. Every week you build something and talk to real users. By day 90 you'll have pilot users, a case study and a tested pitch, and top teams are reviewed by <b>Honors Fund for a $150,000 investment.</b></p>
+      <p class="sub fade d1">Dash90 is a selective, application based online incubator for college founders. Every week your team takes on one high leverage mission, with live guidance from our team. By day 90 you'll have pilot users, a case study and a tested pitch, and top teams are reviewed by <b>Honors Fund for a $150,000 investment.</b></p>
       <div class="cta fade d2">
         <a class="btn btn-primary" href="#" data-apply="public" target="_blank" rel="noopener">Apply with your team<svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <a class="btn btn-line" href="#program">See the 90 days</a>
@@ -468,8 +479,8 @@ window.DASH90 = {
         </div>
       </article>
       <article class="bx s2 rv d1">
-        <h3>A mission every week.</h3>
-        <p>One mission that moves the needle, then a live session to review it together.</p>
+        <h3>One mission. Maximum leverage.</h3>
+        <p>Each week, the single highest leverage move for your startup, set with our team.</p>
         <div class="wkx"><div><b>Mission</b><span>Ship the MVP to your pilot users.</span></div><div><b>Update</b><span>Share what you shipped and learned.</span></div><div><b>Live</b><span>Solve the biggest challenges together.</span></div></div>
       </article>
       <article class="bx s2 rv d2">
@@ -515,14 +526,22 @@ window.DASH90 = {
     <div class="rhythm">
       <div class="rh-head rv">
         <h3 class="t">How every week works.</h3>
-        <p>Each week has one mission built to move the needle for your startup. Then we work through it together.</p>
+        <p>No busywork. Each week has one mission, the move that matters most for your startup right now. Then we work through it together.</p>
       </div>
       <ol class="rsteps">
-        <li class="rv"><span class="num">1</span><span class="when">All week</span><h4>Take on your mission</h4><p>A focused mission with a build task and a go to market task, designed to move your startup forward that week.</p></li>
+        <li class="rv"><span class="num">1</span><span class="when">All week</span><h4>Take on your mission</h4><p>One focused mission: the single highest leverage move for your startup that week, set with guidance from our team.</p></li>
         <li class="rv d1"><span class="num">2</span><span class="when">Before the session</span><h4>Share your update</h4><p>Tell us what you shipped, what you learned and where you're stuck, so the session starts where you actually are.</p></li>
         <li class="live rv d2"><span class="num">3</span><span class="when">Weekly live session</span><h4>Work through it together</h4><ul><li>Work through the biggest challenges live</li><li>Discuss the main takeaways from the week</li><li>Align on lessons and improvements together</li><li>Leave with the best next steps for the week ahead</li></ul></li>
       </ol>
       <p class="rh-note rv"><b>Guidance from the NGEN and Expop team along the way</b>, with a review of your progress every week.</p>
+      <div class="commit rv">
+        <div><h3>We bring the structure. <span>You bring the work.</span></h3></div>
+        <div>
+          <p>Dash90 gives you the tools, a clear mission each week, weekly check-ins and reviews, and guidance from our team. The real progress happens between sessions. <b>This program is built for teams who take every mission seriously and do the work outside the room.</b> The teams that do get the most out of it.</p>
+          <div class="give"><span>Tools and playbooks</span><span>Weekly mission</span><span>Weekly check-in and review</span><span>Guidance from our team</span></div>
+        </div>
+      </div>
+
     </div>
 
     <div class="prog">
@@ -535,18 +554,18 @@ window.DASH90 = {
         <!--@dialnote--><p class="note">Share your update before every weekly session, and get a review of your progress every week.</p><!--/@dialnote-->
       </div>
       <div class="weeks" id="weeks">
-        <article class="wkc" data-wk="1" data-st="Discover"><div class="mh"><b>Week 01 mission</b>Discover</div><h3>Find your users</h3><dl><div><dt>Build</dt><dd>List two or three possible user types.</dd></div><div><dt>Go to market</dt><dd>Reach out to 20 people.</dd></div></dl></article>
-        <article class="wkc" data-wk="2" data-st="Discover"><div class="mh"><b>Week 02 mission</b>Discover</div><h3>Rank the problems</h3><dl><div><dt>Build</dt><dd>Rank the top problems you heard, and possible solutions.</dd></div><div><dt>Go to market</dt><dd>Keep the conversations going.</dd></div></dl></article>
-        <article class="wkc" data-wk="3" data-st="Discover"><div class="mh"><b>Week 03 mission</b>Discover</div><h3>Show a first version</h3><dl><div><dt>Build</dt><dd>Make a simple mockup, wireframe or demo video.</dd></div><div><dt>Go to market</dt><dd>Share it with 5 potential users and get their feedback.</dd></div></dl><div class="tags"><span class="tag">Pivot check-in</span></div></article>
-        <article class="wkc" data-wk="4" data-st="Discover"><div class="mh"><b>Week 04 mission</b>Discover</div><h3>Make your promise</h3><dl><div><dt>Build</dt><dd>Pick one user type and write your promise: the problem you solve and how.</dd></div><div><dt>Go to market</dt><dd>Keep the conversations going.</dd></div></dl><div class="tags"><span class="tag q">Stage 1 main quest due</span></div></article>
-        <article class="wkc" data-wk="5" data-st="Blueprint"><div class="mh"><b>Week 05 mission</b>Blueprint</div><h3>Ship the MVP</h3><dl><div><dt>Build</dt><dd>Give a basic MVP to your pilot users.</dd></div><div><dt>Go to market</dt><dd>Sketch how your users buy, and reach out to 20 new people.</dd></div></dl></article>
-        <article class="wkc" data-wk="6" data-st="Blueprint"><div class="mh"><b>Week 06 mission</b>Blueprint</div><h3>Fix what breaks</h3><dl><div><dt>Build</dt><dd>Fix the first problems your pilots run into.</dd></div><div><dt>Go to market</dt><dd>Keep the conversations going.</dd></div></dl></article>
-        <article class="wkc" data-wk="7" data-st="Blueprint"><div class="mh"><b>Week 07 mission</b>Blueprint</div><h3>Do they come back?</h3><dl><div><dt>Build</dt><dd>Check whether your pilots come back.</dd></div><div><dt>Go to market</dt><dd>Demo to 3 to 5 new people and ask about price.</dd></div></dl><div class="tags"><span class="tag">Pivot, persevere or pause check-in</span></div></article>
-        <article class="wkc" data-wk="8" data-st="Blueprint"><div class="mh"><b>Week 08 mission</b>Blueprint</div><h3>Write the Blueprint</h3><dl><div><dt>Build</dt><dd>Fix whatever stops pilots from using it.</dd></div><div><dt>Go to market</dt><dd>Write your one-page Blueprint.</dd></div></dl><div class="tags"><span class="tag q">Stage 2 main quest due</span></div></article>
-        <article class="wkc" data-wk="9" data-st="Scale"><div class="mh"><b>Week 09 mission</b>Scale</div><h3>Set up your numbers</h3><dl><div><dt>Build</dt><dd>Set up a metrics dashboard.</dd></div><div><dt>Go to market</dt><dd>Reach out to 20 new people.</dd></div></dl></article>
-        <article class="wkc" data-wk="10" data-st="Scale"><div class="mh"><b>Week 10 mission</b>Scale</div><h3>Know your money</h3><dl><div><dt>Build</dt><dd>Track your income and expenses.</dd></div><div><dt>Go to market</dt><dd>Demo to 3 to 5 new people and ask about price.</dd></div></dl></article>
-        <article class="wkc" data-wk="11" data-st="Scale"><div class="mh"><b>Week 11 mission</b>Scale</div><h3>Get demo ready</h3><dl><div><dt>Build</dt><dd>Make the product demo ready.</dd></div><div><dt>Go to market</dt><dd>Write a case study with a real user quote.</dd></div></dl></article>
-        <article class="wkc fin" data-wk="12" data-st="Scale"><div class="mh"><b>Week 12 mission</b>Scale</div><h3>Pitch Day</h3><dl><div><dt>Build</dt><dd>Bring your numbers into the pitch.</dd></div><div><dt>Go to market</dt><dd>Pitch for a $150,000 investment from Honors Fund.</dd></div></dl><div class="tags"><span class="tag q">Stage 3 main quest due</span></div></article>
+        <article class="wkc" data-wk="1" data-st="Discover"><div class="mh"><b>Week 01 mission</b>Discover</div><h3>Find your users</h3><p class="ms">Talk to 20 potential users and narrow down the two or three user types who feel the problem most.</p></article>
+        <article class="wkc" data-wk="2" data-st="Discover"><div class="mh"><b>Week 02 mission</b>Discover</div><h3>Rank the problems</h3><p class="ms">Rank the problems you heard and choose the one most worth solving.</p></article>
+        <article class="wkc" data-wk="3" data-st="Discover"><div class="mh"><b>Week 03 mission</b>Discover</div><h3>Show a first version</h3><p class="ms">Put a simple mockup or demo video in front of 5 potential users and capture their feedback.</p><div class="tags"><span class="tag">Pivot check-in</span></div></article>
+        <article class="wkc" data-wk="4" data-st="Discover"><div class="mh"><b>Week 04 mission</b>Discover</div><h3>Make your promise</h3><p class="ms">Pick one user type and write your one sentence promise: the problem you solve and how.</p><div class="tags"><span class="tag q">Stage 1 main quest due</span></div></article>
+        <article class="wkc" data-wk="5" data-st="Blueprint"><div class="mh"><b>Week 05 mission</b>Blueprint</div><h3>Ship the MVP</h3><p class="ms">Get a basic MVP into your pilot users' hands.</p></article>
+        <article class="wkc" data-wk="6" data-st="Blueprint"><div class="mh"><b>Week 06 mission</b>Blueprint</div><h3>Fix what breaks</h3><p class="ms">Fix the first problems your pilots run into, fast.</p></article>
+        <article class="wkc" data-wk="7" data-st="Blueprint"><div class="mh"><b>Week 07 mission</b>Blueprint</div><h3>Do they come back?</h3><p class="ms">Find out whether pilots come back, and what new users would pay.</p><div class="tags"><span class="tag">Pivot, persevere or pause check-in</span></div></article>
+        <article class="wkc" data-wk="8" data-st="Blueprint"><div class="mh"><b>Week 08 mission</b>Blueprint</div><h3>Write the Blueprint</h3><p class="ms">Write your one-page Blueprint: your MVP, key assumption tests and pilot feedback on price.</p><div class="tags"><span class="tag q">Stage 2 main quest due</span></div></article>
+        <article class="wkc" data-wk="9" data-st="Scale"><div class="mh"><b>Week 09 mission</b>Scale</div><h3>Set up your numbers</h3><p class="ms">Set up a metrics dashboard that tracks users, weekly use and revenue.</p></article>
+        <article class="wkc" data-wk="10" data-st="Scale"><div class="mh"><b>Week 10 mission</b>Scale</div><h3>Know your money</h3><p class="ms">Get your numbers in order: income, expenses and pricing tested with new users.</p></article>
+        <article class="wkc" data-wk="11" data-st="Scale"><div class="mh"><b>Week 11 mission</b>Scale</div><h3>Get demo ready</h3><p class="ms">Make the product demo ready and capture a real user case study.</p></article>
+        <article class="wkc fin" data-wk="12" data-st="Scale"><div class="mh"><b>Week 12 mission</b>Scale</div><h3>Pitch Day</h3><p class="ms">Pitch for a $150,000 investment from Honors Fund.</p><div class="tags"><span class="tag q">Stage 3 main quest due</span></div></article>
       </div>
     </div>
 
@@ -639,7 +658,7 @@ window.DASH90 = {
         <button class="req" role="checkbox" aria-checked="false"><span class="box"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>Our startup includes software</strong><span class="d">Hardware, marketplaces and services count if software is part of what you ship.</span></span></button>
         <button class="req" role="checkbox" aria-checked="false"><span class="box"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>At least one founder is in college</strong><span class="d">Currently enrolled at a US college or university.</span></span></button>
         <button class="req" role="checkbox" aria-checked="false"><span class="box"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>We're incorporated, or plan to be</strong><span class="d">Not yet? That's fine. We'll point you in the right direction.</span></span></button>
-        <button class="req" role="checkbox" aria-checked="false"><span class="box"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>We'll show up every week</strong><span class="d">Teams commit to every weekly session on Zoom.</span></span></button>
+        <button class="req" role="checkbox" aria-checked="false"><span class="box"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>We'll do the work every week</strong><span class="d">Teams commit to every weekly session and to completing each mission between sessions.</span></span></button>
       </div>
       <div class="result" id="result" aria-live="polite">
         <div><p id="resultTxt">0 of 4 checked</p><div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
@@ -656,8 +675,9 @@ window.DASH90 = {
     <div class="rv"><span class="kicker">FAQ</span><h2 class="h2" id="faq-h">Questions, <span class="acc">answered.</span></h2></div>
     <div class="faq rv" id="faqList">
       <details><summary>Who runs Dash90?<i aria-hidden="true">+</i></summary><div class="a"><p>Dash90 is run by <a href="https://www.ngennetwork.org" target="_blank" rel="noopener">NGEN</a>, the NextGen Entrepreneurship Network, a 501(c)(3) nonprofit that backs student founders, and <a href="https://expop.io" target="_blank" rel="noopener">Expop</a>, whose College Accelerator curriculum the program follows.</p></div></details>
+      <details><summary>What do you expect from teams?<i aria-hidden="true">+</i></summary><div class="a"><p>Commitment. We bring the tools, the weekly mission, check-ins, reviews and guidance, but the progress happens between sessions. Teams are expected to complete each mission, share an honest update before every session and show up ready to work. Teams that do the work get the most from Dash90.</p></div></details>
       <details><summary>How selective is Dash90?<i aria-hidden="true">+</i></summary><div class="a"><p>Dash90 is application based. Every team applies and interviews with our team, and accepted teams join the cohort at the first session. Apply before December 31 for priority review.</p></div></details>
-      <details><summary>How do the weekly sessions work?<i aria-hidden="true">+</i></summary><div class="a"><p>Every week your team takes on one mission, with a build task and a go to market task. Before each live session on Zoom, you share your update: what you shipped, what you learned and where you're stuck. In the session we work through the biggest challenges live, discuss the main takeaways and align on lessons, improvements and next steps together. Every team gets a review of its progress every week, plus pivot check-ins at weeks 3 and 7.</p></div></details>
+      <details><summary>How do the weekly sessions work?<i aria-hidden="true">+</i></summary><div class="a"><p>Every week your team takes on one mission: the single highest leverage move for your startup that week. Before each live session on Zoom, you share your update: what you shipped, what you learned and where you're stuck. In the session we work through the biggest challenges live, discuss the main takeaways and align on lessons, improvements and next steps together. Every team gets a review of its progress every week, plus pivot check-ins at weeks 3 and 7.</p></div></details>
       <details><summary>Can I join from any school?<i aria-hidden="true">+</i></summary><div class="a"><p>Yes. Dash90 is open to teams at any US college or university. At least one founder needs to be currently enrolled.</p></div></details>
       <details><summary>What if our idea isn't working?<i aria-hidden="true">+</i></summary><div class="a"><p>That's what the Pivot Path is for. At the week 3 and week 7 check-ins you look at clear warning signs and decide whether to pivot, persevere or pause. Teams that pivot keep their contacts, notes and code, and rejoin the schedule.</p></div></details>
       <details><summary>Do we need to be incorporated before applying?<i aria-hidden="true">+</i></summary><div class="a"><p>No. You need to be incorporated or plan to be.</p></div></details>
