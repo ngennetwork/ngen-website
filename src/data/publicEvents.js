@@ -15,20 +15,23 @@ const ENRICH = {
     href: conference.url,
     linkLabel: home.calendar.card.cta,
     format: conference.format,
-    // No photo of the 2027 conference. The old file is an earlier panel.
-    photo: "",
+    photoAlt: "Students and guests gathered in front of a Trailblazers Conference screen at an NGEN conference",
   },
-  "student-founder-summit-sf-2026": {
-    photoAlt: "Students gathered in a bright loft with green sofas at the NGEN Student Founder Summit in San Francisco",
+  "founder-trek-nyc-2026": {
+    photoAlt: "People seated around a conference table during the NGEN NYC Founder Trek",
   },
   "spacetech-conference-2026": {
-    photoAlt: "Three students with NGEN badges looking at a laptop during a workshop at the NGEN Spacetech Conference in New York",
-  },
-  "founder-trek-laconia-2026": {
-    photoAlt: "Students listening to the team at Laconia Capital Group during an NGEN Founder Trek visit",
+    photoAlt: "An audience facing a stage at the NGEN Spacetech Conference",
   },
   "rtp-student-entrepreneurship-conference-2026": {
     linkLabel: "Luma",
+    photoAlt: "Students posing in front of an NGEN screen at the NGEN RTP Student Founder Conference",
+  },
+  "student-founder-summit-sf-2026": {
+    photoAlt: "Students gathered under a screen reading NGEN Student Founder Summit at the NGEN SF Student Founder Summit",
+  },
+  "founder-trek-laconia-2026": {
+    photoAlt: "Students listening to the team at Laconia Capital Group during the NGEN NYC Founder Trek",
   },
 };
 

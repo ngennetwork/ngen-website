@@ -60,6 +60,7 @@ function UpcomingCard({ event, now, featured = false }) {
       <div className="flex flex-col gap-2 p-6 sm:p-8">
         <p className="text-[0.8125rem] font-medium tracking-[0.12em] uppercase text-slate">{event.dateLabel || "\u00a0"}</p>
         <h3 className="font-display text-[clamp(1.35rem,1.1rem+0.6vw,1.75rem)] leading-tight tracking-[-0.02em]">{event.title}</h3>
+        {featured && event.partner && <p className="text-small text-ink">with {event.partner}</p>}
         <p className="text-small text-ink">{where || "\u00a0"}</p>
         {event.description && <p className="max-w-[48ch] text-base text-slate">{event.description}</p>}
         <div className="mt-auto pt-4">
@@ -120,7 +121,6 @@ function CardMedia({ event, featured = false, className = "" }) {
       ) : featured ? (
         <div className="absolute inset-0 flex flex-col items-start justify-center px-6 text-white sm:px-8">
           <p className="font-display text-[clamp(3.25rem,7vw,5.75rem)] leading-none tracking-[-0.045em]">$150K</p>
-          {event.partner && <p className="mt-3 text-[0.8125rem] font-medium tracking-[0.16em] uppercase">{event.partner}</p>}
         </div>
       ) : (
         <div className="absolute inset-0 flex items-center justify-center px-6">

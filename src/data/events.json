@@ -1,7 +1,7 @@
 [
   {
     "id": "honors-fund-150k-2026",
-    "title": "NGEN x Honors Fund $150K University Pitch Competition",
+    "title": "NGEN $150K University Pitch Competition",
     "partner": "Honors Fund",
     "date": "December 8, 2026",
     "startsAt": "2026-12-08T00:00:00-05:00",
@@ -21,6 +21,7 @@
   {
     "id": "ivy-league-entrepreneurship-conference-2027",
     "title": "Ivy League Entrepreneurship Conference",
+    "photo": "/events/ivy-league-conference.jpg",
     "date": "April 18, 2027",
     "startsAt": "2027-04-18T00:00:00-04:00",
     "endsAt": "2027-04-19T00:00:00-04:00",
@@ -33,7 +34,8 @@
   },
   {
     "id": "founder-trek-nyc-2026",
-    "title": "NGEN Founder Trek NYC",
+    "title": "NGEN NYC Founder Trek",
+    "photo": "/events/nyc-founder-trek-nov.jpg",
     "date": "November 20, 2026",
     "startsAt": "2026-11-20T00:00:00-05:00",
     "endsAt": "2026-11-21T00:00:00-05:00",
@@ -51,14 +53,15 @@
     "endsAt": "2026-11-07T00:00:00-05:00",
     "location": "New York City",
     "description": "A one-day conference in Manhattan for student space founders and researchers.",
-    "photo": "/startup-challenge/spacetech-workshop.jpg",
+    "photo": "/events/spacetech-conference.jpg",
     "audience": [
       "founders"
     ]
   },
   {
     "id": "rtp-student-entrepreneurship-conference-2026",
-    "title": "RTP Student Entrepreneurship Conference",
+    "title": "NGEN RTP Student Founder Conference",
+    "photo": "/events/rtp-student-founder-conference.jpg",
     "date": "October 23, 2026",
     "startsAt": "2026-10-23T00:00:00-04:00",
     "endsAt": "2026-10-24T00:00:00-04:00",
@@ -71,7 +74,7 @@
   },
   {
     "id": "ivy-plus-founders-funders-2026",
-    "title": "Ivy+ Founders x Funders Mixer",
+    "title": "NGEN Ivy+ Founders x Funders Mixer",
     "date": "October 21, 2026",
     "startsAt": "2026-10-21T18:00:00-04:00",
     "endsAt": "2026-10-21T21:00:00-04:00",
@@ -84,20 +87,20 @@
   },
   {
     "id": "student-founder-summit-sf-2026",
-    "title": "NGEN Student Founder Summit",
+    "title": "NGEN SF Student Founder Summit",
     "date": "October 10, 2026",
     "startsAt": "2026-10-10T00:00:00-07:00",
     "endsAt": "2026-10-11T00:00:00-07:00",
     "location": "San Francisco",
     "description": "NGEN’s first West Coast summit during SF Tech Week, with 140+ student founders from Stanford, Berkeley, Caltech, UCLA, USC and beyond.",
-    "photo": "/startup-challenge/student-founder-summit-sf.jpg",
+    "photo": "/events/sf-student-founder-summit.jpg",
     "audience": [
       "founders"
     ]
   },
   {
     "id": "founder-trek-laconia-2026",
-    "title": "Founder Trek",
+    "title": "NGEN NYC Founder Trek",
     "date": "July 17, 2026",
     "startsAt": "2026-07-17T00:00:00-04:00",
     "endsAt": "2026-07-18T00:00:00-04:00",
