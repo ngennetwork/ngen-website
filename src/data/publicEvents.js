@@ -10,6 +10,9 @@ import { conference, home } from "@/content/site";
  */
 
 const ENRICH = {
+  "honors-fund-150k-2026": {
+    photoAlt: "A speaker pointing at a slide while students watch at an NGEN pitch competition",
+  },
   "ivy-league-entrepreneurship-conference-2027": {
     dateLabel: conference.dateLabel,
     href: conference.url,
