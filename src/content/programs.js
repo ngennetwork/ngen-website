@@ -43,7 +43,7 @@ export const programs = [
     featured: conference.name,
     summary: conference.motto,
     description:
-      "The Ivy League Entrepreneurship Conference is NGEN’s conference: invite-only, where world-class student entrepreneurs meet today’s most influential leaders face to face. What began as an intimate New York gathering returns on a larger stage in New\u00a0York\u00a0City on April\u00a017,\u00a02027.",
+      "The Ivy League Entrepreneurship Conference is NGEN’s conference: invite-only, where world-class student entrepreneurs meet today’s most influential leaders face to face. What began as an intimate New York gathering returns on a larger stage in New\u00a0York\u00a0City on April\u00a018,\u00a02027.",
     audience: "Student entrepreneurs, by invitation",
     apply: { label: "Request an invite", href: `${conference.url}/invite` },
     // TODO(photo): keep until a photo from the 2027 conference exists.

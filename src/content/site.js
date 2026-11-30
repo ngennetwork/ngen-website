@@ -14,7 +14,7 @@ export const conference = {
   name: "Ivy League Entrepreneurship Conference",
   // Noon keeps the date right in any time zone; the start time is TBD.
   startsAt: "2027-04-18T12:00:00-04:00",
-  dateLabel: "April 17, 2027",
+  dateLabel: "April 18, 2027",
   city: "New York City",
   format: "Invite-only",
   // The conference's fixed motto, verbatim.
@@ -193,7 +193,7 @@ export const home = {
       {
         label: "April 2027",
         title: "The Ivy League Entrepreneurship\u00a0Conference",
-        body: "NGEN’s flagship, invite-only, in New\u00a0York\u00a0City on April\u00a017,\u00a02027.",
+        body: "NGEN’s flagship, invite-only, in New\u00a0York\u00a0City on April\u00a018,\u00a02027.",
         // No photo of it exists yet, so it shows the conference's own wordmark.
         // TODO(photo): swap for a photo once the conference has one.
         mark: conference.wordmark,

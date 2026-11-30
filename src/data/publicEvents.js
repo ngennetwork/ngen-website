@@ -4,68 +4,33 @@ import { conference, home } from "@/content/site";
 /**
  * What the homepage and /events list.
  *
- * Dated rows come from events.json, so a new event with a `date` (and, when
- * the day matters, `endsAt`) shows up without a layout change. The rows
- * below have no date in the repo: they are named only where a caption
- * already names them, with no attendance and no invented day.
- *
- * Not listed, because the repo does not record them: an RTP event on
- * Oct 23 2026, or a San Francisco summit on Oct 10 2026 with a headcount.
+ * Dated rows come from events.json. endsAt is when a row leaves Upcoming,
+ * on the visitor's clock. Fields here are display-only: the conference
+ * link, photo alts, and the one Luma event link.
  */
 
 const ENRICH = {
   "ivy-league-entrepreneurship-conference-2027": {
-    // The public lockup says April 17; noon on the 18th is only so the
-    // calendar day survives every time zone. Show the lockup, and keep
-    // the event upcoming through the end of that day.
     dateLabel: conference.dateLabel,
-    startsAt: "2027-04-17T00:00:00-04:00",
-    endsAt: "2027-04-18T00:00:00-04:00",
     href: conference.url,
     linkLabel: home.calendar.card.cta,
     format: conference.format,
-    // No photo of the 2027 conference. The file on this record is an earlier panel.
+    // No photo of the 2027 conference. The old file is an earlier panel.
     photo: "",
   },
-  "ivy-alumni-2026": {
-    photoAlt: "A speaker on stage in front of NGEN’s slide: building the Ivy+ intercollegiate entrepreneurship ecosystem",
-    photoPosition: "50% 38%",
-  },
-  // site.js labels this file as the first conference in New York, not San Francisco.
-  "west-coast-conference-2026": {
-    photo: "",
-  },
-};
-
-/** Captions already on the site. No date, so they follow the dated past events. */
-const RECORDED = [
-  {
-    id: "student-founder-summit-sf",
-    title: "NGEN Student Founder Summit",
-    location: "San Francisco",
-    photo: "/startup-challenge/student-founder-summit-sf.jpg",
+  "student-founder-summit-sf-2026": {
     photoAlt: "Students gathered in a bright loft with green sofas at the NGEN Student Founder Summit in San Francisco",
   },
-  {
-    id: "spacetech-conference",
-    title: "NGEN Spacetech Conference",
-    location: "New York",
-    photo: "/startup-challenge/spacetech-workshop.jpg",
+  "spacetech-conference-2026": {
     photoAlt: "Three students with NGEN badges looking at a laptop during a workshop at the NGEN Spacetech Conference in New York",
   },
-  {
-    id: "founder-trek-insight",
-    title: "NGEN Founder Trek at Insight Partners, New York",
-    photo: "/startup-challenge/founder-trek-insight-partners-close.jpg",
-    photoAlt: "Students around a boardroom table at Insight Partners in New York, with the skyline in the windows and a slide reading Invest in the Future of Technology with Insight Partners",
-  },
-  {
-    id: "founder-trek-laconia",
-    title: "NGEN Founder Trek visit to Laconia Capital Group",
-    photo: "/startup-challenge/founder-trek-laconia-close.jpg",
+  "founder-trek-laconia-2026": {
     photoAlt: "Students listening to the team at Laconia Capital Group during an NGEN Founder Trek visit",
   },
-];
+  "rtp-student-entrepreneurship-conference-2026": {
+    linkLabel: "Luma",
+  },
+};
 
 export const NEXT_EVENT_LINE = "Next event announced soon.";
 
@@ -85,7 +50,7 @@ function normalize(event) {
 }
 
 export function listPublicEvents() {
-  return [...events.map(normalize).filter(Boolean), ...RECORDED];
+  return events.map(normalize).filter(Boolean);
 }
 
 /** Upcoming soonest-first, then past newest-first. Undated rows stay at the end. */

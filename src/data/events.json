@@ -19,45 +19,91 @@
     ]
   },
   {
-    "id": "ivy-alumni-2026",
-    "title": "Ivy League Alumni Event",
-    "date": "October 2, 2026",
-    "startsAt": "2026-10-02T00:00:00-04:00",
-    "endsAt": "2026-10-03T00:00:00-04:00",
-    "location": "New York City",
-    "description": "Connecting student founders with alumni operators and investors across the Ivy+ network.",
-    "targetAudience": "Alumni operators and investors across the Ivy+ network",
-    "audience": [
-      "investors"
-    ],
-    "photo": "/about/events/A78A2335.JPG"
-  },
-  {
-    "id": "west-coast-conference-2026",
-    "title": "West Coast Conference",
-    "date": "October 16, 2026",
-    "startsAt": "2026-10-16T00:00:00-04:00",
-    "endsAt": "2026-10-17T00:00:00-04:00",
-    "location": "San Francisco",
-    "description": "Bringing NGEN beyond the East Coast with Stanford, Caltech, and UCLA.",
-    "targetAudience": "West Coast investors - Stanford, Caltech, and UCLA founders",
-    "audience": [
-      "investors"
-    ],
-    "photo": "/about/events/Copy of DSC06488.jpg"
-  },
-  {
     "id": "ivy-league-entrepreneurship-conference-2027",
     "title": "Ivy League Entrepreneurship Conference",
     "date": "April 18, 2027",
-    "startsAt": "2027-04-17T00:00:00-04:00",
-    "endsAt": "2027-04-18T00:00:00-04:00",
+    "startsAt": "2027-04-18T00:00:00-04:00",
+    "endsAt": "2027-04-19T00:00:00-04:00",
     "location": "New York City",
-    "description": "Our flagship event, and the largest audience of the year.",
-    "targetAudience": "Our flagship event - the largest audience of the year",
+    "description": "NGEN’s flagship, invite-only conference in New York City.",
+    "targetAudience": "Invite-only conference in New York City",
     "audience": [
       "investors"
-    ],
-    "photo": "/about/events/conferences.jpg"
+    ]
+  },
+  {
+    "id": "founder-trek-nyc-2026",
+    "title": "NGEN Founder Trek NYC",
+    "date": "November 20, 2026",
+    "startsAt": "2026-11-20T00:00:00-05:00",
+    "endsAt": "2026-11-21T00:00:00-05:00",
+    "location": "New York",
+    "description": "Student founders visited Harlem Capital, Gaingels, RiverPark Ventures and J.P. Morgan.",
+    "audience": [
+      "founders"
+    ]
+  },
+  {
+    "id": "spacetech-conference-2026",
+    "title": "NGEN Spacetech Conference",
+    "date": "November 6, 2026",
+    "startsAt": "2026-11-06T00:00:00-05:00",
+    "endsAt": "2026-11-07T00:00:00-05:00",
+    "location": "New York City",
+    "description": "A one-day conference in Manhattan for student space founders and researchers.",
+    "photo": "/startup-challenge/spacetech-workshop.jpg",
+    "audience": [
+      "founders"
+    ]
+  },
+  {
+    "id": "rtp-student-entrepreneurship-conference-2026",
+    "title": "RTP Student Entrepreneurship Conference",
+    "date": "October 23, 2026",
+    "startsAt": "2026-10-23T00:00:00-04:00",
+    "endsAt": "2026-10-24T00:00:00-04:00",
+    "location": "Durham, NC",
+    "description": "NGEN’s first Research Triangle conference, held at Frontier RTP with about 100 students from UNC, Duke, NC State and other North Carolina universities.",
+    "href": "https://luma.com/mn4b11xh",
+    "audience": [
+      "founders"
+    ]
+  },
+  {
+    "id": "ivy-plus-founders-funders-2026",
+    "title": "Ivy+ Founders x Funders Mixer",
+    "date": "October 21, 2026",
+    "startsAt": "2026-10-21T18:00:00-04:00",
+    "endsAt": "2026-10-21T21:00:00-04:00",
+    "location": "New York City",
+    "description": "An evening mixer for Ivy+ alumni founders, investors and industry mentors at Idealist in New York.",
+    "audience": [
+      "founders",
+      "investors"
+    ]
+  },
+  {
+    "id": "student-founder-summit-sf-2026",
+    "title": "NGEN Student Founder Summit",
+    "date": "October 10, 2026",
+    "startsAt": "2026-10-10T00:00:00-07:00",
+    "endsAt": "2026-10-11T00:00:00-07:00",
+    "location": "San Francisco",
+    "description": "NGEN’s first West Coast summit during SF Tech Week, with 140+ student founders from Stanford, Berkeley, Caltech, UCLA, USC and beyond.",
+    "photo": "/startup-challenge/student-founder-summit-sf.jpg",
+    "audience": [
+      "founders"
+    ]
+  },
+  {
+    "id": "founder-trek-laconia-2026",
+    "title": "Founder Trek",
+    "date": "July 17, 2026",
+    "startsAt": "2026-07-17T00:00:00-04:00",
+    "endsAt": "2026-07-18T00:00:00-04:00",
+    "photo": "/startup-challenge/founder-trek-laconia-close.jpg",
+    "audience": [
+      "founders"
+    ]
   }
 ]

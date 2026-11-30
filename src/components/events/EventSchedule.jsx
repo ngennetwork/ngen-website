@@ -117,6 +117,12 @@ function RecentCard({ event }) {
         <h3 className="font-display text-[1.25rem] leading-tight tracking-[-0.02em]">{event.title}</h3>
         {event.location && <p className="text-small text-ink">{event.location}</p>}
         {event.description && <p className="text-small text-slate">{event.description}</p>}
+        {event.href && (
+          <a href={event.href} target="_blank" rel="noopener noreferrer" className="link mt-1 text-small">
+            {event.linkLabel}
+            <span className="sr-only"> {site.labels.newTab}</span>
+          </a>
+        )}
       </div>
     </li>
   );
