@@ -9,6 +9,8 @@ export const zhHans = {
   emailSubject: "NGEN 创业实战营",
   applyPath: "https://calendly.com/ngen-network/global-fellowship",
   consultFallback: "找不到合适的时间？请发邮件至",
+  bookTitle: "预约私人咨询",
+  bookBody: "与我们的团队进行20分钟 Zoom 通话，可用英语或普通话。选择适合你的时间。",
   admission: "申请以滚动方式审核，截止日期为2026年12月18日（星期五）。",
   noIdea: "无需已有公司或构思。",
   feesNote: "课程费用和付款方式，会在个别咨询时说明。",

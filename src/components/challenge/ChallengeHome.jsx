@@ -347,7 +347,7 @@ function Home() {
         </div>
       </section>
 
-      <section id="request" aria-labelledby="join-title" className="bg-snow">
+      <section aria-labelledby="join-title" className="bg-snow">
         <div className={SECTION}>
           <h2 id="steps-title" className="font-display text-h2">
             {join.stepsTitle}
@@ -363,7 +363,8 @@ function Home() {
               </li>
             ))}
           </ol>
-          <div className="mt-16 flex max-w-[40rem] flex-col gap-5">
+          <div className="mt-16 grid items-start gap-y-8 lg:grid-cols-12 lg:gap-x-8">
+          <div className="flex flex-col gap-5 lg:col-span-5">
             <h2 id="join-title" className="font-display text-h2">
               {join.title}
             </h2>
@@ -390,6 +391,23 @@ function Home() {
                 {site.email}
               </a>
             </p>
+          </div>
+          <div id="request" className="scroll-mt-28 lg:col-span-7">
+            <div id="request-form" className={`${CARD} gap-4`}>
+              <h3 className="font-display text-h3">{copy.bookTitle}</h3>
+              <p className={MUTED}>{copy.bookBody}</p>
+              <a href={copy.applyPath} target="_blank" rel="noopener noreferrer" className="btn self-start bg-[#1c3a2a] text-[#fbfaf7] hover:bg-[#274e39]">
+                {join.cta}
+                <span className="sr-only"> {site.labels.newTab}</span>
+              </a>
+              <p className="text-small text-slate">
+                {copy.consultFallback}{" "}
+                <a href={`mailto:${site.email}`} className="link text-ink">
+                  {site.email}
+                </a>
+              </p>
+            </div>
+          </div>
           </div>
         </div>
       </section>
