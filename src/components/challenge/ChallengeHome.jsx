@@ -5,7 +5,6 @@ import Image from "next/image";
 import { speakers } from "@/data/speakers";
 import { universities } from "@/data/universities";
 import { site } from "@/content/site";
-import ApplyForm from "@/components/challenge/ApplyForm";
 import ChallengeShell, { useLocale } from "@/components/challenge/ChallengeShell";
 import Icon from "@/components/challenge/Icons";
 import Timeline from "@/components/challenge/Timeline";
@@ -96,10 +95,17 @@ function Home() {
               <p className="text-small text-[#fbfaf7]/60">
                 {copy.admission}
               </p>
-              <div className="flex flex-wrap items-center gap-x-7 gap-y-3">
-                <a id="hero-apply" href={copy.applyPath} className="btn btn-on-dark whitespace-normal text-center">
+              <div className="flex flex-col items-start gap-3">
+                <a id="hero-apply" href={copy.applyPath} target="_blank" rel="noopener noreferrer" className="btn btn-on-dark whitespace-normal text-center">
                   {join.cta}
+                  <span className="sr-only"> {site.labels.newTab}</span>
                 </a>
+                <p className="max-w-[36ch] text-small leading-snug text-[#fbfaf7]/72">
+                  {copy.consultFallback}{" "}
+                  <a href={`mailto:${site.email}`} className="text-[#fbfaf7] underline decoration-[#fbfaf7]/40 underline-offset-2">
+                    {site.email}
+                  </a>
+                </p>
               </div>
             </div>
           </div>
@@ -357,8 +363,7 @@ function Home() {
               </li>
             ))}
           </ol>
-          <div className="mt-16 grid items-start gap-y-8 lg:grid-cols-12 lg:gap-x-8">
-          <div className="flex flex-col gap-5 lg:col-span-5">
+          <div className="mt-16 flex max-w-[40rem] flex-col gap-5">
             <h2 id="join-title" className="font-display text-h2">
               {join.title}
             </h2>
@@ -386,14 +391,6 @@ function Home() {
               </a>
             </p>
           </div>
-          <div id="request-form" className="flex flex-col gap-5 lg:col-span-7">
-            <div className="flex flex-col gap-2">
-              <h3 className="font-display text-h3">{apply.formTitle}</h3>
-              <p className="text-base text-slate">{apply.formIntro}</p>
-            </div>
-            <ApplyForm />
-          </div>
-  </div>
         </div>
       </section>
 
@@ -443,8 +440,9 @@ function MobileApplyBar({ href, label }) {
       aria-hidden={shown ? undefined : true}
       inert={shown ? undefined : true}
     >
-      <a href={href} className="btn h-12 min-h-12 w-full whitespace-normal px-3 text-center leading-snug bg-[#1c3a2a] text-[#fbfaf7] hover:bg-[#274e39]">
+      <a href={href} target="_blank" rel="noopener noreferrer" className="btn h-12 min-h-12 w-full whitespace-normal px-3 text-center leading-snug bg-[#1c3a2a] text-[#fbfaf7] hover:bg-[#274e39]">
         {label}
+        <span className="sr-only"> {site.labels.newTab}</span>
       </a>
     </div>
   );

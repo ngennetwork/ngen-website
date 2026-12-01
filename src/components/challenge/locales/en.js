@@ -13,7 +13,8 @@ export const en = {
   switcherLabel: "Language",
   name: "NGEN Global Fellowship",
   emailSubject: "NGEN Global Fellowship",
-  applyPath: "#request",
+  applyPath: "https://calendly.com/ngen-network/global-fellowship",
+  consultFallback: "Can't find a time that works? Email",
   admission: "Applications are reviewed on a rolling basis. Final deadline: Friday, December 18, 2026.",
   noIdea: "No company or idea is needed.",
   feesNote: "Program fees and payment options are shared during your private consultation.",
@@ -213,7 +214,7 @@ export const en = {
     ],
     stepsTitle: "How to join",
     steps: [
-      { title: "Request a consultation", body: "Send the short form below. It takes a minute." },
+      { title: "Request a consultation", body: "Book a time with our team. It takes a minute." },
       { title: "Meet our team", body: "A private 20-minute Zoom call with our team, in English or Mandarin. We answer your questions and share fees and payment options." },
       { title: "Confirm a place", body: "Once you confirm, your student is matched with a mentor, ready for January." },
     ],
