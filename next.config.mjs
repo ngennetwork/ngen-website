@@ -116,6 +116,13 @@ const nextConfig = {
         destination: "/global-fellowship#request",
         permanent: true,
       },
+      // Fees are shared on the consultation call, not on a public page.
+      // Query string (?lang=) is passed through.
+      {
+        source: "/global-fellowship/policies",
+        destination: "/global-fellowship",
+        permanent: true,
+      },
       // /startup-challenge itself is the flyer's QR landing page (same content,
       // counted on its own in analytics). It is a page, not a redirect.
       {
