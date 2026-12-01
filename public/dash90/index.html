@@ -109,9 +109,9 @@ footer .brand .logo-full{height:64px;width:auto}
 .stack{position:relative;aspect-ratio:1/1.02}
 .stack .card{position:absolute;border-radius:22px;overflow:hidden;border:6px solid #fff;box-shadow:var(--shadow-lg)}
 .stack .card img{width:100%;height:100%;object-fit:cover}
-.stack .c1{width:60%;aspect-ratio:4/5;left:2%;top:6%;transform:rotate(-6deg)}
-.stack .c2{width:56%;aspect-ratio:4/5;right:0;top:0;transform:rotate(5deg)}
-.stack .c3{width:66%;aspect-ratio:4/4.6;left:17%;top:20%}
+.stack:not(.deck) .c1{width:60%;aspect-ratio:4/5;left:2%;top:6%;transform:rotate(-6deg)}
+.stack:not(.deck) .c2{width:56%;aspect-ratio:4/5;right:0;top:0;transform:rotate(5deg)}
+.stack:not(.deck) .c3{width:66%;aspect-ratio:4/4.6;left:17%;top:20%}
 .chip{position:absolute;z-index:3;display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:16px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-lg)}
 .chip.money{left:-4%;bottom:12%;flex-direction:column;align-items:flex-start;gap:4px}
 .chip.money b{font:900 40px/1 var(--f);font-stretch:115%;letter-spacing:-.03em;color:var(--orange)}
@@ -433,6 +433,80 @@ body.locked{overflow:hidden}
 }
 /* roomier headline spacing */
 h1,h2,h3,h4,.statement p,.prize .big,.bx.big .amt,.dial .wk-n,.nstats b,.chip.money b,.zero b,.tile.stat b,.rsteps h4,.dial .phase{letter-spacing:-.012em;word-spacing:.06em}
+
+
+/* readability: weekly rhythm, commit callout and smaller cards */
+.rhythm .rh-head{flex-direction:column;align-items:flex-start;gap:14px}
+.rhythm .rh-head p{font-size:clamp(17.5px,1.4vw,20px);line-height:1.6;max-width:58ch}
+.rhythm h3.t{line-height:1.15}
+.rsteps .when{font-size:14.5px}
+.rsteps h4{font-stretch:100%;font-size:23px;line-height:1.25;letter-spacing:-.005em}
+.rsteps p,.rsteps ul li{font-size:16.5px;line-height:1.6}
+.rh-note{font-size:17px;line-height:1.55}
+.commit{display:block}
+.commit h3{line-height:1.2}
+.commit h3 span{display:block;margin-top:4px}
+.commit p{margin-top:18px;font-size:clamp(17px,1.35vw,19px);line-height:1.65;max-width:66ch}
+.commit .give{margin-top:20px}
+.commit .give span{font-size:14.5px;padding:8px 14px}
+.tool p,.stg p,.fc p{font-size:16.5px;line-height:1.6}
+.quest span{font-size:15px;line-height:1.55}
+.nstats span{font-size:15px;line-height:1.45}
+@media (max-width:600px){.deck .chip.wk{display:none}.deck .chip.money{left:0;bottom:12%;padding:10px 14px}.deck .chip.money b{font-size:28px}.deck .chip.money span{font-size:12.5px}
+.why-side .badge{flex-direction:column;align-items:flex-start;gap:6px;padding:14px 16px}}
+/* ===== readability pass ===== */
+h1,h2,h3,h4{font-stretch:100%;letter-spacing:-.008em;word-spacing:.08em;font-weight:780}
+.hero h1{font-size:clamp(40px,4.5vw,66px);line-height:1.13;font-weight:820;font-stretch:100%}
+.hero h1 .ln:last-child{margin-top:.26em}
+.h2{font-size:clamp(34px,3.9vw,54px);line-height:1.14}
+.lead{font-size:clamp(18px,1.45vw,21px);line-height:1.6}
+.prize h2,.final h2{font-stretch:100%;line-height:1.18;letter-spacing:-.005em}
+.final h2{font-size:clamp(34px,4.2vw,58px)}
+.prize .big,.dial .wk-n,.nstats b,.chip.money b{font-stretch:100%}
+.wkc h3,.tool h3,.fc h3,.rsteps h4,.stg h3{line-height:1.25}
+/* statement as three clear facts */
+.statement p.st-line{display:none}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:2px solid var(--navy-deep)}
+.fact{padding:30px 32px 0 0}
+.fact+.fact{border-left:1px solid var(--line);padding-left:32px}
+.fact i{display:block;font:700 15px/1 var(--f);font-style:normal;color:var(--navy-deep);margin-bottom:8px}
+.fact b{display:block;font:850 clamp(54px,6.2vw,92px)/1 var(--f);letter-spacing:-.02em;color:var(--orange);font-variant-numeric:tabular-nums}
+.fact span{display:block;margin-top:14px;font:700 clamp(19px,1.7vw,24px)/1.3 var(--f);color:var(--navy-deep);max-width:16ch}
+.st-tag{margin-top:52px;font:750 clamp(24px,2.5vw,34px)/1.35 var(--f);word-spacing:.06em;color:var(--navy-deep);max-width:32ch}
+.st-tag em{font-style:normal;color:var(--orange)}
+@media (max-width:760px){.fact+.fact{border-left:0;padding-left:0;border-top:1px solid var(--line)}.fact{padding:24px 0}.st-tag{margin-top:24px}}
+/* why: one column, read in order */
+.why-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,80px);margin-top:60px;align-items:start}
+.why-side{position:sticky;top:110px;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow-lg)}
+.why-side img{display:block;width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:50% 30%}
+.why-side .badge{position:absolute;left:18px;bottom:18px;right:18px;background:#fff;border-radius:16px;padding:18px 20px;display:flex;align-items:center;gap:16px;box-shadow:var(--shadow-lg)}
+.why-side .badge b{white-space:nowrap;font:850 clamp(30px,2.8vw,42px)/1 var(--f);color:var(--orange);letter-spacing:-.02em}
+.why-side .badge span{font:650 15.5px/1.35 var(--f);color:var(--navy-deep)}
+.why-list{list-style:none;margin:0;padding:0;counter-reset:w}
+.wi{display:grid;grid-template-columns:64px minmax(0,1fr);gap:8px 20px;padding:34px 0;border-top:1px solid var(--line)}
+.wi:first-child{border-top:2px solid var(--navy-deep)}
+.wi .wn{font:800 18px/1.5 var(--f);color:var(--orange)}
+.wi h3{font-size:clamp(24px,2.2vw,32px);line-height:1.2}
+.wi p{margin-top:12px;font-size:17.5px;line-height:1.6;color:var(--text-2);max-width:54ch}
+.wi .wkx{flex-direction:row;padding-top:20px}
+.wi .wkx div{flex:1;grid-template-columns:1fr;gap:6px;padding:14px 16px;font-size:15px}
+.wi .leave{padding-top:20px;margin:0}
+.wi .faces{padding-top:20px}
+@media (max-width:900px){.why-grid{grid-template-columns:1fr}.why-side{position:relative;top:0}.wi{grid-template-columns:1fr;gap:6px}.wi .wkx{flex-direction:column}}
+/* hero photo deck */
+.deck{position:relative;aspect-ratio:1/1.02;perspective:1400px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.deck .card{position:absolute;left:19%;top:12%;width:62%;aspect-ratio:4/5;border-radius:22px;overflow:hidden;border:6px solid #fff;box-shadow:var(--shadow-lg);transition:transform .75s cubic-bezier(.2,.8,.2,1),opacity .5s ease;will-change:transform;background:var(--bg-2)}
+.deck .card img{width:100%;height:100%;object-fit:cover;pointer-events:none;user-select:none;-webkit-user-drag:none}
+.deck .card.fly{transition:transform .5s cubic-bezier(.5,0,.75,0),opacity .45s ease}
+.deck .chip{pointer-events:none;z-index:40}
+.deck .chip.money{left:-2%;bottom:16%}
+.deck .chip.wk{right:-3%;top:58%}
+.deck-ui{position:absolute;left:0;right:0;bottom:-8px;display:flex;justify-content:center;align-items:center;gap:14px;z-index:4}
+.deck-dots{display:flex;gap:6px}
+.deck-dots i{width:7px;height:7px;border-radius:7px;background:rgba(2,26,58,.22);transition:width .35s,background .35s}
+.deck-dots i.on{width:22px;background:var(--orange)}
+.deck-next{all:unset;cursor:pointer;font:700 14px var(--f);color:var(--navy-deep);display:inline-flex;align-items:center;gap:6px}
+.deck-next:focus-visible{outline:2px solid var(--orange);outline-offset:4px;border-radius:6px}
 </style>
 </head>
 <body>
@@ -494,12 +568,17 @@ window.DASH90 = {
         <span><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Priority deadline December 31</span>
       </div>
     </div>
-    <div class="stack fade d2" aria-hidden="true">
-      <div class="card c1"><img src="/incubator/media/p11.jpg" alt=""></div>
-      <div class="card c2"><img src="/incubator/media/p13.jpg" alt="" style="object-position:40% 50%"></div>
-      <div class="card c3"><img src="/incubator/media/p14.jpg" alt="" style="object-position:55% 40%"></div>
+    <div class="deck stack fade d2" role="group" aria-label="Photos from NGEN events">
+      <div class="card"><img src="/incubator/media/p11.jpg" alt="" draggable="false" style="object-position:50% 45%"></div>
+      <div class="card"><img src="/incubator/media/p13.jpg" alt="" draggable="false" style="object-position:40% 50%"></div>
+      <div class="card"><img src="/incubator/media/p14.jpg" alt="" draggable="false" style="object-position:55% 40%"></div>
+      <div class="card"><img src="/incubator/media/p10.jpg" alt="" draggable="false" style="object-position:50% 30%"></div>
+      <div class="card"><img src="/incubator/media/p21.jpg" alt="" draggable="false"></div>
+      <div class="card"><img src="/incubator/media/p32.jpg" alt="" draggable="false"></div>
+      <div class="card"><img src="/incubator/media/p24.jpg" alt="" draggable="false"></div>
       <div class="chip money"><b>Up to $150K</b><span>from Honors Fund on Pitch Day</span></div>
       <div class="chip wk"><i>90</i><div>Pitch Day<small>The day 90 finale</small></div></div>
+      <div class="deck-ui"><div class="deck-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><button class="deck-next" type="button">Next photo <span aria-hidden="true">→</span></button></div>
     </div>
   </div>
 </section>
@@ -520,7 +599,12 @@ window.DASH90 = {
 <!--@statement-->
 <section class="statement" aria-label="At a glance">
   <div class="wrap">
-    <p class="rv"><span class="n" data-count="150" data-pre="$" data-suf="K">$150K</span> on the line. <span class="n" data-count="90">90</span> days to Pitch Day. <span class="n" data-count="1">1</span> interview to get in. Built for the most ambitious founders at any US college.</p>
+    <div class="facts rv">
+      <div class="fact"><b data-count="150" data-pre="$" data-suf="K">$150K</b><span>on the line</span></div>
+      <div class="fact"><b data-count="90">90</b><span>days to Pitch Day</span></div>
+      <div class="fact"><b data-count="1">1</b><span>interview to get in</span></div>
+    </div>
+    <p class="st-tag rv d1">Built for the most ambitious founders at any US college.</p>
   </div>
 </section>
 <!--/@statement-->
@@ -533,41 +617,22 @@ window.DASH90 = {
       <h2 class="h2" id="why-h">Most student startups stall. <span class="acc">Dash90 keeps you shipping.</span></h2>
       <p class="lead">Classes and side projects compete for your time. Dash90 gives your team a mission every week, a live session to work through it together, and a real shot at investment at the end.</p>
     </div>
-    <div class="vgrid">
-      <article class="bx big rv">
-        <div class="imgw"><img src="/incubator/media/p10.jpg" alt="A full audience at the NGEN SpaceTech Conference" loading="lazy"></div>
-        <div class="in">
-          <div class="amt">$150K</div>
-          <h3>A real shot at investment.</h3>
-          <p>Pitch Day is not a demo for applause. Top teams are considered by Honors Fund for up to $150,000 in investment.</p>
-        </div>
-      </article>
-      <article class="bx s2 rv d1">
-        <h3>One mission. Maximum leverage.</h3>
-        <p>Each week, the single highest leverage move for your startup, set with our team.</p>
-        <div class="wkx"><div><b>Mission</b><span>Ship the MVP to your pilot users.</span></div><div><b>Update</b><span>Share what you shipped and learned.</span></div><div><b>Live</b><span>Solve the biggest challenges together.</span></div></div>
-      </article>
-      <article class="bx s2 rv d2">
-        <h3>Selective by design.</h3>
-        <p>Every team applies and interviews before joining.</p>
-        <div class="wkx"><div><b>Step 1</b><span>Apply in under 5 minutes.</span></div><div><b>Step 2</b><span>A short interview with our team.</span></div><div><b>Step 3</b><span>First session in week 1.</span></div></div>
-      </article>
-      <article class="bx s3 rv">
-        <h3>What you leave with.</h3>
-        <ul class="leave">
+    <div class="why-grid">
+      <div class="why-side rv"><img src="/incubator/media/p10.jpg" alt="A full audience at the NGEN SpaceTech Conference" loading="lazy"><div class="badge"><b>Up to $150K</b><span>from Honors Fund for the strongest teams on Pitch Day</span></div></div>
+      <ol class="why-list">
+        <li class="wi rv"><span class="wn">01</span><div><h3>A real shot at investment.</h3><p>Pitch Day is not a demo for applause. Top teams are considered by Honors Fund for up to $150,000 in investment.</p></div></li>
+        <li class="wi rv"><span class="wn">02</span><div><h3>One mission. Maximum leverage.</h3><p>Each week, the single highest leverage move for your startup, set with our team.</p><div class="wkx"><div><b>Mission</b><span>Ship the MVP to your pilot users.</span></div><div><b>Update</b><span>Share what you shipped and learned.</span></div><div><b>Live</b><span>Solve the biggest challenges together.</span></div></div></div></li>
+        <li class="wi rv"><span class="wn">03</span><div><h3>Selective by design.</h3><p>Every team applies and interviews before joining.</p><div class="wkx"><div><b>Step 1</b><span>Apply in under 5 minutes.</span></div><div><b>Step 2</b><span>A short interview with our team.</span></div><div><b>Step 3</b><span>First session in week 1.</span></div></div></div></li>
+        <li class="wi rv"><span class="wn">04</span><div><h3>What you leave with.</h3><ul class="leave">
           <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Users still using your product</li>
           <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>A one-page Blueprint</li>
           <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>A metrics dashboard</li>
           <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>A customer case study</li>
           <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Real pricing feedback</li>
           <li><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>A pitch tested on Pitch Day</li>
-        </ul>
-      </article>
-      <article class="bx s3 rv d1">
-        <h3>The NGEN network behind you.</h3>
-        <p>20,000 student founders. Alumni who have raised $30M+, been acquired by companies like Peloton, and placed in Y Combinator, a16z speedrun and Techstars.</p>
-        <div class="faces"><img src="/incubator/founders/series.jpg" alt="" loading="lazy"><img src="/incubator/founders/zorbe.jpg" alt="" loading="lazy"><img src="/incubator/founders/freya.jpg" alt="" loading="lazy"><img src="/incubator/founders/nerd.jpg" alt="" loading="lazy"><img src="/incubator/founders/nirvana.jpg" alt="" loading="lazy"><span>Founders from<br>the NGEN network</span></div>
-      </article>
+        </ul></div></li>
+        <li class="wi rv"><span class="wn">05</span><div><h3>The NGEN network behind you.</h3><p>20,000 student founders. Alumni who have raised $30M+, been acquired by companies like Peloton, and placed in Y Combinator, a16z speedrun and Techstars.</p><div class="faces"><img src="/incubator/founders/series.jpg" alt="" loading="lazy"><img src="/incubator/founders/zorbe.jpg" alt="" loading="lazy"><img src="/incubator/founders/freya.jpg" alt="" loading="lazy"><img src="/incubator/founders/nerd.jpg" alt="" loading="lazy"><img src="/incubator/founders/nirvana.jpg" alt="" loading="lazy"><span>Founders from<br>the NGEN network</span></div></div></li>
+      </ol>
     </div>
   </div>
 </section>
@@ -832,6 +897,33 @@ window.DASH90 = {
     var iTick = function(ts){ if (iDone) return; if (!iT0) iT0 = ts; var p = Math.min(1, Math.max(0, (ts - iT0 - 350) / 1500)), e = 1 - Math.pow(1 - p, 3); dayEl.textContent = String(Math.round(e * 90)).padStart(2, '0'); if (p < 1) requestAnimationFrame(iTick); else setTimeout(endIntro, 600); };
     requestAnimationFrame(iTick);
   }
+
+
+  // hero photo deck: auto shuffles, tap or swipe to shuffle, tilts toward the cursor
+  (function(){
+    var deck = $('.deck'); if (!deck) return;
+    var cards = $$('.card', deck), dots = $$('.deck-dots i', deck), order = cards.map(function(_, i){ return i; }), busy = false, timer = null, front = 0;
+    var P = [ 'translate(0%,6%) rotate(0deg)', 'translate(-27%,-2%) rotate(-7deg) scale(.94)', 'translate(26%,-6%) rotate(6deg) scale(.92)', 'translate(-8%,-10%) rotate(-2deg) scale(.88)', 'translate(8%,-12%) rotate(3deg) scale(.84)' ];
+    function pose(){
+      order.forEach(function(ci, k){ var c = cards[ci]; c.style.zIndex = 20 - k; c.style.opacity = k < P.length ? 1 : 0; c.style.transform = k < P.length ? P[k] : 'translate(0,-14%) scale(.8)'; });
+      front = order[0]; dots.forEach(function(d, i){ d.classList.toggle('on', i === front); });
+    }
+    function next(dir){
+      if (busy) return; busy = true;
+      var c = cards[order[0]]; c.classList.add('fly'); c.style.transform = 'translate(' + (dir < 0 ? -95 : 95) + '%,14%) rotate(' + (dir < 0 ? -18 : 18) + 'deg)'; c.style.opacity = 0;
+      setTimeout(function(){ c.classList.remove('fly'); order.push(order.shift()); pose(); setTimeout(function(){ busy = false; }, 300); }, 460);
+    }
+    function auto(){ clearInterval(timer); if (!reduce) timer = setInterval(function(){ if (!document.hidden) next(1); }, 3400); }
+    pose(); auto();
+    deck.addEventListener('click', function(e){ if (e.target.closest('.deck-next')) return; next(1); auto(); });
+    $('.deck-next', deck).addEventListener('click', function(){ next(1); auto(); });
+    var sx = null; deck.addEventListener('touchstart', function(e){ sx = e.touches[0].clientX; }, {passive:true});
+    deck.addEventListener('touchend', function(e){ if (sx === null) return; var dx = e.changedTouches[0].clientX - sx; sx = null; if (Math.abs(dx) > 30){ next(dx < 0 ? -1 : 1); auto(); } }, {passive:true});
+    deck.addEventListener('mouseenter', function(){ clearInterval(timer); });
+    deck.addEventListener('mouseleave', function(){ cards[order[0]].style.transform = P[0]; auto(); });
+    deck.addEventListener('mousemove', function(e){ if (busy || reduce) return; var r = deck.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      cards[order[0]].style.transform = P[0] + ' rotateY(' + (x * 14).toFixed(2) + 'deg) rotateX(' + (-y * 12).toFixed(2) + 'deg)'; });
+  })();
 
   var nav = $('#nav'), bar = $('#progress');
   function onScroll(){
