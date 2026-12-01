@@ -95,23 +95,16 @@ function Home() {
               <p className="text-small text-[#fbfaf7]/60">
                 {copy.admission}
               </p>
-              <div className="flex flex-col items-start gap-3">
-                <a id="hero-apply" href={copy.applyPath} target="_blank" rel="noopener noreferrer" className="btn btn-on-dark whitespace-normal text-center">
+              <div className="flex flex-wrap items-center gap-x-7 gap-y-3">
+                <a id="hero-apply" href={copy.consultAnchor} className="btn btn-on-dark whitespace-normal text-center">
                   {join.cta}
-                  <span className="sr-only"> {site.labels.newTab}</span>
                 </a>
-                <p className="max-w-[36ch] text-small leading-snug text-[#fbfaf7]/72">
-                  {copy.consultFallback}{" "}
-                  <a href={`mailto:${site.email}`} className="text-[#fbfaf7] underline decoration-[#fbfaf7]/40 underline-offset-2">
-                    {site.email}
-                  </a>
-                </p>
               </div>
             </div>
           </div>
         </div>
       </header>
-      <MobileApplyBar href={copy.applyPath} label={join.cta} />
+      <MobileApplyBar href={copy.consultAnchor} label={join.cta} />
 
       <section aria-labelledby="schools-label" className="school-band border-y border-ink/10 bg-snow">
         <div className="wrap py-8 lg:py-10">
@@ -363,7 +356,7 @@ function Home() {
               </li>
             ))}
           </ol>
-          <div className="mt-16 grid items-start gap-y-8 lg:grid-cols-12 lg:gap-x-8">
+          <div id="join" className="mt-16 grid scroll-mt-28 items-start gap-y-8 lg:grid-cols-12 lg:gap-x-8">
           <div className="flex flex-col gap-5 lg:col-span-5">
             <h2 id="join-title" className="font-display text-h2">
               {join.title}
@@ -458,9 +451,8 @@ function MobileApplyBar({ href, label }) {
       aria-hidden={shown ? undefined : true}
       inert={shown ? undefined : true}
     >
-      <a href={href} target="_blank" rel="noopener noreferrer" className="btn h-12 min-h-12 w-full whitespace-normal px-3 text-center leading-snug bg-[#1c3a2a] text-[#fbfaf7] hover:bg-[#274e39]">
+      <a href={href} className="btn h-12 min-h-12 w-full whitespace-normal px-3 text-center leading-snug bg-[#1c3a2a] text-[#fbfaf7] hover:bg-[#274e39]">
         {label}
-        <span className="sr-only"> {site.labels.newTab}</span>
       </a>
     </div>
   );

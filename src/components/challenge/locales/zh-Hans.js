@@ -8,6 +8,7 @@ export const zhHans = {
   name: "NGEN 创业实战营",
   emailSubject: "NGEN 创业实战营",
   applyPath: "https://calendly.com/ngen-network/global-fellowship",
+  consultAnchor: "#join",
   consultFallback: "找不到合适的时间？请发邮件至",
   bookTitle: "预约私人咨询",
   bookBody: "与我们的团队进行20分钟 Zoom 通话，可用英语或普通话。选择适合你的时间。",

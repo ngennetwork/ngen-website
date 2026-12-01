@@ -14,6 +14,7 @@ export const en = {
   name: "NGEN Global Fellowship",
   emailSubject: "NGEN Global Fellowship",
   applyPath: "https://calendly.com/ngen-network/global-fellowship",
+  consultAnchor: "#join",
   consultFallback: "Can't find a time that works? Email",
   bookTitle: "Book a private consultation",
   bookBody: "A 20-minute Zoom call with our team, in English or Mandarin. Pick a time that suits you.",
