@@ -356,7 +356,7 @@ function Home() {
               </li>
             ))}
           </ol>
-          <div id="join" className="mt-16 grid scroll-mt-28 items-start gap-y-8 lg:grid-cols-12 lg:gap-x-8">
+          <div id="join" className="mt-16 grid scroll-mt-28 items-stretch gap-y-8 nav:scroll-mt-48 lg:grid-cols-12 lg:gap-x-8">
           <div className="flex flex-col gap-5 lg:col-span-5">
             <h2 id="join-title" className="font-display text-h2">
               {join.title}
@@ -385,17 +385,24 @@ function Home() {
               </a>
             </p>
           </div>
-          <div id="request" className="scroll-mt-28 lg:col-span-7">
-            <div id="request-form" className={`${CARD} gap-4`}>
-              <h3 className="font-display text-h3">{copy.bookTitle}</h3>
-              <p className={MUTED}>{copy.bookBody}</p>
-              <a href={copy.applyPath} target="_blank" rel="noopener noreferrer" className="btn self-start bg-[#1c3a2a] text-[#fbfaf7] hover:bg-[#274e39]">
+          <div id="request" className="scroll-mt-28 nav:scroll-mt-48 lg:col-span-7">
+            <div id="request-form" className="flex h-full flex-col justify-center gap-5 rounded-xl bg-[#1c3a2a] p-6 text-[#fbfaf7] shadow-[0_24px_50px_-32px_rgb(21_24_21/0.45)] lg:p-8">
+              <h3 className="font-display text-h2 leading-tight">{copy.bookTitle}</h3>
+              <ul className="flex flex-col gap-2">
+                {copy.bookPoints.map((point) => (
+                  <li key={point} className="flex items-start gap-3 text-base leading-snug text-[#fbfaf7]/88">
+                    <span aria-hidden="true" className="mt-[0.55em] size-1.5 shrink-0 rounded-full bg-[#fbfaf7]" />
+                    {point}
+                  </li>
+                ))}
+              </ul>
+              <a href={copy.applyPath} target="_blank" rel="noopener noreferrer" className="btn w-full bg-[#fbfaf7] text-[#151815] hover:bg-white">
                 {join.cta}
                 <span className="sr-only"> {site.labels.newTab}</span>
               </a>
-              <p className="text-small text-slate">
+              <p className="text-small leading-snug text-[#fbfaf7]/75">
                 {copy.consultFallback}{" "}
-                <a href={`mailto:${site.email}`} className="link text-ink">
+                <a href={`mailto:${site.email}`} className="text-[#fbfaf7] underline decoration-[#fbfaf7]/40 underline-offset-2">
                   {site.email}
                 </a>
               </p>

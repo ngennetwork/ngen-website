@@ -11,7 +11,11 @@ export const zhHant = {
   consultAnchor: "#join",
   consultFallback: "找不到合適的時間？請電郵",
   bookTitle: "預約私人諮詢",
-  bookBody: "與我們的團隊進行20分鐘 Zoom 通話，可用英語或普通話。選擇適合你的時間。",
+  bookPoints: [
+    "20分鐘 Zoom 通話。",
+    "可用英語或普通話。",
+    "費用和付款方式會在通話中說明。",
+  ],
   admission: "申請以滾動方式審核，截止日期為2026年12月18日（星期五）。",
   noIdea: "無需已有公司或構思。",
   feesNote: "課程費用和付款方式，會在個別諮詢時說明。",

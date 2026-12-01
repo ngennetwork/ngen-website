@@ -17,7 +17,11 @@ export const en = {
   consultAnchor: "#join",
   consultFallback: "Can't find a time that works? Email",
   bookTitle: "Book a private consultation",
-  bookBody: "A 20-minute Zoom call with our team, in English or Mandarin. Pick a time that suits you.",
+  bookPoints: [
+    "A 20-minute Zoom call.",
+    "English or Mandarin.",
+    "Fees and payment options are shared on the call.",
+  ],
   admission: "Applications are reviewed on a rolling basis. Final deadline: Friday, December 18, 2026.",
   noIdea: "No company or idea is needed.",
   feesNote: "Program fees and payment options are shared during your private consultation.",
