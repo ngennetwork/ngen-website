@@ -5,7 +5,7 @@ export default function robots() {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/admin/", "/api/"],
+      disallow: ["/admin/", "/api/", "/global-fellowship/policies"],
     },
     sitemap: `${SITE_URL}/sitemap.xml`,
   };

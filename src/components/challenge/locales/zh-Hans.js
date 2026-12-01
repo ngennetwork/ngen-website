@@ -19,7 +19,6 @@ export const zhHans = {
   admission: "申请以滚动方式审核，截止日期为2026年12月18日（星期五）。",
   noIdea: "无需已有公司或构思。",
   feesNote: "课程费用和付款方式，会在个别咨询时说明。",
-  policiesLink: "费用、退款及条款",
   schools: {
     label: "由以下大学的学生与校友创立及运营",
   },
@@ -238,7 +237,6 @@ export const zhHans = {
     cta: "预约咨询",
     formTitle: "预约咨询",
     formIntro: "几项资料。我们会再跟进。",
-    emailInstead: "如果表格发送失败，请发邮件至",
     reassure: "我们会尽量在两个工作日内回复，安排一次个别咨询。",
     submit: "提交",
     submitting: "发送中…",

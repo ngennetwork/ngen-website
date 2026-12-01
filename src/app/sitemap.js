@@ -5,6 +5,7 @@ import { programs } from "@/content/programs";
 // /global-fellowship is reachable but excluded from the sitemap on
 // purpose — direct/shared links, not meant for search indexing.
 // /startup-challenge is the flyer QR landing page (noindex, canonical to /global-fellowship).
+// /global-fellowship/policies stays live for direct links, but is noindex and omitted here.
 // /zoom and /intro are temporary redirects (next.config); not indexed.
 const STATIC_ROUTES = [
   "",

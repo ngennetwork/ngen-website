@@ -19,7 +19,6 @@ export const zhHant = {
   admission: "申請以滾動方式審核，截止日期為2026年12月18日（星期五）。",
   noIdea: "無需已有公司或構思。",
   feesNote: "課程費用和付款方式，會在個別諮詢時說明。",
-  policiesLink: "費用、退款及條款",
   schools: {
     label: "由以下大學的學生與校友創立及營運",
   },
@@ -238,7 +237,6 @@ export const zhHant = {
     cta: "預約諮詢",
     formTitle: "預約諮詢",
     formIntro: "幾項資料。我們會再跟進。",
-    emailInstead: "如果表格發送失敗，請電郵",
     reassure: "我們會盡量在兩個工作天內回覆，安排一次個別諮詢。",
     submit: "提交",
     submitting: "發送中…",
