@@ -28,8 +28,7 @@ export default function ChallengeHome({ initialLang }) {
 
 function Home() {
   const { copy, lang } = useLocale();
-  const { hero, glance, gets, months, mentors, team, capstone, gallery, join, ngen, apply } = copy;
-  const mailto = `mailto:${site.email}?subject=${encodeURIComponent(copy.emailSubject)}`;
+  const { hero, glance, gets, months, mentors, team, capstone, gallery, join, ngen } = copy;
   const mentorSchools = mentors.schools.map((name) => universities.find((u) => u.name === name)).filter(Boolean);
   const ivySchools = universities.filter((school) => school.ivy);
   const stats = [
@@ -372,18 +371,7 @@ function Home() {
             <p className="font-medium">
               {copy.admission}
             </p>
-            <p className="text-small text-slate">
-              {copy.feesNote}{" "}
-              <PageLink href="/global-fellowship/policies" className="link text-ink">
-                {copy.policiesLink}
-              </PageLink>
-            </p>
-            <p className="text-small text-slate">
-              {apply.emailInstead}{" "}
-              <a href={mailto} className="link text-ink">
-                {site.email}
-              </a>
-            </p>
+            <p className="text-small text-slate">{copy.feesNote}</p>
           </div>
           <div id="request" className="scroll-mt-28 nav:scroll-mt-48 lg:col-span-7">
             <div id="request-form" className="flex h-full flex-col justify-center gap-5 rounded-xl bg-[#1c3a2a] p-6 text-[#fbfaf7] shadow-[0_24px_50px_-32px_rgb(21_24_21/0.45)] lg:p-8">

@@ -25,7 +25,6 @@ export const en = {
   admission: "Applications are reviewed on a rolling basis. Final deadline: Friday, December 18, 2026.",
   noIdea: "No company or idea is needed.",
   feesNote: "Program fees and payment options are shared during your private consultation.",
-  policiesLink: "Fees, refunds and policies",
   schools: {
     label: "Founded and run by students and alumni of",
   },
@@ -245,7 +244,6 @@ export const en = {
     cta: "Request a consultation",
     formTitle: "Request a consultation",
     formIntro: "A few details. We follow up from here.",
-    emailInstead: "If the form does not send, email",
     reassure: "We will reply within two business days to arrange a private consultation.",
     submit: "Send request",
     submitting: "Sending\u2026",
