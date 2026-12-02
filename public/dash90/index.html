@@ -378,13 +378,14 @@ body.locked{overflow:hidden}
 .intro .skip{all:unset;cursor:pointer;font:600 14px var(--f);color:rgba(255,255,255,.8);text-decoration:underline;text-underline-offset:4px}
 .intro .skip:focus-visible{outline:2px solid var(--orange);outline-offset:4px;border-radius:4px}
 .giant{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;padding:2vh 0}
-.giant img{width:min(88vw,1300px);height:auto;transform:translateY(120%);transition:transform 1s var(--ease) .15s}
-.intro.go .giant img{transform:none}
-.giant-by{font:600 clamp(16px,1.9vw,26px)/1 var(--f);letter-spacing:.02em;color:#fff;margin-top:clamp(30px,4.4vw,60px);opacity:0;transform:translateY(12px);transition:opacity .7s ease .75s,transform .7s var(--ease) .75s}
-.intro.go .giant-by{opacity:1;transform:none}
-.giant-day{margin-top:clamp(26px,3.6vw,48px);display:flex;align-items:baseline;gap:10px;font:700 clamp(15px,1.4vw,19px)/1 var(--f);color:rgba(255,255,255,.8);opacity:0;transition:opacity .7s ease .9s}
-.giant-day b{font:800 clamp(40px,4.4vw,64px)/1 var(--f);color:var(--orange);font-variant-numeric:tabular-nums;min-width:2ch;text-align:right}
-.intro.go .giant-day{opacity:1}
+.giant img{width:min(88vw,1300px);height:auto;opacity:0;transform:translateX(-14%) skewX(-8deg);filter:blur(10px)}
+.intro.go .giant img{animation:dashIn 1.15s cubic-bezier(.16,1,.3,1) .15s forwards,dashDrift 3s ease-out 1.3s forwards}
+@keyframes dashIn{to{opacity:1;transform:none;filter:none}}
+@keyframes dashDrift{from{transform:none}to{transform:scale(1.035)}}
+.giant-by{font:600 clamp(16px,1.9vw,26px)/1 var(--f);letter-spacing:.42em;color:#fff;margin-top:clamp(30px,4.4vw,60px);opacity:0;transition:opacity .9s ease .75s,letter-spacing 1.4s cubic-bezier(.16,1,.3,1) .7s}
+.intro.go .giant-by{opacity:1;letter-spacing:.03em}
+.intro .giant{transition:transform .95s cubic-bezier(.75,0,.2,1),opacity .6s ease}
+.intro.out .giant{transform:translateY(calc(-50% - 60px));opacity:0}
 @media (max-width:640px){.intro-top .lbl{display:none}}
 
 /* photo and video wall */
@@ -490,7 +491,7 @@ h1,h2,h3,h4{font-stretch:100%;letter-spacing:-.008em;word-spacing:.08em;font-wei
 /* why: one column, read in order */
 .why-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,80px);margin-top:60px;align-items:start}
 .why-side{position:sticky;top:110px;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow-lg)}
-.why-side img{display:block;width:100%;aspect-ratio:4/3.3;object-fit:cover;object-position:50% 40%}
+.why-side img{display:block;width:100%;aspect-ratio:16/10.5;object-fit:cover;object-position:50% 55%}
 .why-side .badge{position:absolute;left:18px;bottom:18px;right:18px;background:#fff;border-radius:16px;padding:18px 20px;display:flex;align-items:center;gap:16px;box-shadow:var(--shadow-lg)}
 .why-side .badge b{white-space:nowrap;font:850 clamp(30px,2.8vw,42px)/1 var(--f);color:var(--orange);letter-spacing:-.02em}
 .why-side .badge span{font:650 15.5px/1.35 var(--f);color:var(--navy-deep)}
@@ -581,7 +582,7 @@ window.DASH90 = {
       <div class="card"><img src="/incubator/media/p13.jpg" alt="" draggable="false" style="object-position:40% 50%"></div>
       <div class="card"><img src="/incubator/media/p14.jpg" alt="" draggable="false" style="object-position:55% 40%"></div>
       <div class="card"><img src="/incubator/media/p20.jpg" alt="" draggable="false"></div>
-      <div class="card"><img src="/incubator/media/p26.jpg" alt="" draggable="false"></div>
+      <div class="card"><img src="/incubator/media/p11.jpg" alt="" draggable="false"></div>
       <div class="card"><img src="/incubator/media/p32.jpg" alt="" draggable="false"></div>
       <div class="card"><img src="/incubator/media/p24.jpg" alt="" draggable="false"></div>
       <div class="chip money"><b>Up to $150K</b><span>from Honors Fund on Pitch Day</span></div>
@@ -612,7 +613,7 @@ window.DASH90 = {
       <p class="lead">Classes and side projects compete for your time. Dash90 gives your team a clear path to Pitch Day.</p>
     </div>
     <div class="why-grid">
-      <div class="why-side rv"><img src="/incubator/media/p11.jpg" alt="A full room of student founders at the NGEN Trailblazers Conference" loading="lazy"><div class="badge"><b>Up to $150K</b><span>from Honors Fund for the strongest teams on Pitch Day</span></div></div>
+      <div class="why-side rv"><img src="/incubator/media/p26.jpg" alt="Student founders on an NGEN Founder Trek in New York" loading="lazy"><div class="badge"><b>Up to $150K</b><span>from Honors Fund for the strongest teams on Pitch Day</span></div></div>
       <ol class="why-list">
         <li class="wi rv"><div><h3>One mission a week.</h3><p>The single highest leverage move for your startup, set with our team.</p></div></li>
         <li class="wi rv"><div><h3>Live every week.</h3><p>Share your update, then work through your biggest challenges together.</p></div></li>
