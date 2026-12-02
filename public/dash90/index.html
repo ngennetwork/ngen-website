@@ -596,7 +596,7 @@ window.DASH90 = {
     <div class="facts rv">
       <div class="fact"><b data-count="150" data-pre="$" data-suf="K">$150K</b><span>on the line</span></div>
       <div class="fact"><b data-count="90">90</b><span>days to Pitch Day</span></div>
-      <div class="fact"><b data-count="1">1</b><span>interview to get in</span></div>
+      <div class="fact"><b data-count="12">12</b><span>weekly missions</span></div>
     </div>
     <p class="st-tag rv d1">Built for the most ambitious founders at any US college.</p>
   </div>
@@ -722,7 +722,6 @@ window.DASH90 = {
     <div class="cyl" id="cyl"></div>
     <div class="wcap" id="wcap" aria-hidden="true"><span class="dot"></span><span id="wcapT"></span></div>
   </div>
-  <div class="wrap wall-foot"><button type="button" id="wallMotion" aria-pressed="false">Pause motion</button></div>
 </section>
 
 <!--@elig-->
@@ -755,7 +754,7 @@ window.DASH90 = {
     <div class="rv"><span class="kicker">FAQ</span><h2 class="h2" id="faq-h">Questions, <span class="acc">answered.</span></h2></div>
     <div class="faq rv" id="faqList">
       <details><summary>Who runs Dash90?<i aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></summary><div class="a"><p><a href="https://www.ngennetwork.org" target="_blank" rel="noopener">NGEN</a>, a 501(c)(3) nonprofit that backs student founders, and <a href="https://expop.io" target="_blank" rel="noopener">Expop</a>, whose College Accelerator curriculum the program follows.</p></div></details>
-      <details><summary>How selective is Dash90?<i aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></summary><div class="a"><p>Every team applies and has a short interview with our team. Apply before December 31 for priority review.</p></div></details>
+      <details><summary>How selective is Dash90?<i aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></summary><div class="a"><p>Every team applies, and the strongest are invited to a short interview with our team. Apply before December 31 for priority review.</p></div></details>
       <details><summary>How do the weekly sessions work?<i aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></summary><div class="a"><p>Each week your team takes on one mission and shares an update before the live session on Zoom. In the session we work through the biggest challenges together and set the next steps. You get a review of your progress every week.</p></div></details>
       <details><summary>What do you expect from teams?<i aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></summary><div class="a"><p>Commitment. Complete each mission, share an honest update before every session, and show up ready to work.</p></div></details>
       <details><summary>How does the $150K work?<i aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></summary><div class="a"><p>Every team pitches live in week 12. Top teams are considered by Honors Fund for up to $150,000. Investment decisions are made by Honors Fund, so funding isn't guaranteed.</p></div></details>
@@ -1086,8 +1085,6 @@ window.DASH90 = {
   stage.addEventListener('pointerup', endDrag); stage.addEventListener('pointercancel', endDrag); stage.addEventListener('lostpointercapture', endDrag);
   stage.addEventListener('keydown', e => { if (e.key === 'ArrowUp'){ dragOff -= W.pitch; } else if (e.key === 'ArrowDown'){ dragOff += W.pitch; } });
   new IntersectionObserver(es => { wallVisible = es[0].isIntersecting; renderWall(); }, { rootMargin: '100px' }).observe(stage);
-  $('#wallMotion').addEventListener('click', e => { paused = !paused; e.currentTarget.textContent = paused ? 'Play motion' : 'Pause motion'; e.currentTarget.setAttribute('aria-pressed', String(paused)); renderWall(); });
-  if (reduce) { $('#wallMotion').textContent = 'Play motion'; $('#wallMotion').setAttribute('aria-pressed', 'true'); }
   let rT; addEventListener('resize', () => { clearTimeout(rT); rT = setTimeout(buildWall, 150); });
   addEventListener('scroll', () => { if (wallVisible) renderWall(); }, { passive: true });
   buildWall(); requestAnimationFrame(wallLoop);

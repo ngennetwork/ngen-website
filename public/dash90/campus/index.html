@@ -722,7 +722,6 @@ window.DASH90 = {
     <div class="cyl" id="cyl"></div>
     <div class="wcap" id="wcap" aria-hidden="true"><span class="dot"></span><span id="wcapT"></span></div>
   </div>
-  <div class="wrap wall-foot"><button type="button" id="wallMotion" aria-pressed="false">Pause motion</button></div>
 </section>
 
 <!--@elig-->
@@ -755,7 +754,7 @@ window.DASH90 = {
     <div class="rv"><span class="kicker">FAQ</span><h2 class="h2" id="faq-h">Questions, <span class="acc">answered.</span></h2></div>
     <div class="faq rv" id="faqList">
       <details><summary>What does our club do?<i aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></summary><div class="a"><p>Name campus leads, recruit 20+ student teams through a form we set up for your school, co-interview applicants, and host four in-person workshops. We bring the curriculum, the weekly missions, and the path to Honors Fund.</p></div></details>
-      <details><summary>How are host campuses selected?<i aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></summary><div class="a"><p>Clubs apply, we talk with your leads, and about three campuses are selected per cohort. Student teams then apply and interview to join.</p></div></details>
+      <details><summary>How are host campuses selected?<i aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></summary><div class="a"><p>Clubs apply, we talk with your leads, and about three campuses are selected per cohort. Student teams then apply, and the strongest are invited to interview.</p></div></details>
       <details><summary>When are the workshops?<i aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></summary><div class="a"><p>Weeks 1, 5, 9, and 12, ending with your campus Pitch Day. Your club sets the exact dates.</p></div></details>
       <details><summary>Who can join our campus cohort?<i aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></summary><div class="a"><p>Teams building a startup that includes software, with at least one founder enrolled at your school, incorporated or planning to be, and able to attend every workshop.</p></div></details>
       <details><summary>We already run an incubator. Can we still host?<i aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></summary><div class="a"><p>Yes. We're happy to align the curriculum with yours. Email <a href="mailto:info@ngennetwork.org">info@ngennetwork.org</a> and we'll put together a plan.</p></div></details>
@@ -1088,8 +1087,6 @@ window.DASH90 = {
   stage.addEventListener('pointerup', endDrag); stage.addEventListener('pointercancel', endDrag); stage.addEventListener('lostpointercapture', endDrag);
   stage.addEventListener('keydown', e => { if (e.key === 'ArrowUp'){ dragOff -= W.pitch; } else if (e.key === 'ArrowDown'){ dragOff += W.pitch; } });
   new IntersectionObserver(es => { wallVisible = es[0].isIntersecting; renderWall(); }, { rootMargin: '100px' }).observe(stage);
-  $('#wallMotion').addEventListener('click', e => { paused = !paused; e.currentTarget.textContent = paused ? 'Play motion' : 'Pause motion'; e.currentTarget.setAttribute('aria-pressed', String(paused)); renderWall(); });
-  if (reduce) { $('#wallMotion').textContent = 'Play motion'; $('#wallMotion').setAttribute('aria-pressed', 'true'); }
   let rT; addEventListener('resize', () => { clearTimeout(rT); rT = setTimeout(buildWall, 150); });
   addEventListener('scroll', () => { if (wallVisible) renderWall(); }, { passive: true });
   buildWall(); requestAnimationFrame(wallLoop);
