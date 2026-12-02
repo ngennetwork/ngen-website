@@ -490,7 +490,7 @@ h1,h2,h3,h4{font-stretch:100%;letter-spacing:-.008em;word-spacing:.08em;font-wei
 /* why: one column, read in order */
 .why-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,80px);margin-top:60px;align-items:start}
 .why-side{position:sticky;top:110px;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow-lg)}
-.why-side img{display:block;width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:50% 30%}
+.why-side img{display:block;width:100%;aspect-ratio:4/3.3;object-fit:cover;object-position:50% 40%}
 .why-side .badge{position:absolute;left:18px;bottom:18px;right:18px;background:#fff;border-radius:16px;padding:18px 20px;display:flex;align-items:center;gap:16px;box-shadow:var(--shadow-lg)}
 .why-side .badge b{white-space:nowrap;font:850 clamp(30px,2.8vw,42px)/1 var(--f);color:var(--orange);letter-spacing:-.02em}
 .why-side .badge span{font:650 15.5px/1.35 var(--f);color:var(--navy-deep)}
@@ -519,6 +519,7 @@ h1,h2,h3,h4{font-stretch:100%;letter-spacing:-.008em;word-spacing:.08em;font-wei
 .deck-dots i.on{width:22px;background:var(--orange)}
 .deck-next{all:unset;cursor:pointer;font:700 14px var(--f);color:var(--navy-deep);display:inline-flex;align-items:center;gap:6px}
 .deck-next:focus-visible{outline:2px solid var(--orange);outline-offset:4px;border-radius:6px}
+.why-side{background:#fff}.why-side .badge{position:static;border-radius:0;box-shadow:none;padding:20px 22px}
 </style>
 </head>
 <body>
@@ -576,11 +577,11 @@ window.DASH90 = {
       <p class="hnote fade d3">Application based · Priority deadline December 31</p>
     </div>
     <div class="deck stack fade d2" aria-hidden="true">
-      <div class="card"><img src="/incubator/media/p11.jpg" alt="" draggable="false" style="object-position:50% 45%"></div>
+      <div class="card"><img src="/incubator/media/p19.jpg" alt="" draggable="false"></div>
       <div class="card"><img src="/incubator/media/p13.jpg" alt="" draggable="false" style="object-position:40% 50%"></div>
       <div class="card"><img src="/incubator/media/p14.jpg" alt="" draggable="false" style="object-position:55% 40%"></div>
-      <div class="card"><img src="/incubator/media/p10.jpg" alt="" draggable="false" style="object-position:50% 30%"></div>
-      <div class="card"><img src="/incubator/media/p21.jpg" alt="" draggable="false"></div>
+      <div class="card"><img src="/incubator/media/p20.jpg" alt="" draggable="false"></div>
+      <div class="card"><img src="/incubator/media/p26.jpg" alt="" draggable="false"></div>
       <div class="card"><img src="/incubator/media/p32.jpg" alt="" draggable="false"></div>
       <div class="card"><img src="/incubator/media/p24.jpg" alt="" draggable="false"></div>
       <div class="chip money"><b>Up to $150K</b><span>from Honors Fund on Pitch Day</span></div>
@@ -611,7 +612,7 @@ window.DASH90 = {
       <p class="lead">Classes and side projects compete for your time. Dash90 gives your team a clear path to Pitch Day.</p>
     </div>
     <div class="why-grid">
-      <div class="why-side rv"><img src="/incubator/media/p10.jpg" alt="A full audience at the NGEN SpaceTech Conference" loading="lazy"><div class="badge"><b>Up to $150K</b><span>from Honors Fund for the strongest teams on Pitch Day</span></div></div>
+      <div class="why-side rv"><img src="/incubator/media/p11.jpg" alt="A full room of student founders at the NGEN Trailblazers Conference" loading="lazy"><div class="badge"><b>Up to $150K</b><span>from Honors Fund for the strongest teams on Pitch Day</span></div></div>
       <ol class="why-list">
         <li class="wi rv"><div><h3>One mission a week.</h3><p>The single highest leverage move for your startup, set with our team.</p></div></li>
         <li class="wi rv"><div><h3>Live every week.</h3><p>Share your update, then work through your biggest challenges together.</p></div></li>
@@ -644,7 +645,7 @@ window.DASH90 = {
     <div class="prog">
       <div class="dial" aria-hidden="true">
         <div class="wk-l">Week by week</div>
-        <div class="wk-n"><span id="dialWk">01</span><small>/ 12</small></div>
+        <div class="wk-n"><span id="dialWk">1</span><small>/ 12</small></div>
         <div class="phase" id="dialPhase"><span>Discover</span> · Find your users</div>
         <div class="bars" id="dialBars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
         <div class="ph-labels" id="phLabels"><span>Discover</span><span>Blueprint</span><span>Scale</span></div>
@@ -886,7 +887,7 @@ window.DASH90 = {
   function setActive(m){
     wks.forEach(function(x){ x.classList.toggle('active', x === m); });
     var w = +m.dataset.wk;
-    dialWk.textContent = String(w).padStart(2,'0');
+    dialWk.textContent = String(w);
     dialPh.innerHTML = '<span>' + m.dataset.st + '</span> · ' + $('h3', m).textContent;
     bars.forEach(function(b, i){ b.classList.toggle('on', i < w); });
     labels.forEach(function(l, i){ l.classList.toggle('on', i === ST[m.dataset.st]); });
