@@ -530,7 +530,6 @@ window.DASH90 = {
 </script>
 
 <div class="intro" id="intro" aria-hidden="true">
-  <div class="intro-top"><span>Day <b id="introDay">00</b> / 90</span><button class="skip" id="skip" type="button">Skip intro</button></div>
   <div class="giant"><img src="/dash90/img/dash90-wordmark-white.svg" alt=""><div class="giant-by">by NGEN &amp; Expop</div></div>
 </div>
 
@@ -824,9 +823,9 @@ window.DASH90 = {
     document.body.classList.add('locked'); scrollTo(0, 0);
     var dayEl = $('#introDay'), iT0 = null, iDone = false;
     var endIntro = function(){ if (iDone) return; iDone = true; intro.classList.add('out'); document.body.classList.remove('locked'); setTimeout(startHero, 300); setTimeout(function(){ intro.remove(); }, 1100); };
-    $('#skip').addEventListener('click', endIntro);
+    
     requestAnimationFrame(function(){ requestAnimationFrame(function(){ intro.classList.add('go'); }); });
-    var iTick = function(ts){ if (iDone) return; if (!iT0) iT0 = ts; var p = Math.min(1, Math.max(0, (ts - iT0 - 350) / 1500)), e = 1 - Math.pow(1 - p, 3); dayEl.textContent = String(Math.round(e * 90)).padStart(2, '0'); if (p < 1) requestAnimationFrame(iTick); else setTimeout(endIntro, 600); };
+    var iTick = function(ts){ if (iDone) return; if (!iT0) iT0 = ts; var p = Math.min(1, Math.max(0, (ts - iT0 - 350) / 1500)), e = 1 - Math.pow(1 - p, 3); if (dayEl) dayEl.textContent = String(Math.round(e * 90)).padStart(2, '0'); if (p < 1) requestAnimationFrame(iTick); else setTimeout(endIntro, 600); };
     requestAnimationFrame(iTick);
   }
 
