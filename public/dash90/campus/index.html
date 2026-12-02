@@ -501,7 +501,7 @@ h1,h2,h3,h4{font-stretch:100%;letter-spacing:-.008em;word-spacing:.08em;font-wei
 .wi .faces{padding-top:20px}
 @media (max-width:900px){.why-grid{grid-template-columns:1fr}.why-side{position:relative;top:0}.wi{grid-template-columns:1fr;gap:6px}.wi .wkx{flex-direction:column}}
 /* hero photo deck */
-.deck{position:relative;aspect-ratio:1/1.02;perspective:1400px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.deck{position:relative;aspect-ratio:1/1.02;perspective:1400px;-webkit-tap-highlight-color:transparent}
 .deck .card{position:absolute;left:19%;top:12%;width:62%;aspect-ratio:4/5;border-radius:22px;overflow:hidden;border:6px solid #fff;box-shadow:var(--shadow-lg);transition:transform .75s cubic-bezier(.2,.8,.2,1),opacity .5s ease;will-change:transform;background:var(--bg-2)}
 .deck .card img{width:100%;height:100%;object-fit:cover;pointer-events:none;user-select:none;-webkit-user-drag:none}
 .deck .card.fly{transition:transform .5s cubic-bezier(.5,0,.75,0),opacity .45s ease}
@@ -572,7 +572,7 @@ window.DASH90 = {
       </div>
       <p class="hnote fade d3">Application based · About 3 campuses per cohort</p>
     </div>
-    <div class="deck stack fade d2" role="group" aria-label="Photos from NGEN events">
+    <div class="deck stack fade d2" aria-hidden="true">
       <div class="card"><img src="/incubator/media/p20.jpg" alt="" draggable="false"></div>
       <div class="card"><img src="/incubator/media/p13.jpg" alt="" draggable="false" style="object-position:40% 50%"></div>
       <div class="card"><img src="/incubator/media/p11.jpg" alt="" draggable="false" style="object-position:50% 45%"></div>
@@ -581,7 +581,6 @@ window.DASH90 = {
       <div class="card"><img src="/incubator/media/p31.jpg" alt="" draggable="false"></div>
       <div class="card"><img src="/incubator/media/p10.jpg" alt="" draggable="false" style="object-position:50% 30%"></div>
       <div class="chip money"><b>Up to $150K</b><span>from Honors Fund on Pitch Day</span></div>
-      <div class="deck-ui"><div class="deck-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><button class="deck-next" type="button" aria-label="Next photo"><span aria-hidden="true">→</span></button></div>
     </div>
   </div>
 </section>
@@ -832,14 +831,14 @@ window.DASH90 = {
   }
 
 
-  // hero photo deck: auto shuffles, tap or swipe to shuffle, tilts toward the cursor
+  // hero photo deck: shuffles on its own
   (function(){
     var deck = $('.deck'); if (!deck) return;
-    var cards = $$('.card', deck), dots = $$('.deck-dots i', deck), order = cards.map(function(_, i){ return i; }), busy = false, timer = null, front = 0;
+    var cards = $$('.card', deck), order = cards.map(function(_, i){ return i; }), busy = false, timer = null, front = 0;
     var P = [ 'translate(0%,6%) rotate(0deg)', 'translate(-27%,-2%) rotate(-7deg) scale(.94)', 'translate(26%,-6%) rotate(6deg) scale(.92)', 'translate(-8%,-10%) rotate(-2deg) scale(.88)', 'translate(8%,-12%) rotate(3deg) scale(.84)' ];
     function pose(){
       order.forEach(function(ci, k){ var c = cards[ci]; c.style.zIndex = 20 - k; c.style.opacity = k < P.length ? 1 : 0; c.style.transform = k < P.length ? P[k] : 'translate(0,-14%) scale(.8)'; });
-      front = order[0]; dots.forEach(function(d, i){ d.classList.toggle('on', i === front); });
+      front = order[0];
     }
     function next(dir){
       if (busy) return; busy = true;
@@ -848,14 +847,6 @@ window.DASH90 = {
     }
     function auto(){ clearInterval(timer); if (!reduce) timer = setInterval(function(){ if (!document.hidden) next(1); }, 3400); }
     pose(); auto();
-    deck.addEventListener('click', function(e){ if (e.target.closest('.deck-next')) return; next(1); auto(); });
-    $('.deck-next', deck).addEventListener('click', function(){ next(1); auto(); });
-    var sx = null; deck.addEventListener('touchstart', function(e){ sx = e.touches[0].clientX; }, {passive:true});
-    deck.addEventListener('touchend', function(e){ if (sx === null) return; var dx = e.changedTouches[0].clientX - sx; sx = null; if (Math.abs(dx) > 30){ next(dx < 0 ? -1 : 1); auto(); } }, {passive:true});
-    deck.addEventListener('mouseenter', function(){ clearInterval(timer); });
-    deck.addEventListener('mouseleave', function(){ cards[order[0]].style.transform = P[0]; auto(); });
-    deck.addEventListener('mousemove', function(e){ if (busy || reduce) return; var r = deck.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
-      cards[order[0]].style.transform = P[0] + ' rotateY(' + (x * 14).toFixed(2) + 'deg) rotateX(' + (-y * 12).toFixed(2) + 'deg)'; });
   })();
 
   var nav = $('#nav'), bar = $('#progress');
