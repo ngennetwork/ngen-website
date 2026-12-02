@@ -380,8 +380,11 @@ body.locked{overflow:hidden}
 .giant{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;padding:2vh 0}
 .giant img{width:min(88vw,1300px);height:auto;transform:translateY(120%);transition:transform 1s var(--ease) .15s}
 .intro.go .giant img{transform:none}
-.giant-by{font:600 clamp(16px,1.9vw,26px)/1 var(--f);letter-spacing:.02em;color:#fff;margin-top:clamp(14px,2.4vw,30px);opacity:0;transform:translateY(12px);transition:opacity .7s ease .75s,transform .7s var(--ease) .75s}
+.giant-by{font:600 clamp(16px,1.9vw,26px)/1 var(--f);letter-spacing:.02em;color:#fff;margin-top:clamp(30px,4.4vw,60px);opacity:0;transform:translateY(12px);transition:opacity .7s ease .75s,transform .7s var(--ease) .75s}
 .intro.go .giant-by{opacity:1;transform:none}
+.giant-day{margin-top:clamp(26px,3.6vw,48px);display:flex;align-items:baseline;gap:10px;font:700 clamp(15px,1.4vw,19px)/1 var(--f);color:rgba(255,255,255,.8);opacity:0;transition:opacity .7s ease .9s}
+.giant-day b{font:800 clamp(40px,4.4vw,64px)/1 var(--f);color:var(--orange);font-variant-numeric:tabular-nums;min-width:2ch;text-align:right}
+.intro.go .giant-day{opacity:1}
 @media (max-width:640px){.intro-top .lbl{display:none}}
 
 /* photo and video wall */
@@ -532,7 +535,7 @@ window.DASH90 = {
 </script>
 
 <div class="intro" id="intro" aria-hidden="true">
-  <div class="giant"><img src="/dash90/img/dash90-wordmark-white.svg" alt=""><div class="giant-by">by NGEN &amp; Expop</div></div>
+  <div class="giant"><img src="/dash90/img/dash90-wordmark-white.svg" alt=""><div class="giant-by">by NGEN &amp; Expop</div><div class="giant-day">Day <b id="introDay">00</b><span>/ 90</span></div></div>
 </div>
 
 <div class="progress" id="progress" aria-hidden="true"></div>
