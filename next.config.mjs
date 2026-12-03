@@ -133,14 +133,14 @@ const nextConfig = {
       // Dash90 lives at /dash90-incubator; keep the short links working.
       { source: "/dash90", destination: "/dash90-incubator", permanent: false },
       { source: "/dash90/campus", destination: "/dash90-incubator/campus", permanent: false },
+      // The old NGEN Incubator page moved to Dash90 Incubator.
+      { source: "/incubator", destination: "/dash90-incubator", permanent: true },
+      { source: "/incubator/:path*", destination: "/dash90-incubator", permanent: true },
+      { source: "/incubatorterms", destination: "/dash90-incubator/terms", permanent: true },
     ];
   },
-    // The NGEN Incubator page lives at public/incubator/index.html.
   async rewrites() {
     return [
-      { source: "/incubator", destination: "/incubator/index.html" },
-      { source: '/incubatorterms', destination: '/incubator/terms/index.html' },
-      // Dash90 redesign of the incubator page (the original stays at /incubator).
       { source: "/dash90-incubator", destination: "/dash90/index.html" },
       // Unlisted campus version (noindex, not linked from the online page).
       { source: "/dash90-incubator/campus", destination: "/dash90/campus/index.html" },
