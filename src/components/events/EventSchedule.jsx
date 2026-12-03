@@ -12,7 +12,8 @@ const grid = "grid items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-3";
  * Upcoming first, then recent. The split is the visitor's clock, checked
  * again each minute, so a deadline flips on a static deploy.
  * Every card is the same text stack: date, title, place, a description
- * held to the same number of lines, and an action pinned to the bottom.
+ * held to the same number of lines, and a bottom row. Recent cards leave
+ * that row empty. Upcoming cards keep their action.
  */
 export default function EventSchedule() {
   const now = useNow();
@@ -65,7 +66,7 @@ function EventCard({ event, now, featured = false, past = false }) {
             </a>
           )}
           {featured && !open && <p className="font-medium text-ink">{event.closedNote}</p>}
-          {!featured && event.href && (
+          {!past && !featured && event.href && (
             <a href={event.href} target="_blank" rel="noopener noreferrer" className="link text-ink">
               {event.linkLabel}
               <span className="sr-only"> {site.labels.newTab}</span>

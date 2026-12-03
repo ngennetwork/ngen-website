@@ -6,7 +6,7 @@ import { conference, home, site } from "@/content/site";
  *
  * Dated rows come from events.json. endsAt is when a row leaves Upcoming,
  * on the visitor's clock. Fields here are display-only: the conference
- * link and each past event's own page. Cards do not take a photo.
+ * link. Recent cards do not show a page link. Cards do not take a photo.
  */
 
 const ENRICH = {
