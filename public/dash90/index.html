@@ -521,6 +521,9 @@ h1,h2,h3,h4{font-stretch:100%;letter-spacing:-.008em;word-spacing:.08em;font-wei
 .deck-next{all:unset;cursor:pointer;font:700 14px var(--f);color:var(--navy-deep);display:inline-flex;align-items:center;gap:6px}
 .deck-next:focus-visible{outline:2px solid var(--orange);outline-offset:4px;border-radius:6px}
 .why-side{background:#fff}.why-side .badge{position:static;border-radius:0;box-shadow:none;padding:20px 22px}
+.dial .wk-n{font-variant-numeric:proportional-nums}
+.dial .phase{white-space:nowrap;text-wrap:nowrap}
+.dial .phase span{display:block;font-size:.62em;font-weight:750;margin-bottom:6px}
 </style>
 </head>
 <body>
@@ -647,7 +650,7 @@ window.DASH90 = {
       <div class="dial" aria-hidden="true">
         <div class="wk-l">Week by week</div>
         <div class="wk-n"><span id="dialWk">1</span><small>/ 12</small></div>
-        <div class="phase" id="dialPhase"><span>Discover</span> · Find the problem</div>
+        <div class="phase" id="dialPhase"><span>Discover</span>Find the problem</div>
         <div class="bars" id="dialBars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
         <div class="ph-labels" id="phLabels"><span>Discover</span><span>Blueprint</span><span>Scale</span></div>
       </div>
@@ -888,7 +891,7 @@ window.DASH90 = {
     wks.forEach(function(x){ x.classList.toggle('active', x === m); });
     var w = +m.dataset.wk;
     dialWk.textContent = String(w);
-    dialPh.innerHTML = '<span>' + m.dataset.st + '</span> · ' + $('h3', m).textContent;
+    dialPh.innerHTML = '<span>' + m.dataset.st + '</span>' + $('h3', m).textContent;
     bars.forEach(function(b, i){ b.classList.toggle('on', i < w); });
     labels.forEach(function(l, i){ l.classList.toggle('on', i === ST[m.dataset.st]); });
   }
