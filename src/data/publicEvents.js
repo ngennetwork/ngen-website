@@ -6,7 +6,7 @@ import { conference, home, site } from "@/content/site";
  *
  * Dated rows come from events.json. endsAt is when a row leaves Upcoming,
  * on the visitor's clock. Fields here are display-only: the conference
- * link and the one Luma event link. Cards do not take a photo.
+ * link and each past event's own page. Cards do not take a photo.
  */
 
 const ENRICH = {
@@ -15,9 +15,6 @@ const ENRICH = {
     href: conference.url,
     linkLabel: home.calendar.card.cta,
     format: conference.format,
-  },
-  "rtp-student-entrepreneurship-conference-2026": {
-    linkLabel: "Luma",
   },
 };
 
@@ -39,7 +36,7 @@ function normalize(event) {
   delete rest.photoAlt;
   delete rest.photoPosition;
   const href = extra.href || event.href || (event.apply?.href ? null : site.links.luma);
-  const linkLabel = extra.linkLabel || (href ? "Luma" : null);
+  const linkLabel = extra.linkLabel || (href ? "View event page" : null);
   return { ...rest, ...extra, dateLabel, startsAt, endsAt, href, linkLabel };
 }
 
