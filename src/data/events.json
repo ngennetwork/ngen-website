@@ -1,7 +1,7 @@
 [
   {
     "id": "honors-fund-150k-2026",
-    "title": "NGEN $150K University Pitch Competition",
+    "title": "$150K University Pitch Competition",
     "partner": "Honors Fund",
     "date": "December 8, 2026",
     "startsAt": "2026-12-08T00:00:00-05:00",
@@ -33,7 +33,7 @@
   },
   {
     "id": "founder-trek-nyc-2026",
-    "title": "NGEN NYC Founder Trek",
+    "title": "Founder Trek",
     "date": "November 20, 2026",
     "startsAt": "2026-11-20T00:00:00-05:00",
     "endsAt": "2026-11-21T00:00:00-05:00",
@@ -46,7 +46,7 @@
   },
   {
     "id": "spacetech-conference-2026",
-    "title": "NGEN NYC Spacetech Conference",
+    "title": "Spacetech Conference",
     "date": "November 6, 2026",
     "startsAt": "2026-11-06T00:00:00-05:00",
     "endsAt": "2026-11-07T00:00:00-05:00",
@@ -59,7 +59,7 @@
   },
   {
     "id": "rtp-student-entrepreneurship-conference-2026",
-    "title": "NGEN RTP Student Founder Conference",
+    "title": "Student Founder Conference",
     "date": "October 23, 2026",
     "startsAt": "2026-10-23T00:00:00-04:00",
     "endsAt": "2026-10-24T00:00:00-04:00",
@@ -72,7 +72,7 @@
   },
   {
     "id": "ivy-plus-founders-funders-2026",
-    "title": "NGEN NYC Ivy+ Founders x Funders Mixer",
+    "title": "Ivy+ Founders x Funders Mixer",
     "date": "October 21, 2026",
     "startsAt": "2026-10-21T18:00:00-04:00",
     "endsAt": "2026-10-21T21:00:00-04:00",
@@ -86,7 +86,7 @@
   },
   {
     "id": "student-founder-summit-sf-2026",
-    "title": "NGEN SF Student Founder Summit",
+    "title": "Student Founder Summit",
     "date": "October 10, 2026",
     "startsAt": "2026-10-10T00:00:00-07:00",
     "endsAt": "2026-10-11T00:00:00-07:00",
@@ -99,7 +99,7 @@
   },
   {
     "id": "founder-trek-laconia-2026",
-    "title": "NGEN NYC Founder Trek",
+    "title": "Founder Trek",
     "date": "July 17, 2026",
     "location": "New York, NY",
     "description": "Student founders visited SOSV/IndieBio, Laconia, Anthemis, and J.P. Morgan in New York.",
@@ -111,7 +111,7 @@
   },
   {
     "id": "founder-trek-nyc-2026-02-27",
-    "title": "NGEN NYC Founder Trek",
+    "title": "Founder Trek",
     "date": "February 27, 2026",
     "startsAt": "2026-02-27T00:00:00-05:00",
     "endsAt": "2026-02-28T00:00:00-05:00",
@@ -123,7 +123,7 @@
   },
   {
     "id": "lab-to-startup-nyc-2026",
-    "title": "NGEN NYC Lab-to-Startup Conference",
+    "title": "Lab-to-Startup Conference",
     "date": "March 27, 2026",
     "startsAt": "2026-03-27T00:00:00-04:00",
     "endsAt": "2026-03-28T00:00:00-04:00",
@@ -135,7 +135,7 @@
   },
   {
     "id": "trailblazers-nyc-2026",
-    "title": "NGEN NYC Trailblazers Conference",
+    "title": "Trailblazers Conference",
     "date": "April 17, 2026",
     "startsAt": "2026-04-17T00:00:00-04:00",
     "endsAt": "2026-04-18T00:00:00-04:00",
@@ -147,7 +147,7 @@
   },
   {
     "id": "founder-trek-nyc-2026-04-24",
-    "title": "NGEN NYC Founder Trek",
+    "title": "Founder Trek",
     "date": "April 24, 2026",
     "startsAt": "2026-04-24T00:00:00-04:00",
     "endsAt": "2026-04-25T00:00:00-04:00",
@@ -159,7 +159,7 @@
   },
   {
     "id": "virtual-pitch-summer-2026",
-    "title": "NGEN Virtual Pitch Competition",
+    "title": "Virtual Pitch Competition",
     "date": "August 4–6, 2026",
     "startsAt": "2026-08-04T00:00:00-04:00",
     "endsAt": "2026-08-07T00:00:00-04:00",
@@ -171,7 +171,7 @@
   },
   {
     "id": "founder-trek-nyc-2026-09-25",
-    "title": "NGEN NYC Founder Trek",
+    "title": "Founder Trek",
     "date": "September 25, 2026",
     "startsAt": "2026-09-25T00:00:00-04:00",
     "endsAt": "2026-09-26T00:00:00-04:00",
@@ -183,7 +183,7 @@
   },
   {
     "id": "virtual-pitch-fall-2026",
-    "title": "NGEN Virtual Pitch Competition",
+    "title": "Virtual Pitch Competition",
     "date": "October 26–29, 2026",
     "startsAt": "2026-10-26T00:00:00-04:00",
     "endsAt": "2026-10-30T00:00:00-04:00",

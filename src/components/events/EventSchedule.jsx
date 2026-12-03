@@ -71,13 +71,13 @@ function EventCard({ event, now, featured = false, past = false, className = "" 
 
   return (
     <li data-event-id={event.id} data-state={state} className={`flex h-full flex-col overflow-hidden rounded-lg bg-paper ring-1 ring-ink/12 ${className}`}>
-      <div aria-hidden="true" className="h-[3px] bg-signal" />
-      <div className="flex flex-1 flex-col gap-2 p-5 sm:p-6">
-        <p className="text-[0.75rem] font-medium tracking-[0.14em] uppercase text-signal">{event.dateLabel || "\u00a0"}</p>
-        <h3 className="min-h-[2lh] font-display text-[1.25rem] leading-tight tracking-[-0.02em] text-ink">{event.title}</h3>
-        <p className="min-h-[1.5em] text-small text-ink">{where || "\u00a0"}</p>
-        <p className="text-small text-slate">{event.description}</p>
-        <div className="mt-auto flex min-h-11 items-center text-small">
+      <div aria-hidden="true" className="h-[3px] shrink-0 bg-signal" />
+      <div className="grid flex-1 grid-rows-[auto_auto_auto_1fr_auto] gap-2 p-5 sm:p-6">
+        <p className="m-0 text-[0.75rem] font-medium leading-normal tracking-[0.14em] uppercase text-signal">{event.dateLabel || "\u00a0"}</p>
+        <h3 className="m-0 min-h-[2lh] self-start font-display text-[1.25rem] leading-tight tracking-[-0.02em] text-ink">{event.title}</h3>
+        <p className="m-0 min-h-[1lh] self-start text-small leading-normal text-ink">{where || "\u00a0"}</p>
+        <p className="m-0 self-start text-small leading-normal text-slate">{event.description}</p>
+        <div className="flex min-h-11 items-center self-end text-small">
           {featured && open && (
             <a href={event.apply.href} target="_blank" rel="noopener noreferrer" className="btn btn-ink">
               {event.apply.label}
