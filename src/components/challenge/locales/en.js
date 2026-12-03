@@ -66,10 +66,10 @@ export const en = {
     title: "What Fellows get",
     intro: "By June, Fellows have taken an idea from first conversations to a first version tested with real people, and presented it at a capstone.",
     items: [
-      { icon: "mentor", title: "A mentor for six months", body: "The same Ivy League student mentor for all six months, in a small group every two weeks, plus a monthly one-on-one." },
-      { icon: "build", title: "A real venture", body: "A company, a nonprofit or a community project, from an idea to a first version people can try. Fellows finish with work they can show a school." },
+      { icon: "mentor", title: "An Ivy League mentor for six months", body: "The same mentor from start to finish, in a small group every two weeks plus a monthly one-on-one. Mentors know each Fellow’s work well and share what it’s like to apply to and study at a top university." },
+      { icon: "build", title: "A venture of their own", body: "A company, a nonprofit or a community initiative, built from scratch into a first version real people have tried." },
       { icon: "workshop", title: "Live workshops", body: "Live online workshops with experts, plus office hours for questions." },
-      { icon: "school", title: "Support for applications", body: "Fellows who finish receive a certificate and a letter of recommendation from NGEN. Teachers and parents can follow progress." },
+      { icon: "school", title: "Support for applications", body: "A final pitch at the June capstone. Fellows who finish receive a certificate and a letter of recommendation from NGEN, based on six months of their mentor’s notes. Teachers and parents can follow progress." },
     ],
   },
 
@@ -217,7 +217,7 @@ export const en = {
       "No company or idea is needed.",
       "A parent or guardian makes the request.",
       "Online from January to June 2027, with an optional in-person trip to New\u00a0York, April 15 to 18, at a separate fee.",
-      "The first cohort has limited places.",
+      "A small founding cohort, with limited places.",
     ],
     stepsTitle: "How to join",
     steps: [
