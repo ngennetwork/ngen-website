@@ -144,6 +144,7 @@ const nextConfig = {
       { source: "/dash90-incubator", destination: "/dash90/index.html" },
       // Unlisted campus version (noindex, not linked from the online page).
       { source: "/dash90-incubator/campus", destination: "/dash90/campus/index.html" },
+      { source: "/dash90-incubator/terms", destination: "/dash90/terms/index.html" },
       // Saved copy of the current Dash90 design (unlisted, noindex).
       { source: "/dash90/v1", destination: "/dash90/v1/index.html" },
       { source: "/dash90/v1/campus", destination: "/dash90/v1/campus/index.html" },
