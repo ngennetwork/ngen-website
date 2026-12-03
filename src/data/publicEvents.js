@@ -20,17 +20,35 @@ const ENRICH = {
 
 export const NEXT_EVENT_LINE = "Next event announced soon.";
 
-function endOfEasternDay(label) {
-  const t = Date.parse(`${label} 23:59:59-05:00`);
+function easternInstant(label, clock) {
+  const t = Date.parse(`${label} ${clock}-05:00`);
   return Number.isNaN(t) ? null : new Date(t).toISOString();
+}
+
+function endOfEasternDay(label) {
+  return easternInstant(label, "23:59:59");
+}
+
+/** A same-month range ("August 4–6, 2026") spans the first morning through the last night. */
+function boundsFromLabel(label) {
+  const range = String(label).match(/^([A-Za-z]+)\s+(\d{1,2})\s*[–-]\s*(\d{1,2}),\s*(\d{4})$/);
+  if (range) {
+    const [, month, startDay, endDay, year] = range;
+    const startsAt = easternInstant(`${month} ${startDay}, ${year}`, "00:00:00");
+    const endsAt = easternInstant(`${month} ${endDay}, ${year}`, "23:59:59");
+    if (startsAt && endsAt) return { startsAt, endsAt };
+  }
+  const endsAt = endOfEasternDay(label);
+  return { startsAt: endsAt, endsAt };
 }
 
 function normalize(event) {
   if (event.isPlaceholder) return null;
   const extra = ENRICH[event.id] || {};
   const dateLabel = extra.dateLabel || event.date || null;
-  const endsAt = extra.endsAt || event.endsAt || (dateLabel ? endOfEasternDay(dateLabel) : null);
-  const startsAt = extra.startsAt || event.startsAt || endsAt;
+  const fromLabel = dateLabel ? boundsFromLabel(dateLabel) : { startsAt: null, endsAt: null };
+  const endsAt = extra.endsAt || event.endsAt || fromLabel.endsAt;
+  const startsAt = extra.startsAt || event.startsAt || fromLabel.startsAt || endsAt;
   const rest = { ...event };
   delete rest.photo;
   delete rest.photoAlt;

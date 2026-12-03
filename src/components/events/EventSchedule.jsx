@@ -1,11 +1,13 @@
 "use client";
 
+import { useState } from "react";
 import { site } from "@/content/site";
 import { useNow } from "@/lib/use-now";
 import { NEXT_EVENT_LINE, applicationsOpen, listPublicEvents, partitionEvents } from "@/data/publicEvents";
 
 const EVENTS = listPublicEvents();
 const FEATURED_ID = "honors-fund-150k-2026";
+const MOBILE_PREVIEW = 4;
 const grid = "grid items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-3";
 
 /**
@@ -17,9 +19,11 @@ const grid = "grid items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-3";
  */
 export default function EventSchedule() {
   const now = useNow();
+  const [showAll, setShowAll] = useState(false);
   if (now === null) return <div className="min-h-40" aria-hidden="true" />;
 
   const { upcoming, past } = partitionEvents(EVENTS, now);
+  const collapsed = !showAll && past.length > MOBILE_PREVIEW;
 
   return (
     <div data-events-ready="" className="flex flex-col gap-14">
@@ -33,25 +37,40 @@ export default function EventSchedule() {
       )}
       {past.length > 0 && (
         <div className="flex flex-col gap-6">
-          <h3 className="font-display text-h3">Recent</h3>
+          <h3 className="font-display text-h3">2026 in review</h3>
           <ul className={grid}>
-            {past.map((event) => (
-              <EventCard key={event.id} event={event} now={now} past />
+            {past.map((event, index) => (
+              <EventCard
+                key={event.id}
+                event={event}
+                now={now}
+                past
+                className={collapsed && index >= MOBILE_PREVIEW ? "max-sm:hidden" : ""}
+              />
             ))}
           </ul>
+          {collapsed && (
+            <button
+              type="button"
+              className="self-start text-small text-ink underline decoration-ink/40 underline-offset-4 sm:hidden"
+              onClick={() => setShowAll(true)}
+            >
+              Show all
+            </button>
+          )}
         </div>
       )}
     </div>
   );
 }
 
-function EventCard({ event, now, featured = false, past = false }) {
+function EventCard({ event, now, featured = false, past = false, className = "" }) {
   const open = featured && applicationsOpen(event, now);
   const state = past ? "past" : featured ? (open ? "apply" : "final") : "upcoming";
   const where = event.location;
 
   return (
-    <li data-event-id={event.id} data-state={state} className="flex h-full flex-col overflow-hidden rounded-lg bg-paper ring-1 ring-ink/12">
+    <li data-event-id={event.id} data-state={state} className={`flex h-full flex-col overflow-hidden rounded-lg bg-paper ring-1 ring-ink/12 ${className}`}>
       <div aria-hidden="true" className="h-[3px] bg-signal" />
       <div className="flex flex-1 flex-col gap-2 p-5 sm:p-6">
         <p className="text-[0.75rem] font-medium tracking-[0.14em] uppercase text-signal">{event.dateLabel || "\u00a0"}</p>

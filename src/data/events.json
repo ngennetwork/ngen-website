@@ -108,5 +108,89 @@
     "audience": [
       "founders"
     ]
+  },
+  {
+    "id": "founder-trek-nyc-2026-02-27",
+    "title": "NGEN NYC Founder Trek",
+    "date": "February 27, 2026",
+    "startsAt": "2026-02-27T00:00:00-05:00",
+    "endsAt": "2026-02-28T00:00:00-05:00",
+    "location": "New York",
+    "description": "Student founders visited Flybridge, Notable Capital, and Inspired Capital for office sessions in New York.",
+    "audience": [
+      "founders"
+    ]
+  },
+  {
+    "id": "lab-to-startup-nyc-2026",
+    "title": "NGEN NYC Lab-to-Startup Conference",
+    "date": "March 27, 2026",
+    "startsAt": "2026-03-27T00:00:00-04:00",
+    "endsAt": "2026-03-28T00:00:00-04:00",
+    "location": "New York",
+    "description": "Student founders and researchers gathered at SOSV and IndieBio in New York for a Lab-to-Startup conference and panels.",
+    "audience": [
+      "founders"
+    ]
+  },
+  {
+    "id": "trailblazers-nyc-2026",
+    "title": "NGEN NYC Trailblazers Conference",
+    "date": "April 17, 2026",
+    "startsAt": "2026-04-17T00:00:00-04:00",
+    "endsAt": "2026-04-18T00:00:00-04:00",
+    "location": "New York",
+    "description": "NGEN’s spring flagship conference in New York, with a Howard Morgan keynote, panels, and a live student pitch session.",
+    "audience": [
+      "founders"
+    ]
+  },
+  {
+    "id": "founder-trek-nyc-2026-04-24",
+    "title": "NGEN NYC Founder Trek",
+    "date": "April 24, 2026",
+    "startsAt": "2026-04-24T00:00:00-04:00",
+    "endsAt": "2026-04-25T00:00:00-04:00",
+    "location": "New York",
+    "description": "Student founders visited 645 Ventures, Two Ravens, Picus Capital, and Critical Venture Partners in New York.",
+    "audience": [
+      "founders"
+    ]
+  },
+  {
+    "id": "virtual-pitch-summer-2026",
+    "title": "NGEN Virtual Pitch Competition",
+    "date": "August 4–6, 2026",
+    "startsAt": "2026-08-04T00:00:00-04:00",
+    "endsAt": "2026-08-07T00:00:00-04:00",
+    "location": "Virtual",
+    "description": "Student and recent-alumni teams pitched virtually to Honors Fund judges over a multi-day summer final.",
+    "audience": [
+      "founders"
+    ]
+  },
+  {
+    "id": "founder-trek-nyc-2026-09-25",
+    "title": "NGEN NYC Founder Trek",
+    "date": "September 25, 2026",
+    "startsAt": "2026-09-25T00:00:00-04:00",
+    "endsAt": "2026-09-26T00:00:00-04:00",
+    "location": "New York",
+    "description": "Student founders spent the day in offices at New York Angels, Teamworthy Ventures, BoxGroup, and SuperMoon Ventures.",
+    "audience": [
+      "founders"
+    ]
+  },
+  {
+    "id": "virtual-pitch-fall-2026",
+    "title": "NGEN Virtual Pitch Competition",
+    "date": "October 26–29, 2026",
+    "startsAt": "2026-10-26T00:00:00-04:00",
+    "endsAt": "2026-10-30T00:00:00-04:00",
+    "location": "Virtual",
+    "description": "Student and recent-alumni teams pitched virtually to Honors Fund judges over a multi-day fall final.",
+    "audience": [
+      "founders"
+    ]
   }
 ]
