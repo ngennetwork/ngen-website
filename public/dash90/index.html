@@ -539,6 +539,12 @@ h1,h2,h3,h4{font-stretch:100%;letter-spacing:-.008em;word-spacing:.08em;font-wei
 /* clean line breaks */
 h1,h2,h3,h4,p,li,span,summary,strong,figcaption{text-wrap:balance}
 .btn{white-space:nowrap}
+
+@font-face{font-family:"Saira";src:url(/dash90/fonts/saira-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Montserrat";src:url(/dash90/fonts/montserrat-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+.brand .by{display:block!important;font:300 11px/1 "Saira",sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--navy);padding:3px 0 3px 14px;border-left:1px solid var(--line-2);white-space:nowrap}
+.brand .by .amp{font-family:"Montserrat",sans-serif;font-weight:400}
+@media (max-width:1180px){.brand .by{display:none!important}}
 </style>
 </head>
 <body>
@@ -564,7 +570,7 @@ window.DASH90 = {
   <div class="bar">
     <a class="brand" href="#top" aria-label="Dash90 Incubator by NGEN and Expop, back to top">
       <img class="logo" src="/dash90/img/dash90-wordmark.svg" alt="Dash90">
-      <span class="by">Incubator by<br>NGEN &amp; Expop</span>
+      <span class="by">Incubator by NGEN <span class="amp">&amp;</span> Expop</span>
     </a>
     <nav aria-label="Primary">
       <a class="lk" href="#why">Why Dash90</a>
