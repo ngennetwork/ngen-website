@@ -524,6 +524,13 @@ h1,h2,h3,h4{font-stretch:100%;letter-spacing:-.008em;word-spacing:.08em;font-wei
 .dial .wk-n{font-variant-numeric:proportional-nums}
 .dial .phase{white-space:nowrap;text-wrap:nowrap}
 .dial .phase span{display:block;font-size:.62em;font-weight:750;margin-bottom:6px}
+/* stage progress: one track per stage, filled week by week */
+.bars{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:10px!important;margin-top:28px}
+.bars .sg b{display:block;height:6px;border-radius:6px;background:rgba(0,47,102,.12);overflow:hidden}
+.bars .sg i{display:block;height:100%;width:100%;background:var(--orange);border-radius:6px;transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.bars .sg span{display:block;margin-top:10px;font:700 13px var(--f);color:var(--text-3);transition:color .3s}
+.bars .sg.on span{color:var(--navy-deep)}
+@media (max-width:900px){.bars .sg span{display:none}.bars{gap:6px!important}}
 </style>
 </head>
 <body>
@@ -651,8 +658,7 @@ window.DASH90 = {
         <div class="wk-l">Week by week</div>
         <div class="wk-n"><span id="dialWk">1</span><small>/ 12</small></div>
         <div class="phase" id="dialPhase"><span>Discover</span>Find the problem</div>
-        <div class="bars" id="dialBars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="ph-labels" id="phLabels"><span>Discover</span><span>Blueprint</span><span>Scale</span></div>
+        <div class="bars" id="dialBars"><div class="sg"><b><i></i></b><span>Discover</span></div><div class="sg"><b><i></i></b><span>Blueprint</span></div><div class="sg"><b><i></i></b><span>Scale</span></div></div>
       </div>
       <div class="weeks" id="weeks">
         <article class="wkc" data-wk="1" data-st="Discover"><div class="mh"><b>Week 1</b></div><h3>Find the problem</h3><p class="ms">Reach out to 20 people across 2 or 3 possible user types to learn their problems.</p></article>
@@ -885,15 +891,14 @@ window.DASH90 = {
   } else { $$('.rv').forEach(function(e){ e.classList.add('in'); }); }
 
   // week by week: the card nearest the middle of the screen drives the dial
-  var wks = $$('.wkc'), dialWk = $('#dialWk'), dialPh = $('#dialPhase'), bars = $$('#dialBars i'), labels = $$('#phLabels span');
+  var wks = $$('.wkc'), dialWk = $('#dialWk'), dialPh = $('#dialPhase'), bars = $$('#dialBars .sg');
   var ST = {Discover:0, Blueprint:1, Scale:2};
   function setActive(m){
     wks.forEach(function(x){ x.classList.toggle('active', x === m); });
     var w = +m.dataset.wk;
     dialWk.textContent = String(w);
     dialPh.innerHTML = '<span>' + m.dataset.st + '</span>' + $('h3', m).textContent;
-    bars.forEach(function(b, i){ b.classList.toggle('on', i < w); });
-    labels.forEach(function(l, i){ l.classList.toggle('on', i === ST[m.dataset.st]); });
+    bars.forEach(function(g, i){ var f = Math.max(0, Math.min(1, (w - i * 4) / 4)); $('i', g).style.transform = 'scaleX(' + f + ')'; g.classList.toggle('on', i === ST[m.dataset.st]); });
   }
   setActive(wks[0]);
   function pick(){
