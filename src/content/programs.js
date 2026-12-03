@@ -60,8 +60,8 @@ export const programs = [
     summary:
       "Explore how to commercialize research, including IP and tech transfer, across a new field each time.",
     description:
-      "Lab-2-Startup brings together student founders working on deep tech, biotech and other research-heavy ventures: the ideas that take longer to build but change more when they land. Sessions pair scientific rigor with startup speed, with translational-research panels and direct access to investors who fund science-first\u00a0companies.",
-    audience: "Student founders in deep tech, biotech or applied research",
+      "Lab-2-Startup brings together student founders working on deep tech, biotech, and other research-heavy ventures: the ideas that take longer to build but change more when they land. Sessions pair scientific rigor with startup speed, with translational-research panels and direct access to investors who fund science-first\u00a0companies.",
+    audience: "Student founders in deep tech, biotech, or applied research",
     apply: { label: "Apply to attend", href: "https://space.ngennetwork.org" },
     // TODO(photo): replace. This is the pitch competitions photo; use one
     // from a Lab-2-Startup event.
@@ -114,7 +114,7 @@ export const programs = [
 export const capitalNetwork = {
   name: "Capital Network",
   summary:
-    "Warm introductions to angels, operators and early capital, from micro-grants to $500K+ rounds.",
+    "Warm introductions to angels, operators, and early capital, from micro-grants to $500K+ rounds.",
   href: "/capital-network/founders",
 };
 

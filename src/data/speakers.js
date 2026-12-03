@@ -32,7 +32,7 @@ export const speakers = [
     name: "Tom Gardner",
     roles: ["Co-Founder & CEO, The Motley Fool"],
     affiliation: "Brown BA",
-    bio: "Tom Gardner co-founded The Motley Fool, a multimedia financial services company that reaches millions of people each month through its website, books, newspaper column, radio show, television appearances and subscription newsletters.",
+    bio: "Tom Gardner co-founded The Motley Fool, a multimedia financial services company that reaches millions of people each month through its website, books, newspaper column, radio show, television appearances, and subscription newsletters.",
     headshot: { src: "/speakers/tom-gardner.jpg", width: 998, height: 1497, position: "center 10%" },
   },
   {

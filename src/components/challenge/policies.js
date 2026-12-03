@@ -6,10 +6,10 @@
 
 const en = {
   meta: {
-    title: "Fees, refunds and policies · NGEN Global Fellowship",
-    description: "Fees, payment, refunds, safeguarding, the New York trip, photos and privacy for the NGEN Global Fellowship.",
+    title: "Fees, refunds, and policies · NGEN Global Fellowship",
+    description: "Fees, payment, refunds, safeguarding, the New York trip, photos, and privacy for the NGEN Global Fellowship.",
   },
-  title: "Fees, refunds and policies",
+  title: "Fees, refunds, and policies",
   intro:
     "What families should know before confirming a place. Your agreement is with NextGen Entrepreneurship Network Inc., a New York nonprofit and US 501(c)(3). If anything is unclear, email info@ngennetwork.org.",
   updated: "Updated November 2026",
@@ -21,7 +21,7 @@ const en = {
       items: [
         "The Fellowship fee is US$4,000. It covers 10 one-on-one mentor sessions, the curriculum and platform, live workshops and office hours, monthly parent updates, the June capstone, and the certificate and letter for Fellows who finish.",
         "It is paid in two parts: US$2,000 when you sign the agreement, by December 21, 2026, and US$2,000 by February 1, 2027.",
-        "The New York trip is optional, with a fee of US$2,500 per Fellow, due by February 1, 2027. Flights, hotel, visas, travel medical insurance and the travelling adult’s costs are separate.",
+        "The New York trip is optional, with a fee of US$2,500 per Fellow, due by February 1, 2027. Flights, hotel, visas, travel medical insurance, and the travelling adult’s costs are separate.",
         "Fees are paid in US dollars by bank transfer to NextGen Entrepreneurship Network Inc. Bank details come with your invoice. The sender pays all bank charges, so the full amount arrives. Every payment receives a receipt.",
         "The cohort runs with two or more Fellows. NGEN confirms it will run by January 4, 2027.",
       ],
@@ -42,7 +42,7 @@ const en = {
       id: "changes",
       title: "Program changes",
       items: [
-        "The schedule, speakers and visits may change, and sessions or events may move online if needed. We tell families as soon as anything changes.",
+        "The schedule, speakers, and visits may change, and sessions or events may move online if needed. We tell families as soon as anything changes.",
       ],
     },
     {
@@ -62,7 +62,7 @@ const en = {
         "Mentors are Ivy League undergraduates from NGEN’s network. Before matching, each one is interviewed by our team, gives a reference, passes a US background check, signs a code of conduct, and completes a safeguarding briefing.",
         "Every mentor session runs on an NGEN Zoom account and is recorded. NGEN staff can join any session.",
         "Mentors and Fellows talk only in a program group chat that includes NGEN staff. No private messages, no social media connections, and no meetings outside the program.",
-        "Mentors never ask for or share personal photos, home addresses or money.",
+        "Mentors never ask for or share personal photos, home addresses, or money.",
         "Any concern goes to NGEN’s safeguarding lead within 24 hours. The lead decides on next steps and tells parents where appropriate. Parents can raise a concern at any time at info@ngennetwork.org.",
         "Our full safeguarding policy is available to parents on request.",
       ],
@@ -99,11 +99,11 @@ const en = {
       id: "privacy",
       title: "Your information",
       items: [
-        "We collect what you share with us: the parent’s name, email and WeChat or WhatsApp, your student’s grade or age, and anything you write to us. Once a Fellow joins, we also hold their name, email and the work they submit.",
+        "We collect what you share with us: the parent’s name, email, and WeChat or WhatsApp, your student’s grade or age, and anything you write to us. Once a Fellow joins, we also hold their name, email, and the work they submit.",
         "We use it only to arrange your consultation and run the Fellowship. We never sell it or use it for advertising.",
-        "It is seen by the NGEN team and your student’s mentor, and kept with the services we use to run the program, such as Google Workspace, Zoom and our curriculum platform. These services may store it in the United States.",
+        "It is seen by the NGEN team and your student’s mentor, and kept with the services we use to run the program, such as Google Workspace, Zoom, and our curriculum platform. These services may store it in the United States.",
         "By sending us your information, you agree to it being held and used this way, including outside Hong Kong and mainland China.",
-        "You can ask to see, correct or delete your information at any time at info@ngennetwork.org.",
+        "You can ask to see, correct, or delete your information at any time at info@ngennetwork.org.",
       ],
     },
     {
@@ -112,7 +112,7 @@ const en = {
       items: [
         "NGEN is NextGen Entrepreneurship Network Inc., a New York nonprofit and US 501(c)(3). The family agreement is governed by New York law.",
         "NGEN is independent. It is not part of any university, and the Fellowship is not a school program.",
-        "Fees pay for mentors, the platform, staff time and the New York program. Any surplus stays in NGEN and funds its free programs for university students.",
+        "Fees pay for mentors, the platform, staff time, and the New York program. Any surplus stays in NGEN and funds its free programs for university students.",
       ],
     },
   ],
