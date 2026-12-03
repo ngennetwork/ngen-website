@@ -393,6 +393,7 @@ function Home() {
                 <a href={`mailto:${site.email}`} className="text-[#fbfaf7] underline decoration-[#fbfaf7]/40 underline-offset-2">
                   {site.email}
                 </a>
+                {copy.consultFallbackAfter ? (lang === "en" ? " " : "") + copy.consultFallbackAfter : ""}
               </p>
             </div>
           </div>
