@@ -130,6 +130,9 @@ const nextConfig = {
         destination: "/capital-network/founders",
         permanent: false,
       },
+      // Dash90 lives at /dash90-incubator; keep the short links working.
+      { source: "/dash90", destination: "/dash90-incubator", permanent: false },
+      { source: "/dash90/campus", destination: "/dash90-incubator/campus", permanent: false },
     ];
   },
     // The NGEN Incubator page lives at public/incubator/index.html.
@@ -138,9 +141,9 @@ const nextConfig = {
       { source: "/incubator", destination: "/incubator/index.html" },
       { source: '/incubatorterms', destination: '/incubator/terms/index.html' },
       // Dash90 redesign of the incubator page (the original stays at /incubator).
-      { source: "/dash90", destination: "/dash90/index.html" },
+      { source: "/dash90-incubator", destination: "/dash90/index.html" },
       // Unlisted campus version (noindex, not linked from the online page).
-      { source: "/dash90/campus", destination: "/dash90/campus/index.html" },
+      { source: "/dash90-incubator/campus", destination: "/dash90/campus/index.html" },
       // Saved copy of the current Dash90 design (unlisted, noindex).
       { source: "/dash90/v1", destination: "/dash90/v1/index.html" },
       { source: "/dash90/v1/campus", destination: "/dash90/v1/campus/index.html" },
