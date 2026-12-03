@@ -137,6 +137,15 @@ const nextConfig = {
     return [
       { source: "/incubator", destination: "/incubator/index.html" },
       { source: '/incubatorterms', destination: '/incubator/terms/index.html' },
+      // Dash90 redesign of the incubator page (the original stays at /incubator).
+      { source: "/dash90", destination: "/dash90/index.html" },
+      // Unlisted campus version (noindex, not linked from the online page).
+      { source: "/dash90/campus", destination: "/dash90/campus/index.html" },
+      // Saved copy of the current Dash90 design (unlisted, noindex).
+      { source: "/dash90/v1", destination: "/dash90/v1/index.html" },
+      { source: "/dash90/v1/campus", destination: "/dash90/v1/campus/index.html" },
+      { source: "/dash90/v2", destination: "/dash90/v2/index.html" },
+      { source: "/dash90/v2/campus", destination: "/dash90/v2/campus/index.html" },
     ];
   },
 };
