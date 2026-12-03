@@ -739,8 +739,8 @@ window.DASH90 = {
   <div class="wrap elig">
     <div class="rv">
       <span class="kicker">Hosting</span>
-      <h2 class="h2" id="elig-h">Is your club <span class="acc">a fit?</span></h2>
-      <p class="lead">Four requirements. Tick the ones that apply to your club.</p>
+      <h2 class="h2" id="elig-h">Check your fit, <span class="acc">then apply.</span></h2>
+      <p class="lead">Confirm all four to unlock the application.</p>
     </div>
     <div class="checker rv">
       <div role="group" aria-label="Hosting checklist">
@@ -750,7 +750,7 @@ window.DASH90 = {
         <button class="req" role="checkbox" aria-checked="false"><span class="box"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>We can name campus leads</strong><span class="d">Leads help recruit teams and co-interview applicants.</span></span></button>
       </div>
       <div class="result" id="result" aria-live="polite">
-        <div><p id="resultTxt">0 of 4 checked</p><div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+        <div><p id="resultTxt">0 of 4 confirmed</p><div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
         <a class="btn btn-primary" id="resultBtn" href="#" data-apply="campus" target="_blank" rel="noopener" aria-disabled="true" data-oktext="Your club is a fit. About 3 campuses are selected per cohort.">Apply to host<svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
     </div>
@@ -920,7 +920,7 @@ window.DASH90 = {
     meter.forEach(function(m, i){ m.classList.toggle('on', i < n); });
     var ok = n === reqs.length;
     result.classList.toggle('ok', ok);
-    rTxt.textContent = ok ? rBtn.dataset.oktext : n + ' of ' + reqs.length + ' checked';
+    rTxt.textContent = ok ? rBtn.dataset.oktext : n + ' of ' + reqs.length + ' confirmed';
     rBtn.setAttribute('aria-disabled', String(!ok)); rBtn.tabIndex = ok ? 0 : -1;
   }
   reqs.forEach(function(r){ r.addEventListener('click', function(){ r.setAttribute('aria-checked', String(r.getAttribute('aria-checked') !== 'true')); updateCheck(); }); });
