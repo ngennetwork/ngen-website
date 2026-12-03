@@ -1,7 +1,7 @@
 /**
  * NGEN Global Fellowship: every word in one place.
  * Written for families. Applications are reviewed on a rolling basis,
- * with a final deadline of Friday, December 18, 2026.
+ * with a final deadline of Friday, December 18, 2026, at 11:59 PM Eastern Time (12:59 PM Saturday, December 19, Hong Kong time), which is also the last day to book a consultation.
  * Info-session dates live in src/components/challenge/sessions.js.
  */
 
@@ -15,14 +15,15 @@ export const en = {
   emailSubject: "NGEN Global Fellowship",
   applyPath: "https://calendly.com/ngen-network/global-fellowship",
   consultAnchor: "#join",
-  consultFallback: "Can't find a time that works? Email",
+  consultFallback: "Can't find a time that works, or missed the December 18 deadline? Email",
+  consultFallbackAfter: "and we'll see if we can still fit you in.",
   bookTitle: "Book a private consultation",
   bookPoints: [
     "A 20-minute Zoom call.",
     "English or Mandarin.",
     "Fees and payment options are shared on the call.",
   ],
-  admission: "Applications are reviewed on a rolling basis. Final deadline: Friday, December 18, 2026.",
+  admission: "Applications are reviewed on a rolling basis. Friday, December 18, 2026, at 11:59 PM Eastern Time (12:59 PM Saturday, December 19, Hong Kong time), is both the application deadline and the last day to book a consultation.",
   noIdea: "No company or idea is needed.",
   feesNote: "Program fees and payment options are shared during your private consultation.",
   schools: {
