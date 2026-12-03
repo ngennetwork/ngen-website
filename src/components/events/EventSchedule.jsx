@@ -8,14 +8,14 @@ import { NEXT_EVENT_LINE, applicationsOpen, listPublicEvents, partitionEvents } 
 const EVENTS = listPublicEvents();
 const FEATURED_ID = "honors-fund-150k-2026";
 const MOBILE_PREVIEW = 4;
-const grid = "grid items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-3";
+const grid = "grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-3";
 
 /**
  * Upcoming first, then recent. The split is the visitor's clock, checked
  * again each minute, so a deadline flips on a static deploy.
- * Every card is the same text stack: date, title, place, a description
- * held to the same number of lines, and a bottom row. Recent cards leave
- * that row empty. Upcoming cards keep their action.
+ * Every card is the same text stack: date, a two-line title, place, and a
+ * description. The title reserve keeps locations aligned. Cards end with
+ * the same padding they start with. Upcoming cards keep their action.
  */
 export default function EventSchedule() {
   const now = useNow();
@@ -68,30 +68,33 @@ function EventCard({ event, now, featured = false, past = false, className = "" 
   const open = featured && applicationsOpen(event, now);
   const state = past ? "past" : featured ? (open ? "apply" : "final") : "upcoming";
   const where = event.location;
+  const showAction = !past && ((featured && open) || (featured && !open) || (!featured && event.href));
 
   return (
-    <li data-event-id={event.id} data-state={state} className={`flex h-full flex-col overflow-hidden rounded-lg bg-paper ring-1 ring-ink/12 ${className}`}>
-      <div aria-hidden="true" className="h-[3px] shrink-0 bg-signal" />
-      <div className="grid flex-1 grid-rows-[auto_auto_auto_1fr_auto] gap-2 p-5 sm:p-6">
+    <li data-event-id={event.id} data-state={state} className={`overflow-hidden rounded-lg bg-paper ring-1 ring-ink/12 ${className}`}>
+      <div aria-hidden="true" className="h-[3px] bg-signal" />
+      <div className="grid gap-2 p-5 sm:p-6">
         <p className="m-0 text-[0.75rem] font-medium leading-normal tracking-[0.14em] uppercase text-signal">{event.dateLabel || "\u00a0"}</p>
-        <h3 className="m-0 min-h-[2lh] self-start font-display text-[1.25rem] leading-tight tracking-[-0.02em] text-ink">{event.title}</h3>
-        <p className="m-0 min-h-[1lh] self-start text-small leading-normal text-ink">{where || "\u00a0"}</p>
-        <p className="m-0 self-start text-small leading-normal text-slate">{event.description}</p>
-        <div className="flex min-h-11 items-center self-end text-small">
-          {featured && open && (
-            <a href={event.apply.href} target="_blank" rel="noopener noreferrer" className="btn btn-ink">
-              {event.apply.label}
-              <span className="sr-only"> {site.labels.newTab}</span>
-            </a>
-          )}
-          {featured && !open && <p className="font-medium text-ink">{event.closedNote}</p>}
-          {!past && !featured && event.href && (
-            <a href={event.href} target="_blank" rel="noopener noreferrer" className="link text-ink">
-              {event.linkLabel}
-              <span className="sr-only"> {site.labels.newTab}</span>
-            </a>
-          )}
-        </div>
+        <h3 className="m-0 min-h-[2lh] font-display text-[1.25rem] leading-tight tracking-[-0.02em] text-ink">{event.title}</h3>
+        <p className="m-0 min-h-[1lh] text-small leading-normal text-ink">{where || "\u00a0"}</p>
+        <p className="m-0 text-small leading-normal text-slate">{event.description}</p>
+        {showAction && (
+          <div className="text-small">
+            {featured && open && (
+              <a href={event.apply.href} target="_blank" rel="noopener noreferrer" className="btn btn-ink">
+                {event.apply.label}
+                <span className="sr-only"> {site.labels.newTab}</span>
+              </a>
+            )}
+            {featured && !open && <p className="m-0 font-medium text-ink">{event.closedNote}</p>}
+            {!featured && event.href && (
+              <a href={event.href} target="_blank" rel="noopener noreferrer" className="link text-ink">
+                {event.linkLabel}
+                <span className="sr-only"> {site.labels.newTab}</span>
+              </a>
+            )}
+          </div>
+        )}
       </div>
     </li>
   );
