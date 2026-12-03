@@ -484,4 +484,11 @@ export const pages = {
       { title: "Press", body: "Media and interview requests.", subject: "NGEN: press" },
     ],
   },
+
+  notFound: {
+    title: "Page not found",
+    body: "We couldn’t find that page. It may have moved, been renamed, or never existed.",
+    home: { label: "Back to home", href: "/" },
+    events: { label: "See events", href: "/events" },
+  },
 };
