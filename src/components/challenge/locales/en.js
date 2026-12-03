@@ -55,8 +55,8 @@ export const en = {
     facts: [
       { label: "Who", value: "Grades 9 to 12", detail: "About 14 to 18 years old." },
       { label: "When", value: "Jan to Jun 2027", detail: "Six months, one milestone a month." },
-      { label: "Time", value: "2+ hours a week", detail: "Missions between sessions, plus regular one-on-ones with a mentor. Fellows can always do more." },
-      { label: "Mentorship", value: "10 one-on-ones", detail: "30 minutes each with an Ivy League student mentor, spread across the program." },
+      { label: "Time", value: "2+ hours a week", detail: "Missions between sessions, plus group and one-on-one mentor sessions. Fellows can always do more." },
+      { label: "Mentorship", value: "Small group + one-on-ones", detail: "The same Ivy League student mentor for all six months, in a small group every two weeks, plus a monthly one-on-one." },
       { label: "Teams", value: "Optional", detail: "Fellows can work alone or in a team. Each has their own account and submits their own work." },
       { label: "To start", value: "No idea needed", detail: "No company or idea is needed." },
     ],
@@ -64,10 +64,10 @@ export const en = {
 
   gets: {
     title: "What Fellows get",
-    intro: "A clear plan, a real project, and a mentor for all six months.",
+    intro: "By June, Fellows have taken an idea from first conversations to a first version tested with real people, and presented it at a capstone.",
     items: [
-      { icon: "mentor", title: "A mentor for six months", body: "An Ivy League student, with 10 one-on-ones of 30 minutes each, spread across the program." },
-      { icon: "build", title: "A real company project", body: "An idea, a first product, and real customers. Fellows finish with work they can show a school." },
+      { icon: "mentor", title: "A mentor for six months", body: "The same Ivy League student mentor for all six months, in a small group every two weeks, plus a monthly one-on-one." },
+      { icon: "build", title: "A real venture", body: "A company, a nonprofit or a community project, from an idea to a first version people can try. Fellows finish with work they can show a school." },
       { icon: "workshop", title: "Live workshops", body: "Live online workshops with experts, plus office hours for questions." },
       { icon: "school", title: "Support for applications", body: "Fellows who finish receive a certificate and a letter of recommendation from NGEN. Teachers and parents can follow progress." },
     ],
@@ -86,7 +86,7 @@ export const en = {
       { when: "January", title: "Choose an idea", body: "Find a real problem and talk to people who have it." },
       { when: "February", title: "Build a product and a name", body: "A simple first version people can try, and a name for it." },
       { when: "March", title: "Tell people about it", body: "Pick one way to reach customers and read the results." },
-      { when: "April", title: "Make a first sale", body: "Ask someone to pay, and write down the numbers." },
+      { when: "April", title: "Win first users", body: "Get your first users or supporters, and write down the numbers." },
       { when: "May", title: "Review the numbers", body: "Look at what happened, and decide what to keep doing." },
       { when: "June", title: "Capstone presentation", body: "Fellows present what they built and learned to parents, mentors and the NGEN team on Zoom, and receive their certificates." },
     ],
@@ -96,7 +96,7 @@ export const en = {
   mentors: {
     title: "Mentors",
     intro:
-      "Each mentor is an Ivy League student. They meet each Fellow for 10 one-on-ones, 30 minutes each, spread across the program, and review the work before it is submitted.",
+      "Each mentor is an Ivy League student. Fellows work in a small group with the same mentor for all six months, meeting online every two weeks, and each Fellow also has a one-on-one with their mentor every month. Mentors review the work before it is submitted.",
     schools: ["Brown", "Columbia", "Cornell", "Dartmouth", "Harvard", "Penn", "Princeton", "Yale"],
     schoolsNote: "Where our mentors study. NGEN is an independent nonprofit and is not part of these universities.",
     points: [
@@ -221,9 +221,9 @@ export const en = {
     ],
     stepsTitle: "How to join",
     steps: [
-      { title: "Request a consultation", body: "Book a time with our team. It takes a minute." },
+      { title: "Book a consultation", body: "To apply, book a time with our team. It takes a minute." },
       { title: "Meet our team", body: "A private 20-minute Zoom call with our team, in English or Mandarin. We answer your questions and share fees and payment options." },
-      { title: "Confirm a place", body: "Once you confirm, your student is matched with a mentor, ready for January." },
+      { title: "Confirm a place", body: "After the call, we confirm your child’s place and match them with a mentor, ready for January." },
     ],
     cta: "Request a consultation",
   },
