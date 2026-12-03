@@ -545,6 +545,10 @@ h1,h2,h3,h4,p,li,span,summary,strong,figcaption{text-wrap:balance}
 .brand .by{display:block!important;font:300 11px/1 "Saira",sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--navy);padding:3px 0 3px 14px;border-left:1px solid var(--line-2);white-space:nowrap}
 .brand .by .amp{font-family:"Montserrat",sans-serif;font-weight:400}
 @media (max-width:1180px){.brand .by{display:none!important}}
+
+.giant-by{font:300 clamp(14px,1.9vw,28px)/1 "Saira",sans-serif!important;text-transform:uppercase;letter-spacing:.8em!important;padding-left:.42em;white-space:nowrap}
+.giant-by .amp{font-family:"Montserrat",sans-serif;font-weight:400}
+.intro.go .giant-by{letter-spacing:.42em!important}
 </style>
 </head>
 <body>
@@ -561,7 +565,7 @@ window.DASH90 = {
 </script>
 
 <div class="intro" id="intro" aria-hidden="true">
-  <div class="giant"><img src="/dash90/img/dash90-wordmark-white.svg" alt=""><div class="giant-by">by NGEN &amp; Expop</div></div>
+  <div class="giant"><img src="/dash90/img/dash90-wordmark-white.svg" alt=""><div class="giant-by">by NGEN <span class="amp">&amp;</span> Expop</div></div>
 </div>
 
 <div class="progress" id="progress" aria-hidden="true"></div>
