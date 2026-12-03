@@ -1,5 +1,5 @@
 import events from "@/data/events.json";
-import { conference, home } from "@/content/site";
+import { conference, home, site } from "@/content/site";
 
 /**
  * What the homepage and /events list.
@@ -38,7 +38,9 @@ function normalize(event) {
   delete rest.photo;
   delete rest.photoAlt;
   delete rest.photoPosition;
-  return { ...rest, ...extra, dateLabel, startsAt, endsAt };
+  const href = extra.href || event.href || (event.apply?.href ? null : site.links.luma);
+  const linkLabel = extra.linkLabel || (href ? "Luma" : null);
+  return { ...rest, ...extra, dateLabel, startsAt, endsAt, href, linkLabel };
 }
 
 export function listPublicEvents() {

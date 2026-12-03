@@ -47,17 +47,16 @@ export default function EventSchedule() {
 function EventCard({ event, now, featured = false, past = false }) {
   const open = featured && applicationsOpen(event, now);
   const state = past ? "past" : featured ? (open ? "apply" : "final") : "upcoming";
-  const where = [event.format, event.location].filter(Boolean).join(" · ");
+  const where = event.location;
 
   return (
     <li data-event-id={event.id} data-state={state} className="flex h-full flex-col overflow-hidden rounded-lg bg-paper ring-1 ring-ink/12">
       <div aria-hidden="true" className="h-[3px] bg-signal" />
       <div className="flex flex-1 flex-col gap-2 p-5 sm:p-6">
         <p className="text-[0.75rem] font-medium tracking-[0.14em] uppercase text-signal">{event.dateLabel || "\u00a0"}</p>
-        <h3 className="line-clamp-2 min-h-[2lh] font-display text-[1.25rem] leading-tight tracking-[-0.02em] text-ink">{event.title}</h3>
-        {event.partner && <p className="text-small text-ink">with {event.partner}</p>}
+        <h3 className="min-h-[2lh] font-display text-[1.25rem] leading-tight tracking-[-0.02em] text-ink">{event.title}</h3>
         <p className="min-h-[1.5em] text-small text-ink">{where || "\u00a0"}</p>
-        <p className="line-clamp-4 min-h-[4lh] text-small text-slate">{event.description || "\u00a0"}</p>
+        <p className="text-small text-slate">{event.description}</p>
         <div className="mt-auto flex min-h-11 items-center text-small">
           {featured && open && (
             <a href={event.apply.href} target="_blank" rel="noopener noreferrer" className="btn btn-ink">
