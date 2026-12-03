@@ -139,9 +139,6 @@ const nextConfig = {
       { source: "/dash90/v1/campus", destination: "/dash90/v1/campus/index.html" },
       { source: "/dash90/v2", destination: "/dash90/v2/index.html" },
       { source: "/dash90/v2/campus", destination: "/dash90/v2/campus/index.html" },
-      // Design previews (unlisted, noindex).
-      { source: "/dash90/preview-a", destination: "/dash90/preview-a/index.html" },
-      { source: "/dash90/preview-b", destination: "/dash90/preview-b/index.html" },
     ];
   },
 };
