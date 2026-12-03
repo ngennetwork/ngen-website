@@ -6,35 +6,18 @@ import { conference, home } from "@/content/site";
  *
  * Dated rows come from events.json. endsAt is when a row leaves Upcoming,
  * on the visitor's clock. Fields here are display-only: the conference
- * link, photo alts, and the one Luma event link.
+ * link and the one Luma event link. Cards do not take a photo.
  */
 
 const ENRICH = {
-  "honors-fund-150k-2026": {
-    photoAlt: "A speaker pointing at a slide while students watch at an NGEN pitch competition",
-  },
   "ivy-league-entrepreneurship-conference-2027": {
     dateLabel: conference.dateLabel,
     href: conference.url,
     linkLabel: home.calendar.card.cta,
     format: conference.format,
-    photoAlt: "Students and guests gathered in front of a Trailblazers Conference screen at an NGEN conference",
-  },
-  "founder-trek-nyc-2026": {
-    photoAlt: "People seated around a conference table during the NGEN NYC Founder Trek",
-  },
-  "spacetech-conference-2026": {
-    photoAlt: "An audience facing a stage at the NGEN Spacetech Conference",
   },
   "rtp-student-entrepreneurship-conference-2026": {
     linkLabel: "Luma",
-    photoAlt: "Students posing in front of an NGEN screen at the NGEN RTP Student Founder Conference",
-  },
-  "student-founder-summit-sf-2026": {
-    photoAlt: "Students gathered under a screen reading NGEN Student Founder Summit at the NGEN SF Student Founder Summit",
-  },
-  "founder-trek-laconia-2026": {
-    photoAlt: "Students listening to the team at Laconia Capital Group during the NGEN NYC Founder Trek",
   },
 };
 
@@ -51,8 +34,11 @@ function normalize(event) {
   const dateLabel = extra.dateLabel || event.date || null;
   const endsAt = extra.endsAt || event.endsAt || (dateLabel ? endOfEasternDay(dateLabel) : null);
   const startsAt = extra.startsAt || event.startsAt || endsAt;
-  const photo = Object.prototype.hasOwnProperty.call(extra, "photo") ? extra.photo : event.photo;
-  return { ...event, ...extra, dateLabel, startsAt, endsAt, photo: photo || null };
+  const rest = { ...event };
+  delete rest.photo;
+  delete rest.photoAlt;
+  delete rest.photoPosition;
+  return { ...rest, ...extra, dateLabel, startsAt, endsAt };
 }
 
 export function listPublicEvents() {

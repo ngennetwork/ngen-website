@@ -34,11 +34,7 @@ export async function PUT(request, { params }) {
     targetAudience: body.targetAudience || "",
     audience: Array.isArray(body.audience) && body.audience.length > 0 ? body.audience : ["investors"],
   };
-  if (body.photo) {
-    updated.photo = body.photo;
-  } else {
-    delete updated.photo;
-  }
+  delete updated.photo;
 
   events[index] = updated;
   await saveEvents(events);

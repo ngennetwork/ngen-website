@@ -18,7 +18,6 @@ const emptyForm = {
   description: "",
   targetAudience: "",
   audience: ["investors"],
-  photo: "",
 };
 
 /**
@@ -90,7 +89,6 @@ export default function AdminEventsPage() {
       description: event.description || "",
       targetAudience: event.targetAudience || "",
       audience: event.audience || ["investors"],
-      photo: event.photo || "",
     });
     setFormError("");
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -213,15 +211,6 @@ export default function AdminEventsPage() {
               required
               value={form.location}
               onChange={(e) => setForm((f) => ({ ...f, location: e.target.value }))}
-              className={`mt-1 ${field}`}
-            />
-          </label>
-          <label className={label}>
-            Photo path (optional)
-            <input
-              value={form.photo}
-              onChange={(e) => setForm((f) => ({ ...f, photo: e.target.value }))}
-              placeholder="/about/events/example.jpg"
               className={`mt-1 ${field}`}
             />
           </label>

@@ -23,8 +23,6 @@ import path from "path";
  *   targetAudience - (investors page only) a short phrase describing who
  *                    this event is for, e.g. "Seed-stage fintech investors" —
  *                    shown when an investor hovers/taps an event bubble.
- *   photo          - (optional) path under /public, shown as a small round
- *                    thumbnail on the investor-facing event bubble.
  *   startsAt, endsAt - (optional) ISO instants. The public events list uses
  *                    them to sort and to move an event into Recent after
  *                    endsAt, on the visitor's clock. Without them, `date`
