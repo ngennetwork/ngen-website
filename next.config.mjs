@@ -117,6 +117,13 @@ const nextConfig = {
         destination: "/global-fellowship#request",
         permanent: true,
       },
+      // Fees are shared on the consultation call, not on a public page.
+      // Query string (?lang=) is passed through.
+      {
+        source: "/global-fellowship/policies",
+        destination: "/global-fellowship",
+        permanent: true,
+      },
       // /startup-challenge itself is the flyer's QR landing page (same content,
       // counted on its own in analytics). It is a page, not a redirect.
       {
@@ -124,13 +131,26 @@ const nextConfig = {
         destination: "/capital-network/founders",
         permanent: false,
       },
+      // Dash90 lives at /dash90-incubator; keep the short links working.
+      { source: "/dash90", destination: "/dash90-incubator", permanent: false },
+      { source: "/dash90/campus", destination: "/dash90-incubator/campus", permanent: false },
+      // The old NGEN Incubator page moved to Dash90 Incubator.
+      { source: "/incubator", destination: "/dash90-incubator", permanent: true },
+      { source: "/incubator/:path*", destination: "/dash90-incubator", permanent: true },
+      { source: "/incubatorterms", destination: "/dash90-incubator/terms", permanent: true },
     ];
   },
-    // The NGEN Incubator page lives at public/incubator/index.html.
   async rewrites() {
     return [
-      { source: "/incubator", destination: "/incubator/index.html" },
-      { source: '/incubatorterms', destination: '/incubator/terms/index.html' },
+      { source: "/dash90-incubator", destination: "/dash90/index.html" },
+      // Unlisted campus version (noindex, not linked from the online page).
+      { source: "/dash90-incubator/campus", destination: "/dash90/campus/index.html" },
+      { source: "/dash90-incubator/terms", destination: "/dash90/terms/index.html" },
+      // Saved copy of the current Dash90 design (unlisted, noindex).
+      { source: "/dash90/v1", destination: "/dash90/v1/index.html" },
+      { source: "/dash90/v1/campus", destination: "/dash90/v1/campus/index.html" },
+      { source: "/dash90/v2", destination: "/dash90/v2/index.html" },
+      { source: "/dash90/v2/campus", destination: "/dash90/v2/campus/index.html" },
     ];
   },
 };

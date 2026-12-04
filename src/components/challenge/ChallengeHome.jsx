@@ -5,7 +5,6 @@ import Image from "next/image";
 import { speakers } from "@/data/speakers";
 import { universities } from "@/data/universities";
 import { site } from "@/content/site";
-import ApplyForm from "@/components/challenge/ApplyForm";
 import ChallengeShell, { useLocale } from "@/components/challenge/ChallengeShell";
 import Icon from "@/components/challenge/Icons";
 import Timeline from "@/components/challenge/Timeline";
@@ -29,8 +28,7 @@ export default function ChallengeHome({ initialLang }) {
 
 function Home() {
   const { copy, lang } = useLocale();
-  const { hero, glance, gets, months, mentors, team, capstone, gallery, join, ngen, apply } = copy;
-  const mailto = `mailto:${site.email}?subject=${encodeURIComponent(copy.emailSubject)}`;
+  const { hero, glance, gets, months, mentors, team, capstone, gallery, join, ngen } = copy;
   const mentorSchools = mentors.schools.map((name) => universities.find((u) => u.name === name)).filter(Boolean);
   const ivySchools = universities.filter((school) => school.ivy);
   const stats = [
@@ -97,7 +95,7 @@ function Home() {
                 {copy.admission}
               </p>
               <div className="flex flex-wrap items-center gap-x-7 gap-y-3">
-                <a id="hero-apply" href={copy.applyPath} className="btn btn-on-dark whitespace-normal text-center">
+                <a id="hero-apply" href={copy.consultAnchor} className="btn btn-on-dark whitespace-normal text-center">
                   {join.cta}
                 </a>
               </div>
@@ -105,7 +103,7 @@ function Home() {
           </div>
         </div>
       </header>
-      <MobileApplyBar href={copy.applyPath} label={join.cta} />
+      <MobileApplyBar href={copy.consultAnchor} label={join.cta} />
 
       <section aria-labelledby="schools-label" className="school-band border-y border-ink/10 bg-snow">
         <div className="wrap py-8 lg:py-10">
@@ -341,7 +339,7 @@ function Home() {
         </div>
       </section>
 
-      <section id="request" aria-labelledby="join-title" className="bg-snow">
+      <section aria-labelledby="join-title" className="bg-snow">
         <div className={SECTION}>
           <h2 id="steps-title" className="font-display text-h2">
             {join.stepsTitle}
@@ -357,7 +355,7 @@ function Home() {
               </li>
             ))}
           </ol>
-          <div className="mt-16 grid items-start gap-y-8 lg:grid-cols-12 lg:gap-x-8">
+          <div id="join" className="mt-16 grid scroll-mt-28 items-stretch gap-y-8 nav:scroll-mt-48 lg:grid-cols-12 lg:gap-x-8">
           <div className="flex flex-col gap-5 lg:col-span-5">
             <h2 id="join-title" className="font-display text-h2">
               {join.title}
@@ -373,27 +371,33 @@ function Home() {
             <p className="font-medium">
               {copy.admission}
             </p>
-            <p className="text-small text-slate">
-              {copy.feesNote}{" "}
-              <PageLink href="/global-fellowship/policies" className="link text-ink">
-                {copy.policiesLink}
-              </PageLink>
-            </p>
-            <p className="text-small text-slate">
-              {apply.emailInstead}{" "}
-              <a href={mailto} className="link text-ink">
-                {site.email}
+            <p className="text-small text-slate">{copy.feesNote}</p>
+          </div>
+          <div id="request" className="scroll-mt-28 nav:scroll-mt-48 lg:col-span-7">
+            <div id="request-form" className="flex h-full flex-col justify-center gap-5 rounded-xl bg-[#1c3a2a] p-6 text-[#fbfaf7] shadow-[0_24px_50px_-32px_rgb(21_24_21/0.45)] lg:p-8">
+              <h3 className="font-display text-h2 leading-tight">{copy.bookTitle}</h3>
+              <ul className="flex flex-col gap-2">
+                {copy.bookPoints.map((point) => (
+                  <li key={point} className="flex items-start gap-3 text-base leading-snug text-[#fbfaf7]/88">
+                    <span aria-hidden="true" className="mt-[0.55em] size-1.5 shrink-0 rounded-full bg-[#fbfaf7]" />
+                    {point}
+                  </li>
+                ))}
+              </ul>
+              <a href={copy.applyPath} target="_blank" rel="noopener noreferrer" className="btn w-full bg-[#fbfaf7] text-[#151815] hover:bg-white">
+                {join.cta}
+                <span className="sr-only"> {site.labels.newTab}</span>
               </a>
-            </p>
-          </div>
-          <div id="request-form" className="flex flex-col gap-5 lg:col-span-7">
-            <div className="flex flex-col gap-2">
-              <h3 className="font-display text-h3">{apply.formTitle}</h3>
-              <p className="text-base text-slate">{apply.formIntro}</p>
+              <p className="text-small leading-snug text-[#fbfaf7]/75">
+                {copy.consultFallback}{" "}
+                <a href={`mailto:${site.email}`} className="text-[#fbfaf7] underline decoration-[#fbfaf7]/40 underline-offset-2">
+                  {site.email}
+                </a>
+                {copy.consultFallbackAfter ? (lang === "en" ? " " : "") + copy.consultFallbackAfter : ""}
+              </p>
             </div>
-            <ApplyForm />
           </div>
-  </div>
+          </div>
         </div>
       </section>
 

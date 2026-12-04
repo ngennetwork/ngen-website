@@ -1,7 +1,7 @@
 /**
  * NGEN Global Fellowship: every word in one place.
  * Written for families. Applications are reviewed on a rolling basis,
- * with a final deadline of Friday, December 18, 2026.
+ * with a final deadline of Friday, December 18, 2026, at 11:59 PM Eastern Time (12:59 PM Saturday, December 19, Hong Kong time), which is also the last day to book a consultation.
  * Info-session dates live in src/components/challenge/sessions.js.
  */
 
@@ -13,11 +13,19 @@ export const en = {
   switcherLabel: "Language",
   name: "NGEN Global Fellowship",
   emailSubject: "NGEN Global Fellowship",
-  applyPath: "#request",
-  admission: "Applications are reviewed on a rolling basis. Final deadline: Friday, December 18, 2026.",
+  applyPath: "https://calendly.com/ngen-network/global-fellowship",
+  consultAnchor: "#join",
+  consultFallback: "Can't find a time that works, or missed the December 18 deadline? Email",
+  consultFallbackAfter: "and we'll see if we can still fit you in.",
+  bookTitle: "Book a private consultation",
+  bookPoints: [
+    "A 20-minute Zoom call.",
+    "English or Mandarin.",
+    "Fees and payment options are shared on the call.",
+  ],
+  admission: "Applications are reviewed on a rolling basis. Friday, December 18, 2026, at 11:59 PM Eastern Time (12:59 PM Saturday, December 19, Hong Kong time), is both the application deadline and the last day to book a consultation.",
   noIdea: "No company or idea is needed.",
   feesNote: "Program fees and payment options are shared during your private consultation.",
-  policiesLink: "Fees, refunds, and policies",
   schools: {
     label: "Founded and run by students and alumni of",
   },
@@ -213,7 +221,7 @@ export const en = {
     ],
     stepsTitle: "How to join",
     steps: [
-      { title: "Request a consultation", body: "Send the short form below. It takes a minute." },
+      { title: "Request a consultation", body: "Book a time with our team. It takes a minute." },
       { title: "Meet our team", body: "A private 20-minute Zoom call with our team, in English or Mandarin. We answer your questions and share fees and payment options." },
       { title: "Confirm a place", body: "Once you confirm, your student is matched with a mentor, ready for January." },
     ],
@@ -237,7 +245,6 @@ export const en = {
     cta: "Request a consultation",
     formTitle: "Request a consultation",
     formIntro: "A few details. We follow up from here.",
-    emailInstead: "If the form does not send, email",
     reassure: "We will reply within two business days to arrange a private consultation.",
     submit: "Send request",
     submitting: "Sending\u2026",
