@@ -14,7 +14,7 @@ export const conference = {
   name: "Ivy League Entrepreneurship Conference",
   // Noon keeps the date right in any time zone; the start time is TBD.
   startsAt: "2027-04-18T12:00:00-04:00",
-  dateLabel: "April 17, 2027",
+  dateLabel: "April 18, 2027",
   city: "New York City",
   format: "Invite-only",
   // The conference's fixed motto, verbatim.
@@ -87,7 +87,7 @@ export const site = {
     reach: { value: "20,000", label: "students reached across the network" },
     universities: { value: "15", label: "universities across the\u00a0network" },
     partners: { value: "$1M+", label: "deployed into student founders and startups through NGEN" },
-    events: { value: "20+", label: "conferences, treks and pitch competitions in three years" },
+    events: { value: "20+", label: "conferences, treks, and pitch competitions in three years" },
   },
 
   footer: {
@@ -128,7 +128,7 @@ export const home = {
 
   mission: {
     title: "The center of gravity for student\u00a0innovation.",
-    body: "NGEN builds the spaces where students meet in person, find co-founders and test ideas, long before they call themselves founders.",
+    body: "NGEN builds the spaces where students meet in person, find co-founders, and test ideas, long before they call themselves founders.",
     line: "Our mission: connecting the next generation of founders across the Ivy League.",
     cta: { label: "Our story", href: "/about" },
   },
@@ -185,7 +185,7 @@ export const home = {
       },
       {
         label: "Three years",
-        title: `${site.figures.events.value} conferences, treks and pitch\u00a0competitions`,
+        title: `${site.figures.events.value} conferences, treks, and pitch\u00a0competitions`,
         body: "The network grew event by event, from Lab-2-Startup to Founder\u00a0Treks.",
         // TODO(photo): stand-in (also the Programs header); replace with a recent event photo.
         photo: { src: "/about/events/Copy of DSC06558.jpg", alt: "A founder and investor panel on stage at an NGEN event", position: "50% 45%" },
@@ -193,7 +193,7 @@ export const home = {
       {
         label: "April 2027",
         title: "The Ivy League Entrepreneurship\u00a0Conference",
-        body: "NGEN’s flagship, invite-only, in New\u00a0York\u00a0City on April\u00a017,\u00a02027.",
+        body: "NGEN’s flagship, invite-only, in New\u00a0York\u00a0City on April\u00a018,\u00a02027.",
         // No photo of it exists yet, so it shows the conference's own wordmark.
         // TODO(photo): swap for a photo once the conference has one.
         mark: conference.wordmark,
@@ -238,7 +238,7 @@ export const home = {
     body: "NGEN programs are for student founders and builders at partner universities. The next one is on the calendar.",
     primary: { label: "Upcoming events", href: "/events" },
     secondary: { label: "Partner with us", href: "/partner" },
-    backers: "Partners, investors and donors make NGEN’s programs possible. Write\u00a0to",
+    backers: "Partners, investors, and donors make NGEN’s programs possible. Write\u00a0to",
     caption: "Student founders at an NGEN event in New\u00a0York.",
   },
 };
@@ -249,7 +249,7 @@ export const home = {
 
 export const pages = {
   programs: {
-    title: "Conferences, treks and pitch competitions.",
+    title: "Conferences, treks, and pitch competitions.",
     intro:
       "NGEN’s programs connect student founders with each other and with the operators and investors who back them, from a first idea to a funded startup.",
     action: { label: "Upcoming events", href: "/events" },
@@ -299,7 +299,7 @@ export const pages = {
   capitalFounders: {
     title: "Capital and connections for student\u00a0founders.",
     intro:
-      "Get hand-curated warm intros to angels, operators and early capital, from $5K micro-checks and grants to $500K+ rounds. Every submission stays confidential.",
+      "Get hand-curated warm intros to angels, operators, and early capital, from $5K micro-checks and grants to $500K+ rounds. Every submission stays confidential.",
     switchLabel: "For investors",
     switchHref: "/capital-network/investors",
     tiersTitle: "What we match",
@@ -307,7 +307,7 @@ export const pages = {
       {
         name: "Micro-grants and prototype",
         range: "Under $10K",
-        body: "Grants, hackathons, first prototype capital and campus grant matching. Mostly non-dilutive.",
+        body: "Grants, hackathons, first prototype capital, and campus grant matching. Mostly non-dilutive.",
       },
       {
         name: "Early pre-seed",
@@ -338,7 +338,7 @@ export const pages = {
       { title: "Double opt-in intro", body: "A warm email intro, only when both sides confirm interest." },
     ],
     formTitle: "Request deal flow access",
-    formIntro: "Join the angels, VC partners and alumni operators supporting student founders.",
+    formIntro: "Join the angels, VC partners, and alumni operators supporting student founders.",
     giveTitle: "Support the network\u00a0itself",
     giveBody:
       "NGEN is a 501(c)(3). A tax-deductible gift funds the programs these founders come through.",
@@ -386,7 +386,7 @@ export const pages = {
 
   team: {
     title: "The people behind\u00a0NGEN.",
-    intro: "Students and alumni across campuses who run NGEN’s conferences, Founder Treks and pitch\u00a0competitions.",
+    intro: "Students and alumni across campuses who run NGEN’s conferences, Founder Treks, and pitch\u00a0competitions.",
     caption: "On stage at NGEN’s first conference.",
     leadershipTitle: "Leadership",
   },
@@ -394,7 +394,7 @@ export const pages = {
   partner: {
     title: "Put your organization in\u00a0front of the next generation of\u00a0founders.",
     intro:
-      "NGEN works with corporations, foundations, family offices and tech platforms to power student founders across top university ecosystems.",
+      "NGEN works with corporations, foundations, family offices, and tech platforms to power student founders across top university ecosystems.",
     caption: "A fireside chat at an NGEN event.",
     // The conference site's diagram and its three groups, in Juan's words.
     roomTitle: "Talk to the next great founder before they’re too big to\u00a0reach.",
@@ -404,11 +404,11 @@ export const pages = {
       {
         name: "Student founders",
         body: "World-class student entrepreneurs from across the Ivy League, by invitation only.",
-        points: ["Face time with the investors and operators they want to learn from", "Join alumni backed by Y\u00a0Combinator, a16z and Techstars"],
+        points: ["Face time with the investors and operators they want to learn from", "Join alumni backed by Y\u00a0Combinator, a16z, and Techstars"],
       },
       {
         name: "Influential leaders",
-        body: "Investors, founders and operators, from the President Emeritus of Y\u00a0Combinator down.",
+        body: "Investors, founders, and operators, from the President Emeritus of Y\u00a0Combinator down.",
         points: ["Meet the next generation of founders before they’re too big to reach", "A small, curated room instead of a crowded expo"],
       },
       {
@@ -430,15 +430,15 @@ export const pages = {
       },
       {
         title: "Foundations and family offices",
-        body: "Grant funding for intercollegiate conferences, pitch prize pools and diversity initiatives.",
+        body: "Grant funding for intercollegiate conferences, pitch prize pools, and diversity initiatives.",
       },
       {
         title: "Corporations and tech\u00a0platforms",
-        body: "API credits, cloud infrastructure, masterclasses and campus recruiting access.",
+        body: "API credits, cloud infrastructure, masterclasses, and campus recruiting access.",
       },
       {
         title: "Venues and hospitality",
-        body: "Hosting founder treks, regional summits and investor dinners.",
+        body: "Hosting founder treks, regional summits, and investor dinners.",
       },
     ],
     supportersTitle: "Past supporters",
@@ -451,7 +451,7 @@ export const pages = {
   donate: {
     title: "Give students what they need to build.",
     intro:
-      "NGEN is a 501(c)(3) nonprofit. Every gift goes directly toward the resources, mentorship and community student founders need.",
+      "NGEN is a 501(c)(3) nonprofit. Every gift goes directly toward the resources, mentorship, and community student founders need.",
     whereTitle: "Where your gift goes",
     where: [
       {
@@ -464,7 +464,7 @@ export const pages = {
       },
       {
         title: "The network itself",
-        body: "The day-to-day work that keeps conferences, treks and pitch competitions running.",
+        body: "The day-to-day work that keeps conferences, treks, and pitch competitions running.",
       },
     ],
     formTitle: "Make a gift",
@@ -473,14 +473,14 @@ export const pages = {
 
   contact: {
     title: "Write to the team.",
-    intro: "Questions about a program, a partnership, the Capital Network or press all reach the NGEN team.",
+    intro: "Questions about a program, a partnership, the Capital Network, or press all reach the NGEN team.",
     emailCta: "Write an email",
     draft: { label: "New message", to: "To", subject: "Subject", body: "Hello, I’m writing about" },
     topicsTitle: "Or pick a topic, and it reaches the right person",
     topics: [
-      { title: "Programs and events", body: "Applying, attending and the calendar.", subject: "NGEN: programs and events" },
+      { title: "Programs and events", body: "Applying, attending, and the calendar.", subject: "NGEN: programs and events" },
       { title: "Capital Network", body: "Founders raising, and investors.", subject: "NGEN: Capital Network" },
-      { title: "Partnerships", body: "Sponsoring, hosting and supporting.", subject: "NGEN: partnership" },
+      { title: "Partnerships", body: "Sponsoring, hosting, and supporting.", subject: "NGEN: partnership" },
       { title: "Press", body: "Media and interview requests.", subject: "NGEN: press" },
     ],
   },

@@ -17,6 +17,8 @@ const GROUND = {
   fog: "bg-fog",
   // NGEN's deepest navy, for the one band that should read as night (the timeline)
   deep: "grain bg-ink-deep text-on-dark",
+  // Off-white, so one section can break a run of navy. See .events-day.
+  day: "events-day",
 };
 
 export default function Section({

@@ -43,7 +43,7 @@ export const programs = [
     featured: conference.name,
     summary: conference.motto,
     description:
-      "The Ivy League Entrepreneurship Conference is NGEN’s conference: invite-only, where world-class student entrepreneurs meet today’s most influential leaders face to face. What began as an intimate New York gathering returns on a larger stage in New\u00a0York\u00a0City on April\u00a017,\u00a02027.",
+      "The Ivy League Entrepreneurship Conference is NGEN’s conference: invite-only, where world-class student entrepreneurs meet today’s most influential leaders face to face. What began as an intimate New York gathering returns on a larger stage in New\u00a0York\u00a0City on April\u00a018,\u00a02027.",
     audience: "Student entrepreneurs, by invitation",
     apply: { label: "Request an invite", href: `${conference.url}/invite` },
     // TODO(photo): keep until a photo from the 2027 conference exists.
@@ -60,8 +60,8 @@ export const programs = [
     summary:
       "Explore how to commercialize research, including IP and tech transfer, across a new field each time.",
     description:
-      "Lab-2-Startup brings together student founders working on deep tech, biotech and other research-heavy ventures: the ideas that take longer to build but change more when they land. Sessions pair scientific rigor with startup speed, with translational-research panels and direct access to investors who fund science-first\u00a0companies.",
-    audience: "Student founders in deep tech, biotech or applied research",
+      "Lab-2-Startup brings together student founders working on deep tech, biotech, and other research-heavy ventures: the ideas that take longer to build but change more when they land. Sessions pair scientific rigor with startup speed, with translational-research panels and direct access to investors who fund science-first\u00a0companies.",
+    audience: "Student founders in deep tech, biotech, or applied research",
     apply: { label: "Apply to attend", href: "https://space.ngennetwork.org" },
     // TODO(photo): replace. This is the pitch competitions photo; use one
     // from a Lab-2-Startup event.
@@ -114,7 +114,7 @@ export const programs = [
 export const capitalNetwork = {
   name: "Capital Network",
   summary:
-    "Warm introductions to angels, operators and early capital, from micro-grants to $500K+ rounds.",
+    "Warm introductions to angels, operators, and early capital, from micro-grants to $500K+ rounds.",
   href: "/capital-network/founders",
 };
 

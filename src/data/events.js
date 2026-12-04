@@ -15,7 +15,8 @@ import path from "path";
  * Fields:
  *   id             - a short unique lowercase-with-dashes id, e.g. "trek-fall-2026"
  *   title          - event name, shown as the card headline
- *   date           - human-readable date string, e.g. "October 4, 2026"
+ *   date           - human-readable date, e.g. "October 4, 2026",
+ *                    or a same-month range, e.g. "August 4–6, 2026"
  *   location       - city/venue string
  *   description    - one sentence, shown under the title
  *   audience       - array containing "founders", "investors", or both.
@@ -23,8 +24,13 @@ import path from "path";
  *   targetAudience - (investors page only) a short phrase describing who
  *                    this event is for, e.g. "Seed-stage fintech investors" —
  *                    shown when an investor hovers/taps an event bubble.
- *   photo          - (optional) path under /public, shown as a small round
- *                    thumbnail on the investor-facing event bubble.
+ *   startsAt, endsAt - (optional) ISO instants. The public events list uses
+ *                    them to sort and to move an event into 2026 in review after
+ *                    endsAt, on the visitor's clock. Without them, `date`
+ *                    is read as a calendar day in Eastern Time.
+ *   applicationsCloseAt, closedNote, apply, partner
+ *                  - (optional) used by the public list. `apply` is shown
+ *                    only while now is before applicationsCloseAt.
  *   isPlaceholder  - set to true for entries that are not real events yet
  *                    (this renders a visible "TODO" label on the card so
  *                    nobody mistakes a placeholder for a real event).

@@ -44,7 +44,6 @@ export async function POST(request) {
     description: body.description || "",
     targetAudience: body.targetAudience || "",
     audience: Array.isArray(body.audience) && body.audience.length > 0 ? body.audience : ["investors"],
-    ...(body.photo ? { photo: body.photo } : {}),
   };
 
   events.push(newEvent);

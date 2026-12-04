@@ -88,7 +88,7 @@ export const en = {
       { when: "March", title: "Tell people about it", body: "Pick one way to reach customers and read the results." },
       { when: "April", title: "Make a first sale", body: "Ask someone to pay, and write down the numbers." },
       { when: "May", title: "Review the numbers", body: "Look at what happened, and decide what to keep doing." },
-      { when: "June", title: "Capstone presentation", body: "Fellows present what they built and learned to parents, mentors and the NGEN team on Zoom, and receive their certificates." },
+      { when: "June", title: "Capstone presentation", body: "Fellows present what they built and learned to parents, mentors, and the NGEN team on Zoom, and receive their certificates." },
     ],
     note: "Afterward, Fellows can join an optional online summer internship, working directly alongside the NGEN team on community building and NGEN’s expansion. Details are shared during your consultation.",
   },
@@ -230,11 +230,11 @@ export const en = {
 
   ngen: {
     title: "About NGEN",
-    body: "NGEN is the Ivy League entrepreneurship network, founded by students at Princeton, Penn and Brown. Ivy League students and alumni run its conferences, treks and company visits. NGEN is a 501(c)(3) nonprofit, independent of the universities.",
+    body: "NGEN is the Ivy League entrepreneurship network, founded by students at Princeton, Penn, and Brown. Ivy League students and alumni run its conferences, treks, and company visits. NGEN is a 501(c)(3) nonprofit, independent of the universities.",
     raised: "raised by NGEN startups",
     reach: "students reached across the network",
     partners: "deployed into student founders and startups through NGEN",
-    events: "conferences, treks and company visits in three years",
+    events: "conferences, treks, and company visits in three years",
     more: { label: "About NGEN", href: "/" },
   },
 

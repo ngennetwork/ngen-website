@@ -86,9 +86,10 @@ const nextConfig = {
         permanent: true,
       },
       // The evergreen program pages moved from /events/[slug] to
-      // /programs/[slug]; /events is the calendar.
+      // /programs/[slug]; /events is the calendar. A dot in the slug is a
+      // file under public/events, not a program page.
       {
-        source: "/events/:slug",
+        source: "/events/:slug([^.]*)",
         destination: "/programs/:slug",
         permanent: true,
       },
