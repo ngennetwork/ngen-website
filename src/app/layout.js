@@ -48,6 +48,9 @@ export const metadata = {
     ],
     apple: "/icon-apple.png",
   },
+  verification: {
+    google: "FAeR9-qpT0M2R4N1cT9ZHRdVR-BbkiljmEwICQWZNn4",
+  },
 };
 
 // One version: NGEN at night (deep navy, solid orange).
