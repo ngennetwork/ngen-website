@@ -12,6 +12,7 @@ export default function StructuredData() {
       name: SITE_NAME,
       alternateName: site.fullName,
       url: SITE_URL,
+      logo: `${SITE_URL}/logos/brand/ngen-logo-full-onnavy-v3.png`,
       email: site.email,
       address: {
         "@type": "PostalAddress",
@@ -21,7 +22,7 @@ export default function StructuredData() {
         postalCode: site.address.postalCode,
         addressCountry: site.address.country,
       },
-      sameAs: [site.links.linkedin, site.links.instagram],
+      sameAs: site.footer.follow.map((link) => link.href),
     },
     {
       "@type": "WebSite",
