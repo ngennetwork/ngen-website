@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { conference, home, site } from "@/content/site";
+import { formatEventDate } from "@/lib/calendarDate";
 import { useDaysUntil } from "@/lib/use-now";
 import { ExternalArrow } from "@/components/ui/ExternalLink";
 
@@ -17,6 +18,7 @@ const { card } = home.calendar;
  * notches in the perforation read as cut out of the ticket.
  */
 export default function ConferenceCard({ className = "", ground = "bg-fog" }) {
+  const dateLabel = formatEventDate(conference.startsAt);
   const days = useDaysUntil(conference.startsAt);
 
   return (
@@ -24,7 +26,7 @@ export default function ConferenceCard({ className = "", ground = "bg-fog" }) {
       href={conference.url}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={`${conference.name}, ${conference.dateLabel}, ${conference.city}. ${card.cta} ${site.labels.newTab}`}
+      aria-label={`${conference.name}, ${dateLabel}, ${conference.city}. ${card.cta} ${site.labels.newTab}`}
       className={`group flex flex-col rounded-lg bg-paper text-ink ring-1 ring-ink/12 ${className}`}
     >
       <div className="flex flex-col gap-3.5 px-7 pt-6 pb-5">
@@ -44,7 +46,7 @@ export default function ConferenceCard({ className = "", ground = "bg-fog" }) {
         <div>
           <dt className="text-small text-slate">{card.dateLabel}</dt>
           <dd className="mt-1 font-medium">
-            {conference.dateLabel}
+            {dateLabel}
             <span className="block min-h-[1.5em] font-normal text-slate">{days !== null && site.labels.daysAway(days)}</span>
           </dd>
         </div>
