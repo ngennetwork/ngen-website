@@ -148,6 +148,11 @@ export const zhHant = {
         alt: "一名學生創業者在 NGEN Trailblazers 會議上拿著麥克風路演，身後螢幕顯示簡報",
         caption: "學生創業者在 NGEN Trailblazers 會議上路演",
       },
+      {
+        src: "/about/events/pitch-competitions.jpg",
+        alt: "講者在 NGEN 活動上拿著麥克風，指著螢幕上的簡報，學生們在台下聆聽",
+        caption: "講者在 NGEN 活動上向學生演講",
+      },
     ],
   },
 

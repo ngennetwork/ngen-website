@@ -148,6 +148,11 @@ export const zhHans = {
         alt: "一名学生创业者在 NGEN Trailblazers 会议上拿着麦克风路演，身后屏幕显示简报",
         caption: "学生创业者在 NGEN Trailblazers 会议上路演",
       },
+      {
+        src: "/about/events/pitch-competitions.jpg",
+        alt: "讲者在 NGEN 活动上拿着麦克风，指着屏幕上的简报，学生们在台下聆听",
+        caption: "讲者在 NGEN 活动上向学生演讲",
+      },
     ],
   },
 

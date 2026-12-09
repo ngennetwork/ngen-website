@@ -155,6 +155,11 @@ export const en = {
         alt: "A student founder pitching at the NGEN Trailblazers Conference, with his slides on the screen behind him",
         caption: "A student founder pitches at the NGEN Trailblazers Conference",
       },
+      {
+        src: "/about/events/pitch-competitions.jpg",
+        alt: "A speaker presenting to students at an NGEN event, with slides on the screen",
+        caption: "A speaker presents to students at an NGEN event",
+      },
     ],
   },
 
