@@ -27,7 +27,7 @@ export const zhHant = {
   hero: {
     title: "NGEN 創業實戰營",
     eyebrow: "2027年1月至6月",
-    tagline: "六個月，從 0 到 1 · 走進紐約創業圈",
+    tagline: "六個月，從 0 到 1",
     intro: "2027年1月至6月，學員在常春藤盟校學生導師指導下，了解一家公司如何運作，並親手建立自己的項目。",
     photo: {
       src: "/home/hero-ngen-new-group.jpg",
@@ -98,7 +98,7 @@ export const zhHant = {
       { name: "來自我們的網絡", body: "導師來自 NGEN 自己的常春藤盟校網絡。配對前我們會先與每位導師見面，六個月裡我們的團隊也會全程參與。" },
       { name: "給家長的按時更新（每月一次）", body: "我們的團隊每月會給家長一封英語進度更新電郵。課程以英語進行，我們的團隊可用英語或普通話與家長溝通。" },
     ],
-    speakersTitle: "曾在 NGEN 紐約活動演講的嘉賓",
+    speakersTitle: "曾在 NGEN 活動演講的嘉賓",
     speakersNote: "曾在 NGEN 活動演講的創辦人和投資人。",
   },
 
@@ -124,56 +124,9 @@ export const zhHant = {
     ],
   },
 
-  capstone: {
-    title: "紐約四天 · 常春藤盟校創業會議",
-    introBefore: "學員可以參加為期四天的紐約行程，配合 NGEN 的",
-    conferenceLabel: "常春藤盟校創業會議（Ivy League Entrepreneurship Conference）",
-    introAfter: "，於2027年4月18日（星期日）舉行。這是僅限受邀者參加的聚會，匯聚常春藤盟校的頂尖學生創業者。參加行程的學員以 NGEN 嘉賓身份出席。學員還會在4月16日（星期五）參加 NGEN 的 Founder Trek。",
-    conferenceHref: "https://ivyleagueconference.org/",
-    logisticsTitle: "交通與陪同",
-    logistics: [
-      "這是另行收費的可選行程，由 NGEN 統籌安排，讓學員親身認識常春藤盟校。所有學員均可參加，無需選拔。",
-      "未滿18歲的學員須由家長陪同，或由家長書面指定的成年監護人陪同。",
-      "收費不包括機票/交通和酒店住宿飲食，所有其它離港參加費用由家長自行安排。",
-      "NGEN 負責制定行程，並在參訪和會議期間與學員同行。",
-      "家長或監護人會以電郵得知每天的安排，以及如何保持聯繫。",
-    ],
-    photo: {
-      src: "/startup-challenge/founder-trek-insight-partners-close.jpg",
-      alt: "學生圍坐在紐約 Insight Partners 的會議桌旁，窗外是城市天際線，投影片寫著 Invest in the Future of Technology with Insight Partners",
-      caption: "NGEN 創業者參訪團拜訪紐約 Insight Partners",
-      position: "center",
-    },
-    itinerary: {
-      label: "每天安排",
-      place: "2027年4月15日至18日，紐約",
-      days: [
-        { when: "4月15日", title: "哥倫比亞大學", body: "第1天。家庭需於前一天（4月14日）抵達紐約。簡短歡迎後，參觀哥倫比亞大學。" },
-        { when: "4月16日", title: "Founder Trek", body: "第2天。一整天參訪紐約的初創公司和投資機構。" },
-        { when: "4月17日", title: "普林斯頓與賓夕法尼亞大學", body: "第3天。從紐約乘火車，參觀普林斯頓大學和賓夕法尼亞大學。" },
-        {
-          when: "4月18日",
-          title: "常春藤盟校創業會議",
-          body: "第4天。學員參加會議，之後一起為這次行程做總結。",
-          href: "https://ivyleagueconference.org/",
-        },
-      ],
-      note: "行程可能會有調整，如有需要，活動或會改為網上進行。交通和住宿另計。",
-    },
-    ticket: {
-      kicker: "入場券",
-      title: "常春藤盟校創業會議",
-      dateLabel: "日期",
-      date: "2027年4月18日",
-      trekLabel: "Founder Trek",
-      trek: "2027年4月16日",
-      by: "由 NGEN 主辦",
-    },
-  },
-
   gallery: {
     title: "NGEN 過往活動",
-    intro: "會議、工作坊和參訪。",
+    intro: "會議和工作坊。",
     lead: {
       src: "/about/events/conferences.jpg",
       alt: "三人在 NGEN 會議上對談",
@@ -187,18 +140,13 @@ export const zhHant = {
       },
       {
         src: "/startup-challenge/spacetech-workshop.jpg",
-        alt: "三名佩戴 NGEN 名牌的學生在紐約 NGEN 太空科技會議工作坊中一起看手提電腦",
-        caption: "NGEN 太空科技會議工作坊，紐約",
+        alt: "三名佩戴 NGEN 名牌的學生在 NGEN 太空科技會議工作坊中一起看手提電腦",
+        caption: "NGEN 太空科技會議工作坊",
       },
       {
-        src: "/startup-challenge/student-pitch-nyc.jpg",
-        alt: "一名學生創業者在紐約 NGEN Trailblazers 會議上拿著麥克風路演，身後螢幕顯示簡報",
-        caption: "學生創業者在紐約 NGEN Trailblazers 會議上路演",
-      },
-      {
-        src: "/startup-challenge/founder-trek-laconia-close.jpg",
-        alt: "NGEN Founder Trek 參訪 Laconia Capital Group 時，學生聆聽團隊分享",
-        caption: "NGEN Founder Trek 參訪 Laconia Capital Group",
+        src: "/startup-challenge/student-pitch.jpg",
+        alt: "一名學生創業者在 NGEN Trailblazers 會議上拿著麥克風路演，身後螢幕顯示簡報",
+        caption: "學生創業者在 NGEN Trailblazers 會議上路演",
       },
     ],
   },
@@ -209,7 +157,7 @@ export const zhHant = {
       "9至12年級。",
       "無需已有公司或構思。",
       "由家長或監護人提出。",
-      "2027年1月至6月網上進行，另設4月15日至18日可選的紐約實體行程（另行收費）。",
+      "2027年1月至6月網上進行。",
       "首屆收生名額有限。",
     ],
     stepsTitle: "如何參加",
@@ -223,11 +171,11 @@ export const zhHant = {
 
   ngen: {
     title: "關於 NGEN",
-    body: "NGEN 是常春藤盟校的創業網絡，由普林斯頓、賓夕法尼亞大學和布朗的學生創立。會議、參訪團和公司參訪都由常春藤盟校的學生和校友主持。NGEN 是 501(c)(3) 非牟利組織，獨立於這些大學。",
+    body: "NGEN 是常春藤盟校的創業網絡，由普林斯頓、賓夕法尼亞大學和布朗的學生創立。會議由常春藤盟校的學生和校友主持。NGEN 是 501(c)(3) 非牟利組織，獨立於這些大學。",
     raised: "由 NGEN 初創公司籌得",
     reach: "網絡中接觸的學生",
     partners: "透過 NGEN 投入學生創辦人和初創公司",
-    events: "三年內的會議、參訪團和公司參訪",
+    events: "三年內的會議",
     more: { label: "關於 NGEN", href: "/" },
   },
 

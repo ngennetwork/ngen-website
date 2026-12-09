@@ -105,7 +105,7 @@ export const en = {
       { name: "Chosen from our network", body: "Mentors come from NGEN’s own Ivy League network. We meet each one before they are matched, and our team stays involved through all six months." },
       { name: "Updates for parents", body: "Parents receive a monthly update letter from our team. Sessions are in English, and our team speaks with parents in English or Mandarin." },
     ],
-    speakersTitle: "Speakers at NGEN events in New\u00a0York",
+    speakersTitle: "Speakers at NGEN events",
     speakersNote: "Founders and investors who have spoken at NGEN events.",
   },
 
@@ -131,56 +131,9 @@ export const en = {
     ],
   },
 
-  capstone: {
-    title: "Four days in New\u00a0York · the Ivy League Entrepreneurship Conference",
-    introBefore: "Fellows can join four days in New\u00a0York, tied to NGEN’s",
-    conferenceLabel: "Ivy League Entrepreneurship Conference",
-    introAfter: "on Sunday, April 18, 2027, an invitation-only gathering of top student founders from across the Ivy League. Fellows on the trip attend as NGEN’s guests. They also join NGEN’s Founder Trek on Friday, April 16.",
-    conferenceHref: "https://ivyleagueconference.org/",
-    logisticsTitle: "Travel and supervision",
-    logistics: [
-      "An optional add-on with its own fee, organized and run by NGEN, to meet the Ivy League in person. Open to every Fellow, with no selection.",
-      "Fellows under 18 travel with a parent, or with an adult guardian the parent names in writing.",
-      "Travel and hotels are separate. Families budget them on their own.",
-      "NGEN sets the schedule and stays with the group for the visits and the conference.",
-      "We tell families who is travelling, the daily plan, and how we stay in touch.",
-    ],
-    photo: {
-      src: "/startup-challenge/founder-trek-insight-partners-close.jpg",
-      alt: "Students around a boardroom table at Insight Partners in New York, with the skyline in the windows and a slide reading Invest in the Future of Technology with Insight Partners",
-      caption: "NGEN Founder Trek at Insight Partners, New York",
-      position: "center",
-    },
-    itinerary: {
-      label: "Day by day",
-      place: "April 15–18, 2027, New\u00a0York City",
-      days: [
-        { when: "Apr 15", title: "Columbia", body: "Day 1. Families arrive the day before. A short welcome, then a visit to Columbia University." },
-        { when: "Apr 16", title: "Founder Trek", body: "Day 2. A full day of visits to startups and investors in New\u00a0York." },
-        { when: "Apr 17", title: "Princeton and Penn", body: "Day 3. Campus visits at Princeton University and the University of Pennsylvania, by train from New\u00a0York." },
-        {
-          when: "Apr 18",
-          title: "Ivy League Entrepreneurship Conference",
-          body: "Day 4. Fellows attend the conference, then close the trip together.",
-          href: "https://ivyleagueconference.org/",
-        },
-      ],
-      note: "The schedule may change, and events may move online if needed. Travel and accommodation are separate.",
-    },
-    ticket: {
-      kicker: "Admit one",
-      title: "Ivy League Entrepreneurship Conference",
-      dateLabel: "Date",
-      date: "April 18, 2027",
-      trekLabel: "Founder Trek",
-      trek: "April 16, 2027",
-      by: "Presented by NGEN",
-    },
-  },
-
   gallery: {
     title: "Past NGEN events",
-    intro: "Conferences, workshops, and visits.",
+    intro: "Conferences and workshops.",
     lead: {
       src: "/about/events/conferences.jpg",
       alt: "Three people on a panel at an NGEN conference",
@@ -194,18 +147,13 @@ export const en = {
       },
       {
         src: "/startup-challenge/spacetech-workshop.jpg",
-        alt: "Three students with NGEN badges looking at a laptop during a workshop at the NGEN Spacetech Conference in New York",
-        caption: "Workshop at the NGEN Spacetech Conference, New York",
+        alt: "Three students with NGEN badges looking at a laptop during a workshop at the NGEN Spacetech Conference",
+        caption: "Workshop at the NGEN Spacetech Conference",
       },
       {
-        src: "/startup-challenge/student-pitch-nyc.jpg",
-        alt: "A student founder pitching at the NGEN Trailblazers Conference in New York, with his slides on the screen behind him",
-        caption: "A student founder pitches at the NGEN Trailblazers Conference, New York",
-      },
-      {
-        src: "/startup-challenge/founder-trek-laconia-close.jpg",
-        alt: "Students listening to the team at Laconia Capital Group during an NGEN Founder Trek visit",
-        caption: "NGEN Founder Trek visit to Laconia Capital Group",
+        src: "/startup-challenge/student-pitch.jpg",
+        alt: "A student founder pitching at the NGEN Trailblazers Conference, with his slides on the screen behind him",
+        caption: "A student founder pitches at the NGEN Trailblazers Conference",
       },
     ],
   },
@@ -216,7 +164,7 @@ export const en = {
       "Grades 9 to 12.",
       "No company or idea is needed.",
       "A parent or guardian makes the request.",
-      "Online from January to June 2027, with an optional in-person trip to New\u00a0York, April 15 to 18, at a separate fee.",
+      "Online from January to June 2027.",
       "The first cohort has limited places.",
     ],
     stepsTitle: "How to join",
@@ -230,11 +178,11 @@ export const en = {
 
   ngen: {
     title: "About NGEN",
-    body: "NGEN is the Ivy League entrepreneurship network, founded by students at Princeton, Penn, and Brown. Ivy League students and alumni run its conferences, treks, and company visits. NGEN is a 501(c)(3) nonprofit, independent of the universities.",
+    body: "NGEN is the Ivy League entrepreneurship network, founded by students at Princeton, Penn, and Brown. Ivy League students and alumni run its conferences. NGEN is a 501(c)(3) nonprofit, independent of the universities.",
     raised: "raised by NGEN startups",
     reach: "students reached across the network",
     partners: "deployed into student founders and startups through NGEN",
-    events: "conferences, treks, and company visits in three years",
+    events: "conferences in three years",
     more: { label: "About NGEN", href: "/" },
   },
 
