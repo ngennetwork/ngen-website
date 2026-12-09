@@ -149,9 +149,9 @@ export const zhHant = {
         caption: "學生創業者在 NGEN Trailblazers 會議上路演",
       },
       {
-        src: "/about/events/pitch-competitions.jpg",
-        alt: "講者在 NGEN 活動上拿著麥克風，指著螢幕上的簡報，學生們在台下聆聽",
-        caption: "講者在 NGEN 活動上向學生演講",
+        src: "/startup-challenge/hero-group.jpg",
+        alt: "學生們站在一起，身後螢幕上顯示 NGEN",
+        caption: "學生在 NGEN 活動上合影",
       },
     ],
   },
