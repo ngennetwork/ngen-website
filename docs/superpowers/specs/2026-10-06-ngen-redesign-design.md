@@ -64,7 +64,7 @@ These routes now redirect to `/about`: `/about/mission-story` and `/about/team`.
 
 1. **Hero.** A split screen that fits one viewport.
    - Left, on stone: a kicker with an orange node ("The Ivy League entrepreneurship network"), the headline "Where students meet, build, and raise capital.", NGEN's line ("NGEN connects the next generation of founders across the Ivy League and top universities."), "Upcoming events" plus "Partner with us".
-   - Right, the navy panel: the trail map drawing itself, and a floating card for the next flagship (the Ivy League Entrepreneurship Conference, April 17, 2027, New York City, days away, presented by NGEN, linking to its site).
+   - Right, the navy panel: the trail map drawing itself, and a floating card for the next flagship (the Ivy League Entrepreneurship Conference, April 18, 2027, New York City, days away, presented by NGEN, linking to its site).
 2. **Strip.** "Students from": the 15 universities in one ink, in an even grid (no marquee).
 3. **Mission.** Gabriela's model.
    - Left: the headline "From first idea to funded startup.", body, the mission line, and one button.

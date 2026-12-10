@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { site } from "@/content/site";
 import { useNow } from "@/lib/use-now";
+import { eventCardDate } from "@/lib/calendarDate";
 import { NEXT_EVENT_LINE, applicationsOpen, listPublicEvents, partitionEvents } from "@/data/publicEvents";
 
 const EVENTS = listPublicEvents();
@@ -75,7 +76,7 @@ function EventCard({ event, now, featured = false, past = false, className = "" 
     <li data-event-id={event.id} data-state={state} className={`flex h-full flex-col overflow-hidden rounded-lg bg-paper ring-1 ring-ink/12 ${className}`}>
       <div aria-hidden="true" className="h-[3px] shrink-0 bg-signal" />
       <div className="grid flex-1 content-start gap-2 p-5 sm:p-6">
-        <p className="m-0 text-[0.75rem] font-medium leading-normal tracking-[0.14em] uppercase text-signal">{event.dateLabel || "\u00a0"}</p>
+        <p className="m-0 text-[0.75rem] font-medium leading-normal tracking-[0.14em] uppercase text-signal">{eventCardDate(event) || "\u00a0"}</p>
         <h3 className="m-0 font-display text-[1.25rem] leading-tight tracking-[-0.02em] text-ink">{event.title}</h3>
         <p className="m-0 text-small leading-normal text-ink">{where || "\u00a0"}</p>
         <p className="m-0 text-small leading-normal text-slate">{event.description}</p>
