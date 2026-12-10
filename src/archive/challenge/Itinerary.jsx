@@ -1,4 +1,7 @@
 /**
+ * Archived December 2026 with the Global Fellowship New York week.
+ * Nothing imports this file. Restore notes: docs/archive/global-fellowship-nyc-trip.md.
+ *
  * The capstone week as the thing a school would actually receive: a
  * printed itinerary on paper. Four days, one line each, and the travel
  * note where a real itinerary keeps it. It stretches to the height of
