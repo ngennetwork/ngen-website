@@ -150,8 +150,8 @@ export const zhHant = {
       },
       {
         src: "/startup-challenge/hero-group.jpg",
-        alt: "學生們站在一起，身後螢幕上顯示 NGEN",
-        caption: "學生在 NGEN 活動上合影",
+        alt: "學生們在 NGEN 實驗室到創業大會上站在一起，身後螢幕上顯示 NGEN",
+        caption: "學生在 NGEN 實驗室到創業大會上合影",
       },
     ],
   },

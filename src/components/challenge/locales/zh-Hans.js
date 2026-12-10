@@ -150,8 +150,8 @@ export const zhHans = {
       },
       {
         src: "/startup-challenge/hero-group.jpg",
-        alt: "学生们站在一起，身后屏幕上显示 NGEN",
-        caption: "学生在 NGEN 活动上合影",
+        alt: "学生们在 NGEN 实验室到创业大会上站在一起，身后屏幕上显示 NGEN",
+        caption: "学生在 NGEN 实验室到创业大会上合影",
       },
     ],
   },

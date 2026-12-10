@@ -157,8 +157,8 @@ export const en = {
       },
       {
         src: "/startup-challenge/hero-group.jpg",
-        alt: "Students standing together in front of a screen with the NGEN name at an NGEN event",
-        caption: "Students gather at an NGEN event",
+        alt: "Students standing together in front of a screen with the NGEN name at NGEN’s Lab-to-Startup Conference",
+        caption: "Students at NGEN’s Lab-to-Startup Conference",
       },
     ],
   },
