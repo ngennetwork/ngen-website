@@ -1,15 +1,17 @@
 /**
  * Startups from the NGEN network: the single source of truth.
  * ======================================================================
- * Read by home (the six largest raises) and /impact (all of them), in this
- * order: largest raise first. `badge` is what the card shows: money raised,
- * or the accelerator that backed them where the amount isn't public.
+ * Read by home (the six largest public raises) and /impact (all of them).
+ * Companies with a public raise come first, largest first. Where the amount
+ * isn't public, `badge` names the accelerator that backed them, and that
+ * company is not ranked by a raise.
  *
  * Sources: press where it exists. Series shows the $5.1M pre-seed from its
- * TechCrunch headline. Zorbe ($8M) and Nirvana Carbon Solutions ($2M) come
- * from Juan (October 2026), before any press, so they link to their own
- * sites. Doe's $500K is Y Combinator's standard deal, which every company
- * in a YC batch receives.
+ * TechCrunch headline. Nirvana Carbon Solutions ($2M) comes from Juan
+ * (October 2026), before any press, so it links to its own site. Zorbe is
+ * backed by a16z speedrun; no public source states a funding amount, so the
+ * site does not, and Zorbe is not ordered by a raise. Doe's $500K is Y
+ * Combinator's standard deal, which every company in a YC batch receives.
  */
 
 /**
@@ -27,23 +29,6 @@
 
 /** @type {Startup[]} */
 export const startups = [
-  {
-    id: "zorbe",
-    name: "Zorbe",
-    badge: "$8M raised",
-    description: "Company-owned AI models that beat the frontier, backed by a16z\u00a0speedrun.",
-    // The founders' own profile photos (LinkedIn), side by side
-    photo: {
-      src: "/team-photos/zorbe-photo.webp",
-      alt: "Pranay Sadani and Yash Iyer, Zorbe's co-founders",
-      width: 600,
-      height: 450,
-      position: "center 30%",
-    },
-    logo: { src: "/logos/startups/zorbe-mark.webp", width: 978, height: 1118 },
-    site: "https://www.zorbe.ai/",
-    founders: ["Pranay Sadani", "Yash Iyer"],
-  },
   {
     id: "series",
     name: "Series",
@@ -150,6 +135,23 @@ export const startups = [
       href: "https://www.inverse.com/tech/how-mathematician-reuel-williams-is-uniting-art-technology",
     },
     founders: ["Reuel Williams"],
+  },
+  {
+    id: "zorbe",
+    name: "Zorbe",
+    badge: "a16z\u00a0speedrun",
+    description: "Company-owned AI models that beat the frontier, backed by a16z\u00a0speedrun.",
+    // The founders' own profile photos (LinkedIn), side by side
+    photo: {
+      src: "/team-photos/zorbe-photo.webp",
+      alt: "Pranay Sadani and Yash Iyer, Zorbe's co-founders",
+      width: 600,
+      height: 450,
+      position: "center 30%",
+    },
+    logo: { src: "/logos/startups/zorbe-mark.webp", width: 978, height: 1118 },
+    site: "https://www.zorbe.ai/",
+    founders: ["Pranay Sadani", "Yash Iyer"],
   },
 ];
 

@@ -223,7 +223,7 @@ Juan kept the night version only. He asked for "Lab to Startup" rather than "Lab
 All nine home screens are exactly one screen tall from 1280×800 to 1920×1080.
 
 **Startups (October 7).**
-- **New:** Zorbe ($8M raised, backed by a16z speedrun) and Nirvana Carbon Solutions ($2M raised). Juan gave the figures; neither raise has press yet, so each links to its own site.
+- **New:** Zorbe (backed by a16z speedrun) and Nirvana Carbon Solutions ($2M raised). Nirvana’s figure came from Juan before any press, so it links to its own site. Zorbe links to its own site. No public source states a Zorbe funding amount, so the site does not.
 - **Doe:** shows "$500K raised", Y Combinator's standard deal for every company in a batch.
-- **Order:** startups are listed largest raise first. Home shows the six largest; /impact shows all eight, four per row.
+- **Order:** startups with a public raise are listed largest first. Home shows the six largest public raises; /impact shows all eight, four per row. Zorbe follows those raises and is not ranked by an amount.
 - **Pictures:** where a startup has no team photo, its card shows its own mark on a navy tile (`StartupPicture`).

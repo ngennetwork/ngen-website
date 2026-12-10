@@ -5,7 +5,8 @@ import { site } from "@/content/site";
 import StartupPicture from "./StartupPicture";
 
 /**
- * NGEN's startups, largest raise first: team photo (navy until pointed at;
+ * NGEN's startups, largest public raise first, then backers where the amount
+ * isn't public: team photo (navy until pointed at;
  * the company's mark where there is no team photo yet), what they raised
  * or who backed them, one line on what they do, the founders where the
  * press names them, and the coverage itself (or their site, before any).

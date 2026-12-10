@@ -353,7 +353,7 @@ export const pages = {
     action: "See every startup",
     startupsLabel: "startups on the record",
     startupsTitle: "Founders who came\u00a0through",
-    startupsIntro: "Largest raise first, each with the press that covered it or, before there is any, the company’s own\u00a0site.",
+    startupsIntro: "Public raises, largest first. Where no public amount exists, the card names the backer, with the press that covered the company or, before there is any, the company’s own\u00a0site.",
     universitiesTitle: "Where founders come\u00a0from",
     universitiesIntro: "Student founders across the network come from these\u00a0schools.",
   },
