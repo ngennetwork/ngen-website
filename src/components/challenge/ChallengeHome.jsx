@@ -10,7 +10,6 @@ import Icon from "@/components/challenge/Icons";
 import Timeline from "@/components/challenge/Timeline";
 import Photo from "@/components/layout/Photo";
 import UniversityLogo from "@/components/brand/UniversityLogo";
-import ExternalLink from "@/components/ui/ExternalLink";
 import PageLink from "@/components/ui/PageLink";
 
 const SECTION = "wrap py-[4.25rem] lg:py-[clamp(3.5rem,7vw,5.5rem)]";
@@ -28,7 +27,7 @@ export default function ChallengeHome({ initialLang }) {
 
 function Home() {
   const { copy, lang } = useLocale();
-  const { hero, glance, gets, months, mentors, team, capstone, gallery, join, ngen } = copy;
+  const { hero, glance, gets, months, mentors, team, gallery, join, ngen } = copy;
   const mentorSchools = mentors.schools.map((name) => universities.find((u) => u.name === name)).filter(Boolean);
   const ivySchools = universities.filter((school) => school.ivy);
   const stats = [
@@ -236,55 +235,6 @@ function Home() {
         </div>
       </section>
 
-      <section id="capstone" aria-labelledby="capstone-title" className="challenge-dark bg-[#1c3a2a] text-[#fbfaf7]">
-        <div className={SECTION}>
-          <div className="grid items-start gap-8 lg:grid-cols-12">
-            <div className="lg:col-span-5">
-              <h2 id="capstone-title" className="font-display text-h2">
-                {capstone.title}
-              </h2>
-              <p className="mt-3 text-lead text-[#fbfaf7]/85">
-                {capstone.introBefore}{" "}
-                <ExternalLink href={capstone.conferenceHref} className="link">
-                  {capstone.conferenceLabel}
-                </ExternalLink>{" "}
-                {capstone.introAfter}
-              </p>
-              <h3 className="mt-6 font-display text-h3">{capstone.logisticsTitle}</h3>
-              <ul className="mt-3 flex flex-col gap-3">
-                {capstone.logistics.map((item) => (
-                  <li key={item} className="flex gap-3 text-base leading-relaxed text-[#fbfaf7]/85">
-                    <Icon name="shield" className="mt-1 size-6 shrink-0 text-[#fbfaf7]" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-              <div className="mt-6">
-                <Photo src={capstone.photo.src} alt={capstone.photo.alt} caption={capstone.photo.caption} position={capstone.photo.position} ratio="aspect-[4/3]" />
-              </div>
-            </div>
-            <div className="flex flex-col gap-4 lg:col-span-7">
-              <div className={CARD}>
-                <p className="text-small font-medium text-[#1c3a2a]">{capstone.itinerary.label}</p>
-                <p className="mt-1 font-display text-[1.5rem] text-ink">{capstone.itinerary.place}</p>
-                <div className="mt-6">
-                  <Timeline
-                    items={capstone.itinerary.days.map((day) => ({
-                      label: day.when,
-                      title: day.title,
-                      body: day.body,
-                      href: day.href,
-                    }))}
-                  />
-                </div>
-                <p className={`mt-4 ${MUTED}`}>{capstone.itinerary.note}</p>
-              </div>
-              <AdmitTicket ticket={capstone.ticket} href={capstone.conferenceHref} />
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section aria-labelledby="speakers-title" className="bg-snow">
         <div className={SECTION}>
           <h2 id="speakers-title" className="font-display text-h2">
@@ -489,36 +439,4 @@ function useApplyBar() {
   }, []);
 
   return shown;
-}
-
-function AdmitTicket({ ticket, href }) {
-  return (
-    <article aria-label={ticket.title} className="relative rounded-xl bg-paper text-ink shadow-[0_30px_60px_-24px_rgb(0_0_0/0.45)]">
-      <div className="flex items-start justify-between gap-4 p-6 pb-5">
-        <div>
-          <p className="text-small text-slate">{ticket.kicker}</p>
-          <p className="mt-1 font-display text-[1.35rem] leading-tight">{ticket.title}</p>
-        </div>
-        <span aria-hidden="true" className="mt-1 size-2.5 shrink-0 rounded-full bg-[#1c3a2a]" />
-      </div>
-      <dl className="grid grid-cols-2 gap-4 border-t border-ink/10 px-6 py-5 text-small">
-        <div>
-          <dt className="text-slate">{ticket.dateLabel}</dt>
-          <dd className="mt-1 font-medium">{ticket.date}</dd>
-        </div>
-        <div>
-          <dt className="text-slate">{ticket.trekLabel}</dt>
-          <dd className="mt-1 font-medium">{ticket.trek}</dd>
-        </div>
-      </dl>
-      <div className="relative flex items-center justify-between gap-4 border-t border-dashed border-ink/25 px-6 py-4">
-        <span aria-hidden="true" className="absolute -top-2.5 -left-2.5 size-5 rounded-full bg-[#1c3a2a]" />
-        <span aria-hidden="true" className="absolute -top-2.5 -right-2.5 size-5 rounded-full bg-[#1c3a2a]" />
-        <span className="text-small text-slate">{ticket.by}</span>
-        <ExternalLink href={href} className="link text-small">
-          ivyleagueconference.org
-        </ExternalLink>
-      </div>
-    </article>
-  );
 }

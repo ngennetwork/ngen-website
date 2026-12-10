@@ -27,7 +27,7 @@ export const zhHans = {
   hero: {
     title: "NGEN 创业实战营",
     eyebrow: "2027年1月至6月",
-    tagline: "六个月，从 0 到 1 · 走进纽约创业圈",
+    tagline: "六个月，从 0 到 1",
     intro: "2027年1月至6月，学员在常春藤盟校学生导师指导下，了解一家公司如何运作，并亲手建立自己的项目。",
     photo: {
       src: "/home/hero-ngen-new-group.jpg",
@@ -98,7 +98,7 @@ export const zhHans = {
       { name: "来自我们的网络", body: "导师来自 NGEN 自己的常春藤盟校网络。配对前我们会先与每位导师见面，六个月里我们的团队也会全程参与。" },
       { name: "给家长的按时更新（每月一次）", body: "我们的团队每月会给家长一封英语进度更新邮件。课程以英语进行，我们的团队可用英语或普通话与家长沟通。" },
     ],
-    speakersTitle: "曾在 NGEN 纽约活动演讲的嘉宾",
+    speakersTitle: "曾在 NGEN 活动演讲的嘉宾",
     speakersNote: "曾在 NGEN 活动演讲的创始人和投资人。",
   },
 
@@ -124,56 +124,9 @@ export const zhHans = {
     ],
   },
 
-  capstone: {
-    title: "纽约四天 · 常春藤盟校创业会议",
-    introBefore: "学员可以参加为期四天的纽约行程，配合 NGEN 的",
-    conferenceLabel: "常春藤盟校创业会议（Ivy League Entrepreneurship Conference）",
-    introAfter: "，于2027年4月18日（星期日）举行。这是仅限受邀者参加的聚会，汇聚常春藤盟校的顶尖学生创业者。参加行程的学员以 NGEN 嘉宾身份出席。学员还会在4月16日（星期五）参加 NGEN 的 Founder Trek。",
-    conferenceHref: "https://ivyleagueconference.org/",
-    logisticsTitle: "交通与陪同",
-    logistics: [
-      "这是另行收费的可选行程，由 NGEN 统筹安排，让学员亲身认识常春藤盟校。所有学员均可参加，无需选拔。",
-      "未满18岁的学员须由家长陪同，或由家长书面指定的成年监护人陪同。",
-      "收费不包括机票/交通和酒店住宿饮食，所有其它出行费用由家长自行安排。",
-      "NGEN 负责制定行程，并在参访和会议期间与学员同行。",
-      "家长或监护人会以邮件得知每天的安排，以及如何保持联系。",
-    ],
-    photo: {
-      src: "/startup-challenge/founder-trek-insight-partners-close.jpg",
-      alt: "学生围坐在纽约 Insight Partners 的会议桌旁，窗外是城市天际线，投影片写着 Invest in the Future of Technology with Insight Partners",
-      caption: "NGEN 创业者参访团拜访纽约 Insight Partners",
-      position: "center",
-    },
-    itinerary: {
-      label: "每天安排",
-      place: "2027年4月15日至18日，纽约",
-      days: [
-        { when: "4月15日", title: "哥伦比亚大学", body: "第1天。家庭需于前一天（4月14日）抵达纽约。简短欢迎后，参观哥伦比亚大学。" },
-        { when: "4月16日", title: "Founder Trek", body: "第2天。一整天参访纽约的初创公司和投资机构。" },
-        { when: "4月17日", title: "普林斯顿与宾夕法尼亚大学", body: "第3天。从纽约乘火车，参观普林斯顿大学和宾夕法尼亚大学。" },
-        {
-          when: "4月18日",
-          title: "常春藤盟校创业会议",
-          body: "第4天。学员参加会议，之后一起为这次行程做总结。",
-          href: "https://ivyleagueconference.org/",
-        },
-      ],
-      note: "行程可能会有调整，如有需要，活动或会改为线上进行。交通和住宿另计。",
-    },
-    ticket: {
-      kicker: "入场券",
-      title: "常春藤盟校创业会议",
-      dateLabel: "日期",
-      date: "2027年4月18日",
-      trekLabel: "Founder Trek",
-      trek: "2027年4月16日",
-      by: "由 NGEN 主办",
-    },
-  },
-
   gallery: {
     title: "NGEN 过往活动",
-    intro: "会议、工作坊和参访。",
+    intro: "会议和工作坊。",
     lead: {
       src: "/about/events/conferences.jpg",
       alt: "三人在 NGEN 会议上对谈",
@@ -187,18 +140,18 @@ export const zhHans = {
       },
       {
         src: "/startup-challenge/spacetech-workshop.jpg",
-        alt: "三名佩戴 NGEN 名牌的学生在纽约 NGEN 太空科技会议工作坊中一起看笔记本电脑",
-        caption: "NGEN 太空科技会议工作坊，纽约",
+        alt: "三名佩戴 NGEN 名牌的学生在 NGEN 太空科技会议工作坊中一起看笔记本电脑",
+        caption: "NGEN 太空科技会议工作坊",
       },
       {
-        src: "/startup-challenge/student-pitch-nyc.jpg",
-        alt: "一名学生创业者在纽约 NGEN Trailblazers 会议上拿着麦克风路演，身后屏幕显示简报",
-        caption: "学生创业者在纽约 NGEN Trailblazers 会议上路演",
+        src: "/startup-challenge/student-pitch.jpg",
+        alt: "一名学生创业者在 NGEN Trailblazers 会议上拿着麦克风路演，身后屏幕显示简报",
+        caption: "学生创业者在 NGEN Trailblazers 会议上路演",
       },
       {
-        src: "/startup-challenge/founder-trek-laconia-close.jpg",
-        alt: "NGEN Founder Trek 参访 Laconia Capital Group 时，学生聆听团队分享",
-        caption: "NGEN Founder Trek 参访 Laconia Capital Group",
+        src: "/startup-challenge/hero-group.jpg",
+        alt: "学生们在 NGEN 实验室到创业大会上站在一起，身后屏幕上显示 NGEN",
+        caption: "学生在 NGEN 实验室到创业大会上合影",
       },
     ],
   },
@@ -209,7 +162,7 @@ export const zhHans = {
       "9至12年级。",
       "无需已有公司或构思。",
       "由家长或监护人提出。",
-      "2027年1月至6月在线进行，另设4月15日至18日可选的纽约线下行程（另行收费）。",
+      "2027年1月至6月在线进行。",
       "首届招生名额有限。",
     ],
     stepsTitle: "如何参加",
@@ -223,11 +176,11 @@ export const zhHans = {
 
   ngen: {
     title: "关于 NGEN",
-    body: "NGEN 是常春藤盟校的创业网络，由普林斯顿、宾夕法尼亚大学和布朗的学生创立。会议、参访团和公司参访都由常春藤盟校的学生和校友主持。NGEN 是 501(c)(3) 非营利组织，独立于这些大学。",
+    body: "NGEN 是常春藤盟校的创业网络，由普林斯顿、宾夕法尼亚大学和布朗的学生创立。会议由常春藤盟校的学生和校友主持。NGEN 是 501(c)(3) 非营利组织，独立于这些大学。",
     raised: "由 NGEN 初创公司筹得",
     reach: "网络中接触的学生",
     partners: "通过 NGEN 投入学生创始人和初创公司",
-    events: "三年内的会议、参访团和公司参访",
+    events: "三年内的会议",
     more: { label: "关于 NGEN", href: "/" },
   },
 
