@@ -2,6 +2,15 @@ import { normalizeFellowshipLang } from "@/content/site";
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+/** A short token: letters, numbers, dashes, and underscores, or "direct". */
+export function sanitizeFellowshipSource(value) {
+  const clean = String(value || "")
+    .toLowerCase()
+    .replace(/[^a-z0-9_-]/g, "")
+    .slice(0, 40);
+  return clean || "direct";
+}
+
 /**
  * Server checks for the closed-program interest form.
  * Field keys match the form. Messages stay in the locale files.
@@ -22,7 +31,6 @@ export function validateFellowshipInterest(input) {
 
   if (Object.keys(fields).length) return { ok: false, fields };
 
-  const page = input?.page === "/startup-challenge" ? "/startup-challenge" : "/global-fellowship";
   return {
     ok: true,
     value: {
@@ -32,7 +40,8 @@ export function validateFellowshipInterest(input) {
       school,
       message,
       language: normalizeFellowshipLang(input?.language),
-      page,
+      page: "/global-fellowship",
+      source: sanitizeFellowshipSource(input?.source),
     },
   };
 }

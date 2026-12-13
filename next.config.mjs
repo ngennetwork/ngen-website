@@ -103,16 +103,22 @@ const nextConfig = {
         destination: "/about",
         permanent: false,
       },
-      // The Global Fellowship note is /global-fellowship. /startup-challenge
-      // renders that same note. Old subpaths come back to the note.
-      // Temporary so the program can return.
+      // The closed note lives only at /global-fellowship. The flyer QR
+      // code (/startup-challenge) and its old subpaths, including /apply,
+      // come here with src=flyer. Incoming ?lang= is kept. 302, so it can move.
       {
-        source: "/global-fellowship/:path+",
-        destination: "/global-fellowship",
-        permanent: false,
+        source: "/startup-challenge",
+        destination: "/global-fellowship?src=flyer",
+        statusCode: 302,
       },
       {
         source: "/startup-challenge/:path+",
+        destination: "/global-fellowship?src=flyer",
+        statusCode: 302,
+      },
+      // Old subpaths of the canonical page, such as /policies.
+      {
+        source: "/global-fellowship/:path+",
         destination: "/global-fellowship",
         permanent: false,
       },

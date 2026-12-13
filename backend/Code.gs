@@ -8,6 +8,8 @@
  *   - Fellowship interest (/global-fellowship)                 -> formType: "fellowshipInterest"
  *     Appends a row on the "Fellowship Interest" tab and emails
  *     info@ngennetwork.org. It does not email the parent.
+ *     Columns: timestamp, parentName, parentEmail, grade, school,
+ *     message, language, page, source.
  *     Redeploy this web app (new version of the existing deployment)
  *     before the site can save a row. Until then the site asks the
  *     family to email info@ instead.
@@ -192,7 +194,7 @@ function oneLine(value) {
   return String(value || "").replace(/[\r\n]+/g, " ").trim();
 }
 
-var FELLOWSHIP_INTEREST_HEADERS = ["timestamp", "parentName", "parentEmail", "grade", "school", "message", "language", "page"];
+var FELLOWSHIP_INTEREST_HEADERS = ["timestamp", "parentName", "parentEmail", "grade", "school", "message", "language", "page", "source"];
 var FELLOWSHIP_INBOX = "info@ngennetwork.org";
 
 function handleFellowshipInterest(data) {
@@ -203,13 +205,14 @@ function handleFellowshipInterest(data) {
   var message = oneLine(data.message);
   var language = oneLine(data.language) || "en";
   var page = oneLine(data.page);
+  var source = oneLine(data.source).toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 40) || "direct";
 
   if (!parentName || !isEmailAddress(parentEmail) || !grade) {
     return jsonResponse({ ok: false, error: "Please fill in all required fields." });
   }
 
   var sheet = getOrCreateSheet("Fellowship Interest", FELLOWSHIP_INTEREST_HEADERS);
-  sheet.appendRow([new Date(), parentName, parentEmail, grade, school, message, language, page]);
+  sheet.appendRow([new Date(), parentName, parentEmail, grade, school, message, language, page, source]);
 
   try {
     MailApp.sendEmail({
@@ -226,6 +229,7 @@ function handleFellowshipInterest(data) {
         "Message: " + (message || "—"),
         "Language: " + language,
         "Page: " + (page || "—"),
+        "Source: " + source,
       ].join("\n"),
     });
   } catch (err) {
@@ -260,6 +264,7 @@ function test_verifySetup() {
     message: "TEST row from test_verifySetup(). Safe to delete.",
     language: "en",
     page: "/global-fellowship",
+    source: "test",
   });
   Logger.log("Done — check the Sheet tabs, the Drive folder, and info@ only for the test emails.");
 }

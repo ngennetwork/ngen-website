@@ -494,8 +494,8 @@ export const pages = {
 
 /**
  * The Global Fellowship is closed. One note, in the three languages the
- * program used. /global-fellowship is canonical. /startup-challenge, the
- * flyer QR code, renders the same note.
+ * program used. /global-fellowship is the only page. /startup-challenge,
+ * the flyer QR code, redirects here with src=flyer.
  */
 export const fellowshipClosed = {
   title: "Global Fellowship",
@@ -527,6 +527,7 @@ export const fellowshipClosed = {
       school: "That school name is too long.",
       message: "That message is too long.",
     },
+    privacy: "We'll only use your details to contact you about NGEN programs. To have them removed, email info@ngennetwork.org.",
     home: "Visit the NGEN homepage",
   },
   "zh-Hans": {
@@ -551,6 +552,7 @@ export const fellowshipClosed = {
       school: "学校名称过长。",
       message: "留言过长。",
     },
+    privacy: "我们只会用您的资料联系您，介绍 NGEN 的项目。如需删除，请发邮件至 info@ngennetwork.org。",
     home: "前往 NGEN 首页",
   },
   "zh-Hant": {
@@ -575,6 +577,7 @@ export const fellowshipClosed = {
       school: "學校名稱過長。",
       message: "留言過長。",
     },
+    privacy: "我們只會用您的資料聯絡您，介紹 NGEN 的項目。如需刪除，請電郵 info@ngennetwork.org。",
     home: "前往 NGEN 首頁",
   },
 };

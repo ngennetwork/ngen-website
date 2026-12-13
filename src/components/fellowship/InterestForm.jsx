@@ -10,7 +10,7 @@ const FIELD = "mt-1.5 w-full min-h-11 rounded-[var(--radius-btn)] bg-paper px-3 
  * /api/fellowship-interest. A thank-you replaces the fields. If the
  * Apps Script has not been redeployed, the family is pointed at email.
  */
-export default function InterestForm({ copy, lang, page }) {
+export default function InterestForm({ copy, lang, page, source }) {
   const [status, setStatus] = useState("idle");
   const [fields, setFields] = useState({});
   const [company, setCompany] = useState("");
@@ -27,6 +27,7 @@ export default function InterestForm({ copy, lang, page }) {
       company,
       language: lang,
       page,
+      source: form.get("source") || source,
     };
 
     setStatus("loading");
@@ -63,6 +64,7 @@ export default function InterestForm({ copy, lang, page }) {
 
   return (
     <form onSubmit={handleSubmit} noValidate className="mt-8 w-full max-w-md text-left">
+      <input type="hidden" name="source" value={source} />
       <div className="absolute -left-[9999px] h-0 overflow-hidden" aria-hidden="true">
         <label htmlFor="fellowship-company">Company</label>
         <input
