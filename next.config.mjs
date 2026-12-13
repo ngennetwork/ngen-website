@@ -103,6 +103,19 @@ const nextConfig = {
         destination: "/about",
         permanent: false,
       },
+      // The Global Fellowship note is /global-fellowship. /startup-challenge
+      // renders that same note. Old subpaths come back to the note.
+      // Temporary so the program can return.
+      {
+        source: "/global-fellowship/:path+",
+        destination: "/global-fellowship",
+        permanent: false,
+      },
+      {
+        source: "/startup-challenge/:path+",
+        destination: "/global-fellowship",
+        permanent: false,
+      },
       {
         source: "/capital-network",
         destination: "/capital-network/founders",

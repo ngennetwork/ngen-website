@@ -1,0 +1,52 @@
+import PageLink from "@/components/ui/PageLink";
+import { fellowshipClosed } from "@/content/site";
+
+const CJK = {
+  "zh-Hans": '"PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif',
+  "zh-Hant": '"PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif',
+};
+
+function languageHref(path, id) {
+  return id === "en" ? path : `${path}?lang=${id}`;
+}
+
+/**
+ * A short closed-program note. The header and footer come from the root
+ * layout. This block is only the message, centered on the navy page.
+ */
+export default function ClosedNote({ path, lang }) {
+  const copy = fellowshipClosed[lang];
+
+  return (
+    <section
+      lang={lang}
+      aria-labelledby="fellowship-closed-title"
+      className="flex min-h-svh flex-col items-center justify-center px-6 pt-28 pb-20 text-center"
+      style={CJK[lang] ? { fontFamily: CJK[lang] } : undefined}
+    >
+      <nav aria-label={copy.switcherLabel} className="mb-10 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-small">
+        {fellowshipClosed.languages.map((language) => {
+          const selected = language.id === lang;
+          return (
+            <PageLink
+              key={language.id}
+              href={languageHref(path, language.id)}
+              hrefLang={language.hrefLang}
+              aria-current={selected ? "true" : undefined}
+              className={selected ? "text-on-dark" : "text-mist hover:text-on-dark"}
+            >
+              {language.label}
+            </PageLink>
+          );
+        })}
+      </nav>
+      <h1 id="fellowship-closed-title" className="max-w-[18ch] font-display text-h2 text-on-dark">
+        {copy.headline}
+      </h1>
+      <p className="mt-5 max-w-[38ch] text-lead text-on-dark/75">{copy.body}</p>
+      <PageLink href="/" className="btn btn-ink mt-8">
+        {copy.home}
+      </PageLink>
+    </section>
+  );
+}

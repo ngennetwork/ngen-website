@@ -3,6 +3,7 @@ import { programs } from "@/content/programs";
 
 // /admin/* and /api/* are excluded via robots.js.
 // /zoom is a temporary redirect (next.config) and is not indexed.
+// /global-fellowship and /startup-challenge are the closed-program note (noindex).
 const STATIC_ROUTES = [
   "",
   "/about",

@@ -491,3 +491,56 @@ export const pages = {
     events: { label: "See events", href: "/events" },
   },
 };
+
+/**
+ * The Global Fellowship is closed. One note, in the three languages the
+ * program used. /global-fellowship is canonical. /startup-challenge, the
+ * flyer QR code, renders the same note.
+ */
+export const fellowshipClosed = {
+  title: "Global Fellowship",
+  canonical: "/global-fellowship",
+  languages: [
+    { id: "en", label: "English", hrefLang: "en" },
+    { id: "zh-Hant", label: "繁體", hrefLang: "zh-Hant" },
+    { id: "zh-Hans", label: "简体", hrefLang: "zh-Hans" },
+  ],
+  en: {
+    switcherLabel: "Language",
+    headline: "The NGEN Global Fellowship's inaugural cohort is full.",
+    body: "Thank you for your interest. We aren't accepting new applications or consultations right now.",
+    home: "Visit the NGEN homepage",
+  },
+  "zh-Hans": {
+    switcherLabel: "语言",
+    headline: "NGEN 创业实战营的首期名额已满。",
+    body: "感谢您的关注。我们目前不接受新的申请和咨询。",
+    home: "前往 NGEN 首页",
+  },
+  "zh-Hant": {
+    switcherLabel: "語言",
+    headline: "NGEN 創業實戰營的首期名額已滿。",
+    body: "感謝您的關注。我們目前不接受新的申請和諮詢。",
+    home: "前往 NGEN 首頁",
+  },
+};
+
+export function normalizeFellowshipLang(value) {
+  if (value === "zh-Hant" || value === "zh-TW" || value === "zh-HK") return "zh-Hant";
+  if (value === "zh-Hans" || value === "zh-CN" || value === "zh") return "zh-Hans";
+  return "en";
+}
+
+export function fellowshipClosedMeta() {
+  const { en } = fellowshipClosed;
+  return {
+    title: fellowshipClosed.title,
+    description: en.body,
+    robots: { index: false, follow: false },
+    alternates: { canonical: fellowshipClosed.canonical },
+    openGraph: {
+      title: `${fellowshipClosed.title} | NGEN`,
+      description: en.body,
+    },
+  };
+}
