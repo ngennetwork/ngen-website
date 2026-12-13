@@ -1,5 +1,7 @@
 # Global Fellowship New York week — archived copy
 
+The whole page was taken off the site on December 13, 2026. Paths below are where the files lived on December 9. Current locations, and how to put the page back, are in `archive/global-fellowship/README.md`.
+
 Removed on December 9, 2026 from the Global Fellowship page so families do not see or ask about an in-person trip.
 
 The same page is served at `/global-fellowship` and `/startup-challenge`. Both routes render `ChallengeHome` with the copy in `src/components/challenge/locales/`. English strings below are the source text. Where the source used `\u00a0`, that is a non-breaking space between “New” and “York”.

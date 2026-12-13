@@ -41,7 +41,7 @@ export const metadata = {
   },
   icons: {
     // A white mountain on a solid navy tile, so the tab icon reads the same
-    // on light and dark browser themes. The fellowship layout swaps in green.
+    // on light and dark browser themes.
     icon: [
       { url: "/favicon.ico", sizes: "any" },
       { url: "/icon.png", type: "image/png", sizes: "512x512" },

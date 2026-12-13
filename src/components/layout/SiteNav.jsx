@@ -68,20 +68,15 @@ export default function SiteNav() {
   }, [open]);
 
   const isActive = (link) => pathname === link.href || pathname.startsWith(`${link.match ?? link.href}/`) || pathname === link.match;
-  // The fellowship pages, including the flyer QR landing page at /startup-challenge.
-  const ivy = pathname === "/global-fellowship" || pathname.startsWith("/global-fellowship/") || pathname === "/startup-challenge";
   const pill = scrolled && !open;
   const frost = "bg-paper ring-1 ring-ink/12";
-  const ivyBar = "bg-[#fbfaf7] text-[#151815] ring-1 ring-[#151815]/12";
-  const linkClass = ivy
-    ? "flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-small text-[#151815]/75 transition-colors hover:bg-[#151815]/6 hover:text-[#151815] aria-[current=page]:bg-[#151815]/8 aria-[current=page]:text-[#151815]"
-    : "flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-small text-ink/75 transition-colors hover:bg-ink/6 hover:text-ink aria-[current=page]:bg-ink/8 aria-[current=page]:text-ink";
-  const childClass = ivy
-    ? "block rounded-lg px-3.5 py-2 text-small whitespace-nowrap text-[#151815]/75 transition-colors hover:bg-[#151815]/6 hover:text-[#151815] aria-[current=page]:text-[#151815]"
-    : "block rounded-lg px-3.5 py-2 text-small whitespace-nowrap text-ink/75 transition-colors hover:bg-ink/6 hover:text-ink aria-[current=page]:text-ink";
+  const linkClass =
+    "flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-small text-ink/75 transition-colors hover:bg-ink/6 hover:text-ink aria-[current=page]:bg-ink/8 aria-[current=page]:text-ink";
+  const childClass =
+    "block rounded-lg px-3.5 py-2 text-small whitespace-nowrap text-ink/75 transition-colors hover:bg-ink/6 hover:text-ink aria-[current=page]:text-ink";
 
   return (
-    <header className={`site-header fixed inset-x-0 top-0 z-50 ${ivy ? "ivy-chrome text-[#151815]" : "text-ink"}`}>
+    <header className="site-header fixed inset-x-0 top-0 z-50 text-ink">
       <div
         id="mobile-menu"
         role="dialog"
@@ -89,7 +84,7 @@ export default function SiteNav() {
         aria-label="Menu"
         aria-hidden={!open}
         data-open={open ? "" : undefined}
-        className={`mobile-menu fixed inset-0 flex flex-col justify-between overflow-y-auto px-5 pt-28 pb-10 nav:hidden ${ivy ? "bg-[#f3f1ec] text-[#151815]" : "grain bg-ink-deep text-on-dark"}`}
+        className="mobile-menu fixed inset-0 flex flex-col justify-between overflow-y-auto px-5 pt-28 pb-10 nav:hidden grain bg-ink-deep text-on-dark"
       >
         <ul className="flex flex-col gap-1">
           {mobileLinks.map((link, i) => (
@@ -110,7 +105,7 @@ export default function SiteNav() {
           ))}
         </ul>
         <div className="flex flex-col items-start gap-5">
-          <PageLink href={nav.cta.href} tabIndex={open ? undefined : -1} onClick={() => setOpen(false)} className={`btn ${ivy ? "ivy-btn" : "btn-paper"}`}>
+          <PageLink href={nav.cta.href} tabIndex={open ? undefined : -1} onClick={() => setOpen(false)} className="btn btn-paper">
             {nav.cta.label}
           </PageLink>
           <a href={`mailto:${site.email}`} tabIndex={open ? undefined : -1} className="link text-small text-mist">
@@ -120,21 +115,19 @@ export default function SiteNav() {
         </div>
       </div>
 
-      <nav aria-label="Primary" className={`${ivy ? "ivy-nav wrap" : "wrap"} transition-[padding] duration-500 ease-out ${pill && !ivy ? "pt-3" : ivy ? "nav:pt-5" : "pt-5"}`}>
+      <nav aria-label="Primary" className={`wrap transition-[padding] duration-500 ease-out ${pill ? "pt-3" : "pt-5"}`}>
         <div
           className={`relative flex h-14 items-center justify-between gap-6 rounded-lg transition-[background-color,padding] duration-500 ease-out ${
-            ivy ? `ivy-nav-bar ${ivyBar} pr-2 pl-4` : pill ? `${frost} pr-2 pl-4` : "px-0"
-          } ${open && !ivy ? "text-on-dark" : ""}`}
+            pill ? `${frost} pr-2 pl-4` : "px-0"
+          } ${open ? "text-on-dark" : ""}`}
         >
           <PageLink href="/" aria-label="NGEN home" className="flex h-12 shrink-0 items-center" onClick={() => setOpen(false)}>
-            <Logo priority shape="mark" tone={ivy ? "navy" : "light"} className={`h-8 ${ivy ? "ivy-logo-mono max-nav:h-7" : ""}`} />
+            <Logo priority shape="mark" tone="light" className="h-8" />
           </PageLink>
 
           <div className="flex items-center gap-2">
             <ul
-              className={`hidden items-center gap-0.5 rounded-lg p-1 transition-colors duration-500 nav:flex ${
-                ivy ? "" : pill ? "" : frost
-              }`}
+              className={`hidden items-center gap-0.5 rounded-lg p-1 transition-colors duration-500 nav:flex ${pill ? "" : frost}`}
             >
               {nav.links.map((link) => (
                 <li key={link.href} className={link.children ? "group/sub relative" : undefined}>
@@ -152,7 +145,7 @@ export default function SiteNav() {
                   </PageLink>
                   {link.children && (
                     <div className="invisible absolute top-full left-1/2 -translate-x-1/2 pt-2 opacity-0 transition-[opacity,visibility] duration-200 group-focus-within/sub:visible group-focus-within/sub:opacity-100 group-hover/sub:visible group-hover/sub:opacity-100">
-                      <ul className={`min-w-40 rounded-lg p-1 ring-1 ${ivy ? "bg-[#fbfaf7] ring-[#151815]/12" : "bg-paper ring-ink/12"}`}>
+                      <ul className="min-w-40 rounded-lg p-1 ring-1 bg-paper ring-ink/12">
                         {link.children.map((child) => (
                           <li key={child.href}>
                             <PageLink
@@ -172,14 +165,14 @@ export default function SiteNav() {
             </ul>
             <PageLink
               href={nav.cta.href}
-              className={`btn min-h-10 px-4 text-small max-nav:hidden ${ivy ? "ivy-btn" : "btn-ink"}`}
+              className="btn min-h-10 px-4 text-small max-nav:hidden btn-ink"
             >
               {nav.cta.label}
             </PageLink>
             <button
               ref={toggleRef}
               type="button"
-              className={`flex size-11 items-center justify-center rounded-xl nav:hidden ${ivy || pill || open ? "" : frost}`}
+              className={`flex size-11 items-center justify-center rounded-xl nav:hidden ${pill || open ? "" : frost}`}
               aria-expanded={open}
               aria-controls="mobile-menu"
               aria-label={open ? labels.menuClose : labels.menuOpen}

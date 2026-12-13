@@ -7,8 +7,6 @@ const nextConfig = {
   devIndicators: false,
   images: {
     formats: ["image/avif", "image/webp"],
-    // The fellowship hero zooms into the full group file, so it needs a larger source than the default 3840.
-    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840, 6000],
   },
   experimental: {
     // Page changes cross-fade (see ::view-transition rules in globals.css).
@@ -20,11 +18,6 @@ const nextConfig = {
       {
         source: "/zoom",
         destination: site.shortLinks.zoom,
-        permanent: false,
-      },
-      {
-        source: "/intro",
-        destination: site.shortLinks.intro,
         permanent: false,
       },
       {
@@ -110,22 +103,6 @@ const nextConfig = {
         destination: "/about",
         permanent: false,
       },
-      // The fellowship moved from /startup-challenge to /global-fellowship.
-      // Old links (emails, shared links) still land on it, ?lang= kept.
-      {
-        source: "/startup-challenge/apply",
-        destination: "/global-fellowship#request",
-        permanent: true,
-      },
-      // Fees are shared on the consultation call, not on a public page.
-      // Query string (?lang=) is passed through.
-      {
-        source: "/global-fellowship/policies",
-        destination: "/global-fellowship",
-        permanent: true,
-      },
-      // /startup-challenge itself is the flyer's QR landing page (same content,
-      // counted on its own in analytics). It is a page, not a redirect.
       {
         source: "/capital-network",
         destination: "/capital-network/founders",

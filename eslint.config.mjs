@@ -10,6 +10,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Taken-down pages. Not part of the Next build or lint.
+    "archive/**",
   ]),
 ]);
 
