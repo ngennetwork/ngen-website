@@ -5,10 +5,19 @@
  *   - Newsletter signup (site-wide footer + homepage)      -> formType: "newsletter"
  *   - Contact / apply form                                 -> formType: "contact"
  *   - Investor deal-flow request (/capital-network/investors) -> formType: "investor-request"
+ *   - Fellowship interest (/global-fellowship)                 -> formType: "fellowshipInterest"
+ *     Appends a row on the "Fellowship Interest" tab and emails
+ *     info@ngennetwork.org. It does not email the parent.
+ *     Redeploy this web app (new version of the existing deployment)
+ *     before the site can save a row. Until then the site asks the
+ *     family to email info@ instead.
  *
- * Global Fellowship intake (startup-challenge, startupChallengeLead, and
- * startupChallengeSession) was removed on December 13, 2026. Those handlers
- * are in archive/global-fellowship/backend/Code.gs.
+ * The old consultation handlers (startup-challenge, startupChallengeLead,
+ * and startupChallengeSession) were removed from this file on December 13,
+ * 2026. They are in archive/global-fellowship/backend/Code.gs. The deployed
+ * web app may still run them until this file is redeployed. Do not post
+ * new interest through startupChallengeLead: that handler emails the parent
+ * a consultation note with a booking link.
  *
  * All are posted as JSON (see src/lib/submitToAppsScript.js on the
  * Next.js side). Every submission is appended as a row to a tab in the
@@ -44,6 +53,9 @@ function doPost(e) {
     }
     if (data.formType === "investor-request") {
       return handleInvestorRequest(data);
+    }
+    if (data.formType === "fellowshipInterest") {
+      return handleFellowshipInterest(data);
     }
     return jsonResponse({ ok: false, error: "Unknown form type." });
   } catch (err) {
@@ -172,6 +184,57 @@ function jsonResponse(obj) {
   return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
 }
 
+function isEmailAddress(value) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(value || "").trim());
+}
+
+function oneLine(value) {
+  return String(value || "").replace(/[\r\n]+/g, " ").trim();
+}
+
+var FELLOWSHIP_INTEREST_HEADERS = ["timestamp", "parentName", "parentEmail", "grade", "school", "message", "language", "page"];
+var FELLOWSHIP_INBOX = "info@ngennetwork.org";
+
+function handleFellowshipInterest(data) {
+  var parentName = oneLine(data.parentName);
+  var parentEmail = oneLine(data.parentEmail);
+  var grade = oneLine(data.grade);
+  var school = oneLine(data.school);
+  var message = oneLine(data.message);
+  var language = oneLine(data.language) || "en";
+  var page = oneLine(data.page);
+
+  if (!parentName || !isEmailAddress(parentEmail) || !grade) {
+    return jsonResponse({ ok: false, error: "Please fill in all required fields." });
+  }
+
+  var sheet = getOrCreateSheet("Fellowship Interest", FELLOWSHIP_INTEREST_HEADERS);
+  sheet.appendRow([new Date(), parentName, parentEmail, grade, school, message, language, page]);
+
+  try {
+    MailApp.sendEmail({
+      to: FELLOWSHIP_INBOX,
+      replyTo: parentEmail,
+      subject: "Fellowship interest: " + parentName,
+      body: [
+        "Someone left their details on the closed Global Fellowship page.",
+        "",
+        "Parent: " + parentName,
+        "Email: " + parentEmail,
+        "Grade: " + grade,
+        "School: " + (school || "—"),
+        "Message: " + (message || "—"),
+        "Language: " + language,
+        "Page: " + (page || "—"),
+      ].join("\n"),
+    });
+  } catch (err) {
+    // The row is already saved. The team can still read it from the sheet.
+  }
+
+  return jsonResponse({ ok: true });
+}
+
 /**
  * Run this once manually from the Apps Script editor (select it in the
  * function dropdown, then click Run) to confirm SPREADSHEET_ID and
@@ -188,6 +251,15 @@ function test_verifySetup() {
     message: "This is a test row from test_verifySetup(). Safe to delete.",
     resumeBase64: Utilities.base64Encode("This is a test file."),
     resumeFileName: "setup-test.pdf",
+  });
+  handleFellowshipInterest({
+    parentName: "TEST Setup Parent",
+    parentEmail: FELLOWSHIP_INBOX,
+    grade: "TEST",
+    school: "TEST",
+    message: "TEST row from test_verifySetup(). Safe to delete.",
+    language: "en",
+    page: "/global-fellowship",
   });
   Logger.log("Done — check the Sheet tabs, the Drive folder, and info@ only for the test emails.");
 }

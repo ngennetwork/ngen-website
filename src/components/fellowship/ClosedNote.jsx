@@ -1,4 +1,5 @@
 import PageLink from "@/components/ui/PageLink";
+import InterestForm from "@/components/fellowship/InterestForm";
 import { fellowshipClosed } from "@/content/site";
 
 const CJK = {
@@ -21,7 +22,7 @@ export default function ClosedNote({ path, lang }) {
     <section
       lang={lang}
       aria-labelledby="fellowship-closed-title"
-      className="flex min-h-svh flex-col items-center justify-center px-6 pt-28 pb-20 text-center"
+      className="mx-auto flex w-full max-w-[40rem] flex-col items-center px-6 pt-32 pb-20 text-center"
       style={CJK[lang] ? { fontFamily: CJK[lang] } : undefined}
     >
       <nav aria-label={copy.switcherLabel} className="mb-10 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-small">
@@ -44,7 +45,9 @@ export default function ClosedNote({ path, lang }) {
         {copy.headline}
       </h1>
       <p className="mt-5 max-w-[38ch] text-lead text-on-dark/75">{copy.body}</p>
-      <PageLink href="/" className="btn btn-ink mt-8">
+      <p className="mt-8 max-w-[38ch] text-lead text-on-dark">{copy.prompt}</p>
+      <InterestForm copy={copy} lang={lang} page={path} />
+      <PageLink href="/" className="btn btn-ghost mt-8">
         {copy.home}
       </PageLink>
     </section>
