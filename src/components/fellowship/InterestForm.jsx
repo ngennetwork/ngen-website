@@ -3,7 +3,8 @@
 import { useState } from "react";
 import { site } from "@/content/site";
 
-const FIELD = "mt-1.5 w-full min-h-11 rounded-[var(--radius-btn)] bg-paper px-3 text-base text-ink ring-1 ring-ink/15 outline-none placeholder:text-slate focus:ring-ink";
+const FIELD =
+  "mt-1.5 w-full min-h-11 rounded-[var(--radius-btn)] bg-[#fbfaf7] px-3 text-base text-[#151815] ring-1 ring-[#151815]/12 outline-none placeholder:text-[#5d625d] focus:ring-[#151815]";
 
 /**
  * The interest note under the closed-program headline. Submits to
@@ -56,14 +57,14 @@ export default function InterestForm({ copy, lang, page, source }) {
 
   if (status === "success") {
     return (
-      <p role="status" className="mt-8 max-w-[38ch] text-lead text-on-dark">
+      <p role="status" className="text-lead text-[#fbfaf7]">
         {copy.thanks}
       </p>
     );
   }
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="mt-8 w-full max-w-md text-left">
+    <form onSubmit={handleSubmit} noValidate className="w-full text-left">
       <input type="hidden" name="source" value={source} />
       <div className="absolute -left-[9999px] h-0 overflow-hidden" aria-hidden="true">
         <label htmlFor="fellowship-company">Company</label>
@@ -113,11 +114,11 @@ export default function InterestForm({ copy, lang, page, source }) {
         multiline
         error={fields.message && copy.errors.message}
       />
-      <button type="submit" disabled={status === "loading"} className="btn btn-ink mt-2 disabled:opacity-60">
+      <button type="submit" disabled={status === "loading"} className="btn mt-2 bg-[#fbfaf7] text-[#151815] hover:bg-white disabled:opacity-60">
         {status === "loading" ? copy.sending : copy.submit}
       </button>
       {status === "unavailable" && (
-        <p role="alert" className="mt-4 text-small text-on-dark/80">
+        <p role="alert" className="mt-4 text-small text-[#fbfaf7]/80">
           {copy.unavailable.split("info@ngennetwork.org")[0]}
           <a href={`mailto:${site.email}`} className="link">
             {site.email}
@@ -140,13 +141,13 @@ function Field({ id, name, label, optional, type = "text", autoComplete, multili
   };
   return (
     <div className="mb-4">
-      <label htmlFor={id} className="text-small text-on-dark/80">
+      <label htmlFor={id} className="text-small text-[#fbfaf7]/80">
         {label}
-        {optional ? <span className="text-mist"> ({optional})</span> : null}
+        {optional ? <span className="text-[#fbfaf7]/55"> ({optional})</span> : null}
       </label>
       {multiline ? <textarea {...inputProps} rows={4} className={`${FIELD} min-h-28 py-2`} /> : <input {...inputProps} type={type} />}
       {error ? (
-        <p id={`${id}-error`} className="mt-1.5 text-small text-signal">
+        <p id={`${id}-error`} className="mt-1.5 text-small text-[#f6d7c8]">
           {error}
         </p>
       ) : null}
