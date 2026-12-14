@@ -1,0 +1,181 @@
+/* Fellowship page palette, type, and header chrome. Scoped to this route. */
+.challenge-i18n[lang="zh-Hant"],
+.challenge-i18n[lang="zh-Hant"] .font-display {
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", var(--font-albert-sans), sans-serif;
+}
+.challenge-i18n[lang="zh-Hans"],
+.challenge-i18n[lang="zh-Hans"] .font-display {
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", var(--font-albert-sans), sans-serif;
+}
+
+.challenge-lang-fade {
+  transition: opacity 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.challenge-lang-fade[data-shown="false"] {
+  opacity: 0;
+}
+.lang-pill {
+  width: var(--pill-w, 0px);
+  transform: translate3d(var(--pill-x, 0px), 0, 0);
+  transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+.lang-option {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    color 280ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 140ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.lang-option:active {
+  transform: scale(0.96);
+}
+@media (max-width: 47.99rem) {
+  html:has(.challenge-apply-bar) body {
+    padding-bottom: calc(4.25rem + env(safe-area-inset-bottom));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .challenge-apply-bar,
+  .challenge-lang-fade,
+  .lang-pill,
+  .lang-option {
+    transition: none;
+  }
+  .lang-option:active {
+    transform: none;
+  }
+}
+
+/* Start-Up Challenge only: the Ivy League Entrepreneurship Conference palette.
+   Stone grounds, paper cards, forest accents, Caslon display, Hanken text.
+   The shared header and footer stay on the site theme; they are not inside
+   .challenge-pages. */
+.challenge-pages {
+  --color-snow: #f3f1ec;
+  --color-fog: #e9e6df;
+  --color-paper: #fbfaf7;
+  --color-ink: #151815;
+  --color-ink-deep: #0e110f;
+  --color-ink-night: #0e110f;
+  --color-slate: #5d625d;
+  --color-mist: #a7ada6;
+  --color-signal: #1c3a2a;
+  --color-signal-deep: #274e39;
+  --color-on-dark: #fbfaf7;
+  --radius-btn: 0.375rem;
+  --text-small: 0.875rem;
+  --text-base: 1rem;
+  --text-lead: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+  --text-h3: clamp(1.5rem, 1.25rem + 0.8vw, 1.75rem);
+  --text-h2: clamp(2rem, 1.4rem + 2vw, 2.75rem);
+  --text-h1: clamp(2.5rem, 1.6rem + 2.8vw, 4rem);
+  background: #f3f1ec;
+  color: #151815;
+  color-scheme: light;
+  font-family: var(--font-ilec-sans), "Helvetica Neue", Arial, sans-serif;
+}
+.challenge-pages .font-display {
+  font-family: var(--font-ilec-display), "Iowan Old Style", Palatino, Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.005em;
+}
+.challenge-pages .btn-ink {
+  background: #151815;
+  color: #fbfaf7;
+  box-shadow: none;
+}
+.challenge-pages .btn-ink:hover {
+  background: #2a2e2a;
+  box-shadow: none;
+}
+.challenge-pages .btn-on-dark {
+  background: #fbfaf7;
+  color: #151815;
+  box-shadow: none;
+}
+.challenge-pages .btn-on-dark:hover {
+  background: #fff;
+  box-shadow: none;
+}
+.challenge-pages .btn-ghost:hover {
+  background: color-mix(in srgb, currentColor 6%, transparent);
+}
+.challenge-pages ::selection {
+  background: #1c3a2a;
+  color: #fbfaf7;
+}
+.challenge-pages .uni-logo {
+  filter: brightness(0);
+}
+.challenge-pages .school-band .uni-logo {
+  opacity: 0.72;
+}
+.challenge-pages .challenge-dark figcaption {
+  color: color-mix(in srgb, #fbfaf7 72%, transparent);
+}
+@media (max-width: 59.99rem) {
+  html:has(.challenge-pages) {
+    scroll-padding-top: calc(6.75rem + env(safe-area-inset-top));
+  }
+  .challenge-pages {
+    overflow-x: clip;
+    --gutter: 1.5rem;
+    --text-base--line-height: 1.75;
+    --text-lead--line-height: 1.7;
+  }
+  .challenge-pages .wrap {
+    padding-inline: 1.5rem;
+  }
+  .challenge-pages .btn {
+    min-height: 2.75rem;
+    white-space: normal;
+  }
+  /* Cream is the mobile header only. The footer keeps its dark ground so the white logo and light type stay legible. */
+  header.ivy-chrome {
+    background: #f3f1ec;
+  }
+  .ivy-chrome .ivy-nav {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+  .ivy-chrome .ivy-nav-bar {
+    min-height: calc(3.5rem + env(safe-area-inset-top));
+    width: 100%;
+    border-radius: 0;
+    border-bottom: 1px solid rgb(21 24 21 / 0.12);
+    background: #f3f1ec;
+    padding-top: env(safe-area-inset-top);
+    padding-right: max(1rem, env(safe-area-inset-right));
+    padding-left: max(1rem, env(safe-area-inset-left));
+    box-shadow: none;
+    --tw-ring-shadow: 0 0 #0000;
+  }
+  .ivy-chrome .ivy-logo-mono {
+    filter: brightness(0);
+  }
+}
+
+/* Header buttons on the Start-Up Challenge routes only. */
+.ivy-btn,
+.ivy-btn-light {
+  box-shadow: none;
+}
+.ivy-btn {
+  background: #1c3a2a;
+  color: #fbfaf7;
+}
+.ivy-btn:hover {
+  background: #274e39;
+  box-shadow: none;
+}
+.ivy-btn-light {
+  background: #fbfaf7;
+  color: #1c3a2a;
+}
+.ivy-btn-light:hover {
+  background: #fff;
+  box-shadow: none;
+}

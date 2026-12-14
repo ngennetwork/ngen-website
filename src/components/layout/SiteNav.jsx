@@ -68,8 +68,7 @@ export default function SiteNav() {
   }, [open]);
 
   const isActive = (link) => pathname === link.href || pathname.startsWith(`${link.match ?? link.href}/`) || pathname === link.match;
-  // The fellowship pages, including the flyer QR landing page at /startup-challenge.
-  const ivy = pathname === "/global-fellowship" || pathname.startsWith("/global-fellowship/") || pathname === "/startup-challenge";
+  const ivy = pathname === "/global-fellowship" || pathname.startsWith("/global-fellowship/");
   const pill = scrolled && !open;
   const frost = "bg-paper ring-1 ring-ink/12";
   const ivyBar = "bg-[#fbfaf7] text-[#151815] ring-1 ring-[#151815]/12";
@@ -132,9 +131,7 @@ export default function SiteNav() {
 
           <div className="flex items-center gap-2">
             <ul
-              className={`hidden items-center gap-0.5 rounded-lg p-1 transition-colors duration-500 nav:flex ${
-                ivy ? "" : pill ? "" : frost
-              }`}
+              className={`hidden items-center gap-0.5 rounded-lg p-1 transition-colors duration-500 nav:flex ${ivy ? "" : pill ? "" : frost}`}
             >
               {nav.links.map((link) => (
                 <li key={link.href} className={link.children ? "group/sub relative" : undefined}>

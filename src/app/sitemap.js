@@ -2,10 +2,9 @@ import { SITE_URL } from "@/lib/site";
 import { programs } from "@/content/programs";
 
 // /admin/* and /api/* are excluded via robots.js.
-// /global-fellowship is reachable but excluded from the sitemap on
-// purpose — direct/shared links, not meant for search indexing.
-// /startup-challenge is the flyer QR landing page (noindex, canonical to /global-fellowship).
-// /zoom and /intro are temporary redirects (next.config); not indexed.
+// /zoom is a temporary redirect (next.config) and is not indexed.
+// /global-fellowship is the closed-program note (noindex).
+// /startup-challenge redirects there and is not indexed.
 const STATIC_ROUTES = [
   "",
   "/about",

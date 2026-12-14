@@ -22,7 +22,7 @@ export const speakers = [
   {
     name: "Howard Morgan",
     roles: ["Co-Founder, B Capital", "Founding President, Renaissance Technologies"],
-    // The fellowship page shows this role alone.
+    // The archived program page showed this role alone. Restore notes: archive/global-fellowship/README.md.
     featuredRole: "Founding President, Renaissance Technologies",
     affiliation: "Cornell PhD",
     bio: "Howard Morgan was the first president of Renaissance Technologies, co-founded First Round Capital, and chairs B Capital. Before investing, he taught decision sciences at the Wharton School and computer science at the University of Pennsylvania.",

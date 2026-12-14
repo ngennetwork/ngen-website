@@ -57,7 +57,6 @@ export const site = {
   // Branded short links. next.config redirects these with a temporary 307.
   shortLinks: {
     zoom: "https://us06web.zoom.us/j/7659999275?pwd=1XrmP1IG5Qp5qdK00jP94Htl38csvO.1",
-    intro: "https://calendly.com/ngen-network/global-fellowship",
   },
 
   labels: {
@@ -492,3 +491,170 @@ export const pages = {
     events: { label: "See events", href: "/events" },
   },
 };
+
+/**
+ * The Global Fellowship is closed. One note, in the three languages the
+ * program used. /global-fellowship is the only page. /startup-challenge,
+ * the flyer QR code, redirects here with src=flyer.
+ */
+export const fellowshipClosed = {
+  title: "Global Fellowship",
+  canonical: "/global-fellowship",
+  languages: [
+    { id: "en", label: "English", hrefLang: "en" },
+    { id: "zh-Hant", label: "繁體", hrefLang: "zh-Hant" },
+    { id: "zh-Hans", label: "简体", hrefLang: "zh-Hans" },
+  ],
+  en: {
+    switcherLabel: "Language",
+    headline: "The NGEN Global Fellowship's inaugural cohort is full.",
+    body: "Thank you for your interest. We aren't accepting new applications or consultations right now.",
+    prompt: "Leave your details, and we'll reach out first if we offer the Fellowship again.",
+    formTitle: "Stay in touch",
+    joinList: "Join the interest list",
+    schoolsLabel: "Founded and run by students and alumni of",
+    schoolsNote: "Where our mentors study. NGEN is an independent nonprofit and is not part of these universities.",
+    galleryTitle: "Past NGEN events",
+    galleryIntro: "Conferences and workshops.",
+    grades: [
+      { value: "Grade 9", label: "Grade 9" },
+      { value: "Grade 10", label: "Grade 10" },
+      { value: "Grade 11", label: "Grade 11" },
+      { value: "Grade 12", label: "Grade 12" },
+      { value: "Other", label: "Other" },
+    ],
+    captions: {
+      keynote: "Keynote with Geoff Ralston, former President of Y Combinator",
+      workshop: "Workshop at the NGEN Spacetech Conference",
+      pitch: "A student founder pitches at the NGEN Trailblazers Conference",
+      group: "Students at NGEN’s Lab-to-Startup Conference",
+    },
+    parentName: "Parent name",
+    parentEmail: "Parent email",
+    grade: "Child's grade",
+    school: "Child's school",
+    message: "Message",
+    optional: "optional",
+    submit: "Send",
+    sending: "Sending…",
+    thanks: "Thank you. We have your note, and we'll reach out first if we offer the Fellowship again.",
+    unavailable: "We couldn't save that just now. Email info@ngennetwork.org and we'll keep your note.",
+    errors: {
+      parentName: "Enter the parent's name.",
+      parentEmail: "Enter a valid email address.",
+      grade: "Enter the child's grade.",
+      school: "That school name is too long.",
+      message: "That message is too long.",
+    },
+    privacy: "We'll only use your details to contact you about NGEN programs. To have them removed, email info@ngennetwork.org.",
+    home: "Visit the NGEN homepage",
+  },
+  "zh-Hans": {
+    switcherLabel: "语言",
+    headline: "NGEN 创业实战营的首期名额已满。",
+    body: "感谢您的关注。我们目前不接受新的申请和咨询。",
+    prompt: "留下您的联系方式。如果再次开设创业实战营，我们会优先联系您。",
+    formTitle: "保持联系",
+    joinList: "加入意向名单",
+    schoolsLabel: "由以下大学的学生与校友创立及运营",
+    schoolsNote: "导师就读的大学。NGEN 是独立的非营利组织，与这些大学并无隶属关系。",
+    galleryTitle: "NGEN 过往活动",
+    galleryIntro: "会议和工作坊。",
+    grades: [
+      { value: "Grade 9", label: "九年级" },
+      { value: "Grade 10", label: "十年级" },
+      { value: "Grade 11", label: "十一年级" },
+      { value: "Grade 12", label: "十二年级" },
+      { value: "Other", label: "其他" },
+    ],
+    captions: {
+      keynote: "主题演讲：Y Combinator 前总裁 Geoff Ralston",
+      workshop: "NGEN 太空科技会议工作坊",
+      pitch: "学生创业者在 NGEN Trailblazers 会议上路演",
+      group: "学生在 NGEN 实验室到创业大会上合影",
+    },
+    parentName: "家长姓名",
+    parentEmail: "家长邮箱",
+    grade: "孩子的年级",
+    school: "孩子的学校",
+    message: "留言",
+    optional: "选填",
+    submit: "发送",
+    sending: "正在发送…",
+    thanks: "谢谢。我们已记下您的信息。如果再次开设创业实战营，我们会优先联系您。",
+    unavailable: "暂时无法保存。请发邮件至 info@ngennetwork.org，我们会记下您的信息。",
+    errors: {
+      parentName: "请填写家长姓名。",
+      parentEmail: "请填写有效的邮箱。",
+      grade: "请填写孩子的年级。",
+      school: "学校名称过长。",
+      message: "留言过长。",
+    },
+    privacy: "我们只会用您的资料联系您，介绍 NGEN 的项目。如需删除，请发邮件至 info@ngennetwork.org。",
+    home: "前往 NGEN 首页",
+  },
+  "zh-Hant": {
+    switcherLabel: "語言",
+    headline: "NGEN 創業實戰營的首期名額已滿。",
+    body: "感謝您的關注。我們目前不接受新的申請和諮詢。",
+    prompt: "留下您的聯絡方式。如果再次開設創業實戰營，我們會優先聯絡您。",
+    formTitle: "保持聯絡",
+    joinList: "加入意向名單",
+    schoolsLabel: "由以下大學的學生與校友創立及營運",
+    schoolsNote: "導師就讀的大學。NGEN 是獨立的非牟利組織，與這些大學並無隸屬關係。",
+    galleryTitle: "NGEN 過往活動",
+    galleryIntro: "會議和工作坊。",
+    grades: [
+      { value: "Grade 9", label: "九年級" },
+      { value: "Grade 10", label: "十年級" },
+      { value: "Grade 11", label: "十一年級" },
+      { value: "Grade 12", label: "十二年級" },
+      { value: "Other", label: "其他" },
+    ],
+    captions: {
+      keynote: "主題演講：Y Combinator 前總裁 Geoff Ralston",
+      workshop: "NGEN 太空科技會議工作坊",
+      pitch: "學生創業者在 NGEN Trailblazers 會議上路演",
+      group: "學生在 NGEN 實驗室到創業大會上合影",
+    },
+    parentName: "家長姓名",
+    parentEmail: "家長電郵",
+    grade: "孩子的年級",
+    school: "孩子的學校",
+    message: "留言",
+    optional: "選填",
+    submit: "傳送",
+    sending: "正在傳送…",
+    thanks: "謝謝。我們已記下您的資料。如果再次開設創業實戰營，我們會優先聯絡您。",
+    unavailable: "暫時無法儲存。請電郵 info@ngennetwork.org，我們會記下您的資料。",
+    errors: {
+      parentName: "請填寫家長姓名。",
+      parentEmail: "請填寫有效的電郵。",
+      grade: "請填寫孩子的年級。",
+      school: "學校名稱過長。",
+      message: "留言過長。",
+    },
+    privacy: "我們只會用您的資料聯絡您，介紹 NGEN 的項目。如需刪除，請電郵 info@ngennetwork.org。",
+    home: "前往 NGEN 首頁",
+  },
+};
+
+export function normalizeFellowshipLang(value) {
+  if (value === "zh-Hant" || value === "zh-TW" || value === "zh-HK") return "zh-Hant";
+  if (value === "zh-Hans" || value === "zh-CN" || value === "zh") return "zh-Hans";
+  return "en";
+}
+
+export function fellowshipClosedMeta() {
+  const { en } = fellowshipClosed;
+  return {
+    title: fellowshipClosed.title,
+    description: en.body,
+    robots: { index: false, follow: false },
+    alternates: { canonical: fellowshipClosed.canonical },
+    openGraph: {
+      title: `${fellowshipClosed.title} | NGEN`,
+      description: en.body,
+    },
+  };
+}
