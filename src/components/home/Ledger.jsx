@@ -9,7 +9,7 @@ const { startups: copy } = home;
 
 /**
  * What came of it, led by the money: the headline is the total, and the six
- * largest raises are entries in a two-column ledger that runs margin to
+ * largest public raises are entries in a two-column ledger that runs margin to
  * margin (all of them are on /impact): the team in NGEN's ink (colour when
  * you point at it, or the company's mark where there is no team photo), the
  * name with what they raised beside it, what they build, and the press that
