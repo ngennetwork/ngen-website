@@ -5,6 +5,10 @@ import { site } from "@/content/site";
 
 const FIELD =
   "mt-1.5 w-full min-h-11 rounded-[var(--radius-btn)] bg-[#fbfaf7] px-3 text-base text-[#151815] ring-1 ring-[#151815]/12 outline-none placeholder:text-[#5d625d] focus:ring-[#151815]";
+// Native select arrows ignore padding in Safari. A painted chevron sits
+// 0.75rem from the right edge, the same inset as the fields' left text padding.
+const GRADE_CHEVRON =
+  "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' stroke='%23151815' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E\")";
 
 /**
  * The interest note under the closed-program headline. Submits to
@@ -102,7 +106,8 @@ export default function InterestForm({ copy, lang, page, source }) {
           defaultValue=""
           aria-invalid={fields.grade ? true : undefined}
           aria-describedby={fields.grade ? "fellowship-grade-error" : undefined}
-          className={FIELD}
+          className={`${FIELD} appearance-none bg-[length:0.75rem_0.5rem] bg-no-repeat pr-9 [background-position:right_0.75rem_center]`}
+          style={{ backgroundImage: GRADE_CHEVRON }}
         >
           <option value="" disabled>
             {copy.grade}
