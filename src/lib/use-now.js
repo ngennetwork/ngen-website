@@ -1,6 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { daysUntilDate } from "@/lib/calendarDate";
 
 const subscribe = (onChange) => {
   const id = setInterval(onChange, 60_000);
@@ -20,10 +21,9 @@ export function useNow() {
   return useSyncExternalStore(subscribe, getSnapshot, () => null);
 }
 
-/** Whole days from now until `iso`, or null on the server. */
+/** Whole calendar days until `iso`, or null on the server. Date-only values stay on that day. */
 export function useDaysUntil(iso) {
   const now = useNow();
   if (now === null) return null;
-  const ms = new Date(iso).getTime() - now;
-  return Math.max(0, Math.ceil(ms / 86_400_000));
+  return daysUntilDate(iso, now);
 }

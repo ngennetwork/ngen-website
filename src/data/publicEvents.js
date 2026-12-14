@@ -1,5 +1,6 @@
 import events from "@/data/events.json";
 import { conference, home, site } from "@/content/site";
+import { eventInstantMs } from "@/lib/calendarDate";
 
 /**
  * What the homepage and /events list.
@@ -72,16 +73,16 @@ export function partitionEvents(events, now) {
       undated.push(event);
       continue;
     }
-    if (now < new Date(event.endsAt).getTime()) upcoming.push(event);
+    if (now < eventInstantMs(event.endsAt, { endOfDay: true })) upcoming.push(event);
     else past.push(event);
   }
-  upcoming.sort((a, b) => new Date(a.startsAt).getTime() - new Date(b.startsAt).getTime());
-  past.sort((a, b) => new Date(b.startsAt).getTime() - new Date(a.startsAt).getTime());
+  upcoming.sort((a, b) => eventInstantMs(a.startsAt) - eventInstantMs(b.startsAt));
+  past.sort((a, b) => eventInstantMs(b.startsAt) - eventInstantMs(a.startsAt));
   return { upcoming, past: [...past, ...undated] };
 }
 
 export function applicationsOpen(event, now) {
   if (!event.apply?.href) return false;
   if (!event.applicationsCloseAt) return true;
-  return now <= new Date(event.applicationsCloseAt).getTime();
+  return now <= eventInstantMs(event.applicationsCloseAt);
 }
