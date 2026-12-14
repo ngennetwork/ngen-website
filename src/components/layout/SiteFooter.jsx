@@ -1,6 +1,5 @@
 "use client";
 
-import { usePathname } from "next/navigation";
 import { site } from "@/content/site";
 import Logo from "@/components/brand/Logo";
 import PageLink from "@/components/ui/PageLink";
@@ -21,16 +20,9 @@ const pageLinks = nav.links.flatMap((link) => [link, ...(link.children ?? []).fi
  */
 export default function SiteFooter() {
   const year = new Date().getFullYear();
-  const pathname = usePathname();
-  // The closed Fellowship page does not show the EIN.
-  const legal = pathname === "/global-fellowship" || pathname.startsWith("/global-fellowship/")
-    ? footer.legal.replace(/\s*\(EIN:[^)]+\)/, "")
-    : footer.legal;
   // Two sentences, two lines on wide screens: who NGEN is, then what that
   // means for a gift, with the copyright closing the second.
-  const splitAt = legal.indexOf(". Contributions");
-  const registered = splitAt === -1 ? legal : legal.slice(0, splitAt + 1);
-  const deductible = splitAt === -1 ? "" : legal.slice(splitAt + 2);
+  const [registered, deductible] = footer.legal.split(/(?<=\)\.)\s/);
 
   return (
     <footer className="grain bg-ink-night text-on-dark">

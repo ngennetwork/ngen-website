@@ -92,12 +92,33 @@ export default function InterestForm({ copy, lang, page, source }) {
         autoComplete="email"
         error={fields.parentEmail && copy.errors.parentEmail}
       />
-      <Field
-        id="fellowship-grade"
-        name="grade"
-        label={copy.grade}
-        error={fields.grade && copy.errors.grade}
-      />
+      <div className="mb-4">
+        <label htmlFor="fellowship-grade" className="text-small text-[#fbfaf7]/80">
+          {copy.grade}
+        </label>
+        <select
+          id="fellowship-grade"
+          name="grade"
+          defaultValue=""
+          aria-invalid={fields.grade ? true : undefined}
+          aria-describedby={fields.grade ? "fellowship-grade-error" : undefined}
+          className={FIELD}
+        >
+          <option value="" disabled>
+            {copy.grade}
+          </option>
+          {copy.grades.map((grade) => (
+            <option key={grade.value} value={grade.value}>
+              {grade.label}
+            </option>
+          ))}
+        </select>
+        {fields.grade ? (
+          <p id="fellowship-grade-error" className="mt-1.5 text-small text-[#f6d7c8]">
+            {copy.errors.grade}
+          </p>
+        ) : null}
+      </div>
       <Field
         id="fellowship-school"
         name="school"
@@ -114,7 +135,7 @@ export default function InterestForm({ copy, lang, page, source }) {
         multiline
         error={fields.message && copy.errors.message}
       />
-      <button type="submit" disabled={status === "loading"} className="btn mt-2 bg-[#fbfaf7] text-[#151815] hover:bg-white disabled:opacity-60">
+      <button type="submit" disabled={status === "loading"} className="btn mt-2 w-full bg-[#fbfaf7] text-[#151815] hover:bg-white disabled:opacity-60">
         {status === "loading" ? copy.sending : copy.submit}
       </button>
       {status === "unavailable" && (

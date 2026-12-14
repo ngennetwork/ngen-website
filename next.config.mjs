@@ -111,8 +111,10 @@ const nextConfig = {
         destination: "/global-fellowship?src=flyer",
         statusCode: 302,
       },
+      // A dot is a file under public/startup-challenge (the gallery photos).
+      // Redirecting those paths makes /_next/image fetch HTML instead of the JPEG.
       {
-        source: "/startup-challenge/:path+",
+        source: "/startup-challenge/:path((?!.*\\.).+)",
         destination: "/global-fellowship?src=flyer",
         statusCode: 302,
       },
