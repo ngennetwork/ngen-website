@@ -606,13 +606,13 @@ window.DASH90 = {
       <p class="hnote fade d3">Application based · Priority deadline December 31</p>
     </div>
     <div class="deck stack fade d2" aria-hidden="true">
-      <div class="card"><img src="/about/events/A78A2335.JPG" alt="" draggable="false"></div>
-      <div class="card"><img src="/dash90/media/p13.jpg" alt="" draggable="false" style="object-position:40% 50%"></div>
-      <div class="card"><img src="/dash90/media/p14.jpg" alt="" draggable="false" style="object-position:55% 40%"></div>
       <div class="card"><img src="/startup-challenge/student-pitch.jpg" alt="" draggable="false"></div>
-      <div class="card"><img src="/about/events/pitch-competitions.jpg" alt="" draggable="false"></div>
+      <div class="card"><img src="/about/events/A78A2335.JPG" alt="" draggable="false"></div>
+      <div class="card"><img src="/dash90/media/p14.jpg" alt="" draggable="false" style="object-position:55% 40%"></div>
       <div class="card"><img src="/dash90/media/p32.jpg" alt="" draggable="false"></div>
+      <div class="card"><img src="/about/events/pitch-competitions.jpg" alt="" draggable="false"></div>
       <div class="card"><img src="/about/events/Copy%20of%20DSC06459-Enhanced-NR.jpg" alt="" draggable="false"></div>
+      <div class="card"><img src="/dash90/media/p13.jpg" alt="" draggable="false" style="object-position:40% 50%"></div>
       <div class="chip money"><b>$150K</b><span>investment on the line at Pitch Day</span></div>
     </div>
   </div>
@@ -623,9 +623,9 @@ window.DASH90 = {
 <section class="statement" aria-label="At a glance">
   <div class="wrap">
     <div class="facts rv">
-      <div class="fact"><b data-count="150" data-pre="$" data-suf="K">$150K</b><span>on the line</span></div>
-      <div class="fact"><b data-count="90">90</b><span>days to Pitch Day</span></div>
-      <div class="fact"><b data-count="12">12</b><span>weekly missions</span></div>
+      <div class="fact"><b>$150K</b><span>on the line</span></div>
+      <div class="fact"><b>90</b><span>days to Pitch Day</span></div>
+      <div class="fact"><b>12</b><span>weekly missions</span></div>
     </div>
     <p class="st-tag rv d1">Built for the most ambitious college founders.</p>
   </div>
@@ -701,7 +701,7 @@ window.DASH90 = {
 <section class="section prize" aria-labelledby="prize-h">
   <div class="wrap">
     <span class="kicker rv">Pitch Day · Week 12</span>
-    <div class="big rv" aria-hidden="true"><span data-count="150000" data-pre="$" data-comma="1">$150,000</span></div>
+    <div class="big rv" aria-hidden="true"><span>$150,000</span></div>
     <h2 id="prize-h" class="rv">Solo or with a team, you pitch. The strongest get a shot at a $150,000 investment from Honors Fund.</h2>
     <p class="fine rv">Investment decisions are made by Honors Fund and are not guaranteed. See the <a href="/dash90-incubator/terms">terms</a>.</p>
   </div>
@@ -718,9 +718,9 @@ window.DASH90 = {
       <p class="lead" style="max-width:42ch;margin-top:0">Three years of building the student founder network across the Ivy League and beyond, now open online to a select group of college founders.</p>
     </div>
     <div class="nstats rv">
-      <div><b data-count="20000" data-comma="1">20,000</b><span>student founders in the network</span></div>
-      <div><b data-count="30" data-suf="+">30+</b><span>conferences, treks, and pitch competitions</span></div>
-      <div><b data-count="30" data-pre="$" data-suf="M+">$30M+</b><span>raised by NGEN founders</span></div>
+      <div><b>20,000</b><span>student founders in the network</span></div>
+      <div><b>30+</b><span>conferences, treks, and pitch competitions</span></div>
+      <div><b>$30M+</b><span>raised by NGEN founders</span></div>
       <div><b>Ghost Pacer</b><span>whose technology was acquired by Peloton</span></div>
     </div>
     <div class="fgrid">
@@ -896,20 +896,11 @@ window.DASH90 = {
 
   var tr = $('#tickerRow'); if (tr) tr.innerHTML += tr.innerHTML.replace(/<span>/g, '<span aria-hidden="true">');
 
-  function countUp(el){
-    var to = +el.dataset.count, pre = el.dataset.pre || '', suf = el.dataset.suf || '', comma = el.dataset.comma;
-    if (reduce || !to) return;
-    var t0 = null, dur = 1500;
-    function fmt(v){ v = Math.round(v); return pre + (comma ? v.toLocaleString('en-US') : v) + suf; }
-    function step(ts){ if (!t0) t0 = ts; var p = Math.min(1, (ts - t0) / dur), e = 1 - Math.pow(1 - p, 4); el.textContent = fmt(to * e); if (p < 1) requestAnimationFrame(step); }
-    el.textContent = fmt(0); requestAnimationFrame(step);
-  }
   if ('IntersectionObserver' in window){
     var io = new IntersectionObserver(function(entries){
       entries.forEach(function(en){
         if (!en.isIntersecting) return;
         en.target.classList.add('in');
-        $$('[data-count]', en.target).forEach(countUp);
         io.unobserve(en.target);
       });
     }, {rootMargin:'0px 0px -10% 0px'});
@@ -968,35 +959,34 @@ window.DASH90 = {
   // ================= PHOTO WALL (curved, Coral-style) =================
   const EV = { st:'SpaceTech Conference 2026', tb:'Trailblazers Conference · Fall 2024', fk:'Founder Trek #5 · Feb 2026', sp:'Trailblazers Conference · Spring 2023', ng:'NGEN event' };
   const MEDIA = [
-    {k:'p',f:'p30',e:'st',a:'A founder presenting on stage'},
-    {k:'p',f:'p09',e:'st',a:'A founder presenting on stage'},
-    {k:'v',f:'v05',e:'sp',a:'The room between sessions at Trailblazers'},
-    {k:'p',src:'/about/events/Copy%20of%20DSC06467.jpg',e:'tb',a:'A founder speaking at the Trailblazers Conference'},
-    {k:'p',f:'p13',e:'tb',a:'A founder pitching YouBio'},
-    {k:'s',t:'90',s:'days to Pitch Day'},
-    {k:'p',src:'/about/events/A78A2335.JPG',e:'tb',a:'A founder presenting on stage'},
-    {k:'p',src:'/startup-challenge/student-pitch.jpg',e:'tb',a:'A founder pitching on stage'},
-    {k:'p',f:'p12',e:'tb',a:'A founder presenting at the Trailblazers Conference'},
-    {k:'v',f:'v19',e:'sp',a:'Behind the scenes in the AV booth'},
-    {k:'v',f:'v35',e:'ng',a:'Founders talking over lunch'},
-    {k:'p',f:'p32',e:'tb',a:'A founder pitching her startup'},
-    {k:'v',f:'v14',e:'sp',a:'The Trailblazers banner at the entrance'},
-    {k:'p',src:'/about/events/pitch-competitions.jpg',e:'tb',a:'A founder presenting on stage'},
-    {k:'s',t:'<em>$</em>30M+',s:'raised by NGEN founders',x:'ember'},
-    {k:'p',f:'p14',e:'tb',a:'A founder pitching on stage'},
-    {k:'v',f:'v34',e:'ng',a:'A one-on-one conversation with a founder'},
-    {k:'p',src:'/about/events/Copy%20of%20DSC06459-Enhanced-NR.jpg',e:'tb',a:'A founder speaking at the Trailblazers Conference'},
-    {k:'p',f:'p02',e:'st',a:'A founder presenting on stage'},
-    {k:'v',f:'v73',e:'ng',a:'A presentation to a full room'},
-    {k:'p',f:'p29',e:'st',a:'A founder presenting on stage'},
-    {k:'v',f:'v29',e:'sp',a:'The room set up before doors open'},
-    {k:'p',f:'p10',e:'st',a:'Founders presenting on stage at the NGEN SpaceTech Conference'},
-    {k:'s',t:'30<em>+</em>',s:'conferences, treks, and pitch competitions'},
     {k:'p',f:'p16',e:'tb',a:'A founder pitching ChatIT'},
-    {k:'v',f:'v50',e:'ng',a:'Founders working through a plan on paper'},
+    {k:'v',f:'v35',e:'ng',a:'Founders talking over lunch'},
+    {k:'p',f:'p09',e:'st',a:'A founder presenting on stage'},
+    {k:'v',f:'v14',e:'sp',a:'The Trailblazers banner at the entrance'},
+    {k:'p',src:'/startup-challenge/student-pitch.jpg',e:'tb',a:'A founder pitching on stage'},
     {k:'v',f:'v48',e:'ng',a:'Networking with investors'},
+    {k:'p',f:'p30',e:'st',a:'A founder presenting on stage'},
+    {k:'v',f:'v29',e:'sp',a:'The room set up before doors open'},
+    {k:'p',f:'p13',e:'tb',a:'A founder pitching YouBio'},
+    {k:'v',f:'v19',e:'sp',a:'Behind the scenes in the AV booth'},
+    {k:'p',f:'p02',e:'st',a:'A founder presenting on stage'},
+    {k:'v',f:'v34',e:'ng',a:'A one-on-one conversation with a founder'},
+    {k:'p',src:'/about/events/A78A2335.JPG',e:'tb',a:'A founder presenting on stage'},
+    {k:'v',f:'v05',e:'sp',a:'The room between sessions at Trailblazers'},
+    {k:'p',f:'p10',e:'st',a:'Founders presenting on stage at the NGEN SpaceTech Conference'},
+    {k:'s',t:'90',s:'days to Pitch Day'},
+    {k:'p',src:'/about/events/pitch-competitions.jpg',e:'tb',a:'A founder presenting on stage'},
+    {k:'v',f:'v50',e:'ng',a:'Founders working through a plan on paper'},
+    {k:'p',f:'p32',e:'tb',a:'A founder pitching her startup'},
     {k:'v',f:'v47',e:'ng',a:'Student founders deep in conversation'},
-    {k:'v',f:'v52',e:'ng',a:'A whiteboard session with founders'}
+    {k:'p',src:'/about/events/Copy%20of%20DSC06467.jpg',e:'tb',a:'A founder speaking at the Trailblazers Conference'},
+    {k:'v',f:'v73',e:'ng',a:'A presentation to a full room'},
+    {k:'p',f:'p14',e:'tb',a:'A founder pitching on stage'},
+    {k:'s',t:'<em>$</em>30M+',s:'raised by NGEN founders',x:'ember'},
+    {k:'p',f:'p12',e:'tb',a:'A founder presenting at the Trailblazers Conference'},
+    {k:'p',f:'p29',e:'st',a:'A founder presenting on stage'},
+    {k:'s',t:'30<em>+</em>',s:'conferences, treks, and pitch competitions'},
+    {k:'p',src:'/about/events/Copy%20of%20DSC06459-Enhanced-NR.jpg',e:'tb',a:'A founder speaking at the Trailblazers Conference'}
   ];
   function mediaSrc(m){ return m.src || ('/dash90/media/' + m.f + '.jpg'); }
   const viewable = MEDIA.filter(m => m.k !== 's');
