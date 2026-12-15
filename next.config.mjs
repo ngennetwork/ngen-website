@@ -141,6 +141,11 @@ const nextConfig = {
   async rewrites() {
     return [
       { source: "/dash90-incubator", destination: "/dash90/index.html" },
+      // Unlisted hero previews (noindex, not linked). The live page stays /dash90-incubator.
+      { source: "/dash90-incubator/option-a", destination: "/dash90/options/a.html" },
+      { source: "/dash90-incubator/option-b", destination: "/dash90/options/b.html" },
+      { source: "/dash90-incubator/option-c", destination: "/dash90/options/c.html" },
+      { source: "/dash90-incubator/option-d", destination: "/dash90/options/d.html" },
       // Unlisted campus version (noindex, not linked from the online page).
       { source: "/dash90-incubator/campus", destination: "/dash90/campus/index.html" },
       { source: "/dash90-incubator/terms", destination: "/dash90/terms/index.html" },
