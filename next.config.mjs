@@ -154,6 +154,7 @@ const nextConfig = {
       { source: "/dash90-incubator/option-j", destination: "/dash90/options/j.html" },
       { source: "/dash90-incubator/option-k", destination: "/dash90/options/k.html" },
       { source: "/dash90-incubator/option-l", destination: "/dash90/options/l.html" },
+      { source: "/dash90-incubator/option-m", destination: "/dash90/options/m.html" },
       // Unlisted campus version (noindex, not linked from the online page).
       { source: "/dash90-incubator/campus", destination: "/dash90/campus/index.html" },
       { source: "/dash90-incubator/terms", destination: "/dash90/terms/index.html" },
