@@ -141,6 +141,20 @@ const nextConfig = {
   async rewrites() {
     return [
       { source: "/dash90-incubator", destination: "/dash90/index.html" },
+      // Unlisted hero previews (noindex, not linked). The live page stays /dash90-incubator.
+      { source: "/dash90-incubator/option-a", destination: "/dash90/options/a.html" },
+      { source: "/dash90-incubator/option-b", destination: "/dash90/options/b.html" },
+      { source: "/dash90-incubator/option-c", destination: "/dash90/options/c.html" },
+      { source: "/dash90-incubator/option-d", destination: "/dash90/options/d.html" },
+      { source: "/dash90-incubator/option-e", destination: "/dash90/options/e.html" },
+      { source: "/dash90-incubator/option-f", destination: "/dash90/options/f.html" },
+      { source: "/dash90-incubator/option-g", destination: "/dash90/options/g.html" },
+      { source: "/dash90-incubator/option-h", destination: "/dash90/options/h.html" },
+      { source: "/dash90-incubator/option-i", destination: "/dash90/options/i.html" },
+      { source: "/dash90-incubator/option-j", destination: "/dash90/options/j.html" },
+      { source: "/dash90-incubator/option-k", destination: "/dash90/options/k.html" },
+      { source: "/dash90-incubator/option-l", destination: "/dash90/options/l.html" },
+      { source: "/dash90-incubator/option-m", destination: "/dash90/options/m.html" },
       // Unlisted campus version (noindex, not linked from the online page).
       { source: "/dash90-incubator/campus", destination: "/dash90/campus/index.html" },
       { source: "/dash90-incubator/terms", destination: "/dash90/terms/index.html" },
