@@ -151,6 +151,9 @@ const nextConfig = {
       { source: "/dash90-incubator/option-g", destination: "/dash90/options/g.html" },
       { source: "/dash90-incubator/option-h", destination: "/dash90/options/h.html" },
       { source: "/dash90-incubator/option-i", destination: "/dash90/options/i.html" },
+      { source: "/dash90-incubator/option-j", destination: "/dash90/options/j.html" },
+      { source: "/dash90-incubator/option-k", destination: "/dash90/options/k.html" },
+      { source: "/dash90-incubator/option-l", destination: "/dash90/options/l.html" },
       // Unlisted campus version (noindex, not linked from the online page).
       { source: "/dash90-incubator/campus", destination: "/dash90/campus/index.html" },
       { source: "/dash90-incubator/terms", destination: "/dash90/terms/index.html" },
